@@ -1,0 +1,100 @@
+{
+  "key": "ep3",
+  "slug": "nine-haruiro-rw5",
+  "pkg": "com.antigravity.nine_haruiro.rw5",
+  "prefix": "nine_haruiro_rw5_",
+  "logTag": "NINE_HARUIRO_RW5",
+  "vvdName": "NineHaruiroRW5",
+  "serialPort": 5584,
+  "grpcPort": 8584,
+  "debugPort": 10084,
+  "controlPort": 43202,
+  "name": "9-nine- 春色春恋春熙风",
+  "enTitle": "9 -Nine-:Episode 3",
+  "heroine": "香坂春风",
+  "gameRoot": "G:\\SteamLibrary\\steamapps\\common\\9-nine-Episode 3",
+  "patchRoot": "I:\\galgame\\补丁\\9-nine-春色春恋春熙风",
+  "startScript": "c01a.txt",
+  "loopScript": "c08b.txt",
+  "trueScript": "c15.txt",
+  "loopVar": "loop_hk",
+  "cfVar": "cf_hk",
+  "bgCropsX": [
+    335,
+    335,
+    150
+  ],
+  "iconCrop": [
+    470,
+    30,
+    340
+  ],
+  "loopEndName": "剧情回溯 · 中盘分支",
+  "loopEndDesc": "回溯过去打倒伊莉丝，解锁主视觉 2",
+  "trueEndName": "香坂春风 · 真结局",
+  "trueEndDesc": "达成香坂春风路线最终结局",
+  "trueEndDetail": "已解锁全部标题主视觉与章节内容",
+  "loopEndDetail": "已解锁主视觉 2",
+  "chapters": [
+    [
+      "c01a.txt",
+      "第01章"
+    ],
+    [
+      "c02a.txt",
+      "第02章"
+    ],
+    [
+      "c03a.txt",
+      "第03章"
+    ],
+    [
+      "c04a.txt",
+      "第04章"
+    ],
+    [
+      "c05a.txt",
+      "第05章"
+    ],
+    [
+      "c06a.txt",
+      "第06章"
+    ],
+    [
+      "c07a.txt",
+      "第07章"
+    ],
+    [
+      "c08a.txt",
+      "第08章 · 转折"
+    ],
+    [
+      "c09.txt",
+      "第09章 · 逆转"
+    ],
+    [
+      "c10a.txt",
+      "第10章"
+    ],
+    [
+      "c11a1.txt",
+      "第11章 · 决战"
+    ],
+    [
+      "c12a.txt",
+      "第12章 · 春风线"
+    ],
+    [
+      "c13a.txt",
+      "第13章 · 春风线"
+    ],
+    [
+      "c14a.txt",
+      "第14章 · 春风线"
+    ],
+    [
+      "c15.txt",
+      "第15章 · 尾声"
+    ]
+  ]
+}

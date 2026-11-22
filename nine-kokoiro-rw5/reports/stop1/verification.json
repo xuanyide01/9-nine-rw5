@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "scripts": 17,
+  "nodes": 74,
+  "storyChunks": 91,
+  "maxChunkBytes": 20478,
+  "imageMapCount": 379,
+  "galleryGroups": 22,
+  "galleryVariants": 73,
+  "checkedImageFiles": 184,
+  "opFrames": 599,
+  "audioTracks": 2,
+  "fontGlyphs": 2172,
+  "fontStringsVerified": 21044,
+  "stop1ZipBytes": 9829583,
+  "stop1Entries": 898,
+  "projectedZipBytes": 9949583,
+  "projectedEntries": 918,
+  "estimatedPeakRamBytes": 2697856
+}

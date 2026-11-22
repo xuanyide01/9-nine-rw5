@@ -1,0 +1,145 @@
+{
+  "assets": [
+    {
+      "id": "title-bg1",
+      "source": "data.xp3:image/title_bg.png",
+      "path": "/common/ui/title-bg1.jpg",
+      "width": 432,
+      "height": 514,
+      "mode": "RGB",
+      "bytes": 42448,
+      "note": "9-nine- 标题主视觉 (HD)"
+    },
+    {
+      "id": "title-bg2",
+      "source": "data.xp3:image/title_bg2.png",
+      "path": "/common/ui/title-bg2.jpg",
+      "width": 432,
+      "height": 514,
+      "mode": "RGB",
+      "bytes": 31575,
+      "note": "9-nine- 标题主视觉 (HD)"
+    },
+    {
+      "id": "title-bg3",
+      "source": "data.xp3:image/title_bg3.png",
+      "path": "/common/ui/title-bg3.jpg",
+      "width": 432,
+      "height": 514,
+      "mode": "RGB",
+      "bytes": 46746,
+      "note": "9-nine- 标题主视觉 (HD)"
+    },
+    {
+      "id": "title-logo",
+      "source": "data.xp3:uipsd/title.pimg#5556",
+      "path": "/common/ui/title-logo.png",
+      "width": 92,
+      "height": 230,
+      "mode": "P",
+      "bytes": 7623,
+      "note": "原作 9-nine- 竖排标题 Logo"
+    },
+    {
+      "id": "btn-new",
+      "source": "data.xp3:uipsd/title.pimg#4891 (New Game)",
+      "path": "/common/ui/btn-new.png",
+      "width": 188,
+      "height": 36,
+      "mode": "P",
+      "bytes": 2167,
+      "note": "原作标题按钮 New Game"
+    },
+    {
+      "id": "btn-load",
+      "source": "data.xp3:uipsd/title.pimg#4892 (Load Game)",
+      "path": "/common/ui/btn-load.png",
+      "width": 188,
+      "height": 36,
+      "mode": "P",
+      "bytes": 2229,
+      "note": "原作标题按钮 Load Game"
+    },
+    {
+      "id": "btn-config",
+      "source": "data.xp3:uipsd/title.pimg#4893 (Config)",
+      "path": "/common/ui/btn-config.png",
+      "width": 188,
+      "height": 36,
+      "mode": "P",
+      "bytes": 1948,
+      "note": "原作标题按钮 Config"
+    },
+    {
+      "id": "btn-gallery",
+      "source": "data.xp3:uipsd/title.pimg#4894 (Gallery)",
+      "path": "/common/ui/btn-gallery.png",
+      "width": 188,
+      "height": 36,
+      "mode": "P",
+      "bytes": 1943,
+      "note": "原作标题按钮 Gallery"
+    },
+    {
+      "id": "btn-end",
+      "source": "data.xp3:uipsd/title.pimg#4896 (End Game)",
+      "path": "/common/ui/btn-end.png",
+      "width": 188,
+      "height": 36,
+      "mode": "P",
+      "bytes": 2125,
+      "note": "原作标题按钮 End Game"
+    },
+    {
+      "id": "select-normal",
+      "source": "data.xp3:main/select_normal.png",
+      "path": "/common/ui/select-normal.png",
+      "width": 392,
+      "height": 50,
+      "mode": "P",
+      "bytes": 4520,
+      "note": "原作选项条底图"
+    },
+    {
+      "id": "select-over",
+      "source": "data.xp3:main/select_over.png",
+      "path": "/common/ui/select-over.png",
+      "width": 392,
+      "height": 50,
+      "mode": "P",
+      "bytes": 4554,
+      "note": "原作选项条底图"
+    },
+    {
+      "id": "nameplate",
+      "source": "data.xp3:uipsd/cn/message_cn.pimg#5501",
+      "path": "/common/ui/nameplate.png",
+      "width": 148,
+      "height": 28,
+      "mode": "P",
+      "bytes": 1724,
+      "note": "原作对话角色铭牌"
+    },
+    {
+      "id": "clickglyph",
+      "source": "data.xp3:main/clickglyph.png (frame 0)",
+      "path": "/common/ui/clickglyph.png",
+      "width": 20,
+      "height": 20,
+      "mode": "RGBA",
+      "bytes": 747,
+      "note": "原作翻页提示光标"
+    },
+    {
+      "id": "app-logo",
+      "source": "data.xp3:image/title_bg.png (结城希亚 circle)",
+      "path": "/common/logo.png",
+      "width": 192,
+      "height": 192,
+      "mode": "RGBA",
+      "bytes": 62107,
+      "note": "192x192 RGBA 圆形应用图标"
+    }
+  ],
+  "totalBytes": 212456
+}

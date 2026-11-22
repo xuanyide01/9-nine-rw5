@@ -1,0 +1,65 @@
+{
+  "scriptsCompiled": 52,
+  "chaptersCount": 23,
+  "activeNodes": 212,
+  "excludedR18Scenes": 17,
+  "framesTotal": 12665,
+  "choicesTotal": 70,
+  "imageRequestsTotal": 713,
+  "maxSpritesPerFrame": 5,
+  "opNodes": [
+    {
+      "node": "n63",
+      "script": "d03.txt",
+      "at": [
+        404
+      ]
+    }
+  ],
+  "omittedMovies": [
+    {
+      "scene": "n102",
+      "script": "d13.txt",
+      "file": "nine_ed_fake.mpg",
+      "atFrame": 146
+    },
+    {
+      "scene": "n209",
+      "script": "d22.txt",
+      "file": "nine_ed.mpg",
+      "atFrame": 66
+    }
+  ],
+  "bgmRefsInStory": [
+    "bgm01",
+    "bgm02",
+    "bgm03",
+    "bgm04",
+    "bgm05",
+    "bgm06",
+    "bgm07",
+    "bgm08",
+    "bgm09",
+    "bgm10",
+    "bgm11",
+    "bgm12",
+    "bgm13",
+    "bgm14",
+    "bgm15",
+    "bgm17",
+    "bgm18",
+    "bgm19",
+    "bgm20",
+    "bgm21",
+    "bgm22",
+    "bgm23",
+    "bgm24",
+    "bgm25",
+    "bgm26",
+    "bgm27",
+    "bgm28",
+    "op_short",
+    "squall"
+  ],
+  "warnings": []
+}

@@ -1,0 +1,200 @@
+{
+  "patchSource": "I:\\galgame\\补丁\\9-nine-九次九日九重色\\unencrypted.xp3",
+  "baseSource": "G:\\SteamLibrary\\steamapps\\common\\nine_kokoiro\\data.xp3",
+  "scriptsTotal": 17,
+  "origScenesTotal": 80,
+  "patchScenesTotal": 80,
+  "origTextsTotal": 9327,
+  "patchTextsTotal": 9327,
+  "missingCnTotal": 0,
+  "xratedMode": false,
+  "activeNonR18Scenes": 74,
+  "activeNonR18Texts": 8049,
+  "excludedR18Scenes": [
+    {
+      "script": "a13.txt",
+      "label": "*a13_1_b",
+      "texts": 479
+    },
+    {
+      "script": "a13.txt",
+      "label": "*dummy1",
+      "texts": 35
+    },
+    {
+      "script": "a14.txt",
+      "label": "*a14_1_b",
+      "texts": 498
+    },
+    {
+      "script": "a14.txt",
+      "label": "*dummy1",
+      "texts": 0
+    },
+    {
+      "script": "a17.txt",
+      "label": "*a17_1_b",
+      "texts": 253
+    },
+    {
+      "script": "a17.txt",
+      "label": "*dummy1",
+      "texts": 13
+    }
+  ],
+  "perScript": [
+    {
+      "script": "a01.txt",
+      "origScenes": 11,
+      "patchScenes": 11,
+      "origTexts": 378,
+      "patchTexts": 378,
+      "missingCn": 0,
+      "coveragePct": 100.0
+    },
+    {
+      "script": "a02.txt",
+      "origScenes": 8,
+      "patchScenes": 8,
+      "origTexts": 654,
+      "patchTexts": 654,
+      "missingCn": 0,
+      "coveragePct": 100.0
+    },
+    {
+      "script": "a03.txt",
+      "origScenes": 1,
+      "patchScenes": 1,
+      "origTexts": 407,
+      "patchTexts": 407,
+      "missingCn": 0,
+      "coveragePct": 100.0
+    },
+    {
+      "script": "a04.txt",
+      "origScenes": 5,
+      "patchScenes": 5,
+      "origTexts": 1019,
+      "patchTexts": 1019,
+      "missingCn": 0,
+      "coveragePct": 100.0
+    },
+    {
+      "script": "a05.txt",
+      "origScenes": 4,
+      "patchScenes": 4,
+      "origTexts": 674,
+      "patchTexts": 674,
+      "missingCn": 0,
+      "coveragePct": 100.0
+    },
+    {
+      "script": "a06.txt",
+      "origScenes": 10,
+      "patchScenes": 10,
+      "origTexts": 729,
+      "patchTexts": 729,
+      "missingCn": 0,
+      "coveragePct": 100.0
+    },
+    {
+      "script": "a07.txt",
+      "origScenes": 13,
+      "patchScenes": 13,
+      "origTexts": 594,
+      "patchTexts": 594,
+      "missingCn": 0,
+      "coveragePct": 100.0
+    },
+    {
+      "script": "a08.txt",
+      "origScenes": 6,
+      "patchScenes": 6,
+      "origTexts": 544,
+      "patchTexts": 544,
+      "missingCn": 0,
+      "coveragePct": 100.0
+    },
+    {
+      "script": "a09.txt",
+      "origScenes": 1,
+      "patchScenes": 1,
+      "origTexts": 93,
+      "patchTexts": 93,
+      "missingCn": 0,
+      "coveragePct": 100.0
+    },
+    {
+      "script": "a10.txt",
+      "origScenes": 3,
+      "patchScenes": 3,
+      "origTexts": 449,
+      "patchTexts": 449,
+      "missingCn": 0,
+      "coveragePct": 100.0
+    },
+    {
+      "script": "a11.txt",
+      "origScenes": 2,
+      "patchScenes": 2,
+      "origTexts": 473,
+      "patchTexts": 473,
+      "missingCn": 0,
+      "coveragePct": 100.0
+    },
+    {
+      "script": "a12.txt",
+      "origScenes": 1,
+      "patchScenes": 1,
+      "origTexts": 414,
+      "patchTexts": 414,
+      "missingCn": 0,
+      "coveragePct": 100.0
+    },
+    {
+      "script": "a13.txt",
+      "origScenes": 4,
+      "patchScenes": 4,
+      "origTexts": 857,
+      "patchTexts": 857,
+      "missingCn": 0,
+      "coveragePct": 100.0
+    },
+    {
+      "script": "a14.txt",
+      "origScenes": 4,
+      "patchScenes": 4,
+      "origTexts": 871,
+      "patchTexts": 871,
+      "missingCn": 0,
+      "coveragePct": 100.0
+    },
+    {
+      "script": "a15.txt",
+      "origScenes": 1,
+      "patchScenes": 1,
+      "origTexts": 625,
+      "patchTexts": 625,
+      "missingCn": 0,
+      "coveragePct": 100.0
+    },
+    {
+      "script": "a16.txt",
+      "origScenes": 1,
+      "patchScenes": 1,
+      "origTexts": 235,
+      "patchTexts": 235,
+      "missingCn": 0,
+      "coveragePct": 100.0
+    },
+    {
+      "script": "a17.txt",
+      "origScenes": 5,
+      "patchScenes": 5,
+      "origTexts": 311,
+      "patchTexts": 311,
+      "missingCn": 0,
+      "coveragePct": 100.0
+    }
+  ]
+}

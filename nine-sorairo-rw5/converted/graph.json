@@ -1,0 +1,1235 @@
+{
+  "version": 1,
+  "start": "n0",
+  "endings": [
+    {
+      "id": "loop1",
+      "name": "一周目 · 轮回分支",
+      "description": "接受她的分支，解锁主视觉 2 与「重新选择」"
+    },
+    {
+      "id": "true",
+      "name": "新海天 · 真结局",
+      "description": "达成新海天路线最终结局"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "b01",
+      "script": "b01.txt",
+      "title": "第01章",
+      "node": "n0",
+      "preview": "我想无论是谁，一定都有那一、两个重要的回忆。"
+    },
+    {
+      "id": "b02",
+      "script": "b02.txt",
+      "title": "第02章",
+      "node": "n3",
+      "preview": "清澈的蓝天。"
+    },
+    {
+      "id": "b03",
+      "script": "b03.txt",
+      "title": "第03章",
+      "node": "n6",
+      "preview": "到了接近中午时，两个人总算起床了。"
+    },
+    {
+      "id": "b04",
+      "script": "b04.txt",
+      "title": "第04章",
+      "node": "n7",
+      "preview": "自从昨天把九条做的饭给全部吃光之后，早上只吃吐司、中午吃"
+    },
+    {
+      "id": "b05a",
+      "script": "b05a.txt",
+      "title": "第05章",
+      "node": "n8",
+      "preview": "「快点、要走了～」"
+    },
+    {
+      "id": "b06",
+      "script": "b06.txt",
+      "title": "第06章",
+      "node": "n11",
+      "preview": "「哥、快一点。要迟到了～」"
+    },
+    {
+      "id": "b07",
+      "script": "b07.txt",
+      "title": "第07章",
+      "node": "n12",
+      "preview": "上课中，完全没在听无聊的课程，偷偷地在桌子底下拨弄手机。"
+    },
+    {
+      "id": "b08a",
+      "script": "b08a.txt",
+      "title": "第08章",
+      "node": "n13",
+      "preview": "「啊、找到了。学～姐～！春风学～姐～！」"
+    },
+    {
+      "id": "b09",
+      "script": "b09.txt",
+      "title": "第09章",
+      "node": "n15",
+      "preview": "忍住哈欠一边前往学校。"
+    },
+    {
+      "id": "b10a",
+      "script": "b10a.txt",
+      "title": "第10章",
+      "node": "n16",
+      "preview": "因为没有其他事情做，所以开始慢慢仔细的阅读成濑老师所给的"
+    },
+    {
+      "id": "b11",
+      "script": "b11.txt",
+      "title": "第11章",
+      "node": "n18",
+      "preview": "带着天前往九号球咖啡厅。"
+    },
+    {
+      "id": "b12a",
+      "script": "b12a.txt",
+      "title": "第12章",
+      "node": "n19",
+      "preview": "一周的时光即将逝去。"
+    },
+    {
+      "id": "b13",
+      "script": "b13.txt",
+      "title": "第13章",
+      "node": "n22",
+      "preview": "昨晚虽然是天帮助我、让我睡在床上，（明明是我的床却要让给"
+    },
+    {
+      "id": "b14",
+      "script": "b14.txt",
+      "title": "第14章",
+      "node": "n27",
+      "preview": "虽然期待着醒来之后石化的状况多少能够缓解、至少希望能退到"
+    },
+    {
+      "id": "b15a",
+      "script": "b15a.txt",
+      "title": "第15章",
+      "node": "n28",
+      "preview": "「那我要出门咯～。葛格你一个人没问题吗？」"
+    },
+    {
+      "id": "b16",
+      "script": "b16.txt",
+      "title": "第16章",
+      "node": "n31",
+      "preview": "「我出门了～」"
+    },
+    {
+      "id": "b17",
+      "script": "b17.txt",
+      "title": "第17章",
+      "node": "n32",
+      "preview": "「喂喂，是妈吗？」"
+    },
+    {
+      "id": "b18",
+      "script": "b18.txt",
+      "title": "第18章 · 分歧",
+      "node": "n33",
+      "preview": "虽然决定向学校请假，但我们两个还是在平常的时间起来了。"
+    },
+    {
+      "id": "b19",
+      "script": "b19.txt",
+      "title": "第19章 · 天线",
+      "node": "n49",
+      "preview": "为了小心起见，今天我跟天都向学校请假了。"
+    },
+    {
+      "id": "b20",
+      "script": "b20.txt",
+      "title": "第20章 · 天线",
+      "node": "n51",
+      "preview": "星期六日，决定在老家度过。"
+    },
+    {
+      "id": "b21",
+      "script": "b21.txt",
+      "title": "第21章 · 尾声",
+      "node": "n55",
+      "preview": "「你的手还真惨啊。」"
+    }
+  ],
+  "nodes": {
+    "n0": {
+      "title": "第01章 · start",
+      "chapter": "第01章",
+      "script": "b01.txt",
+      "label": "*start",
+      "count": 10,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n1",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n1": {
+      "title": "第01章 · dummyselect1",
+      "chapter": "第01章",
+      "script": "b01.txt",
+      "label": "*dummyselect1",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n2",
+          "when": null
+        }
+      ],
+      "choices": [
+        {
+          "text": "回顾过往的记忆。",
+          "to": "n2",
+          "effects": [
+            [
+              "flavor_n1",
+              "=",
+              0
+            ]
+          ]
+        }
+      ],
+      "complete": []
+    },
+    "n2": {
+      "title": "第01章 · dummy1",
+      "chapter": "第01章",
+      "script": "b01.txt",
+      "label": "*dummy1",
+      "count": 572,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n3",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n3": {
+      "title": "第02章 · start",
+      "chapter": "第02章",
+      "script": "b02.txt",
+      "label": "*start",
+      "count": 455,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n4",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n4": {
+      "title": "第02章 · dummyselect1",
+      "chapter": "第02章",
+      "script": "b02.txt",
+      "label": "*dummyselect1",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n5",
+          "when": null
+        }
+      ],
+      "choices": [
+        {
+          "text": "不情愿的同意。",
+          "to": "n5",
+          "effects": [
+            [
+              "flavor_n4",
+              "=",
+              0
+            ]
+          ]
+        },
+        {
+          "text": "无可奈何的同意。",
+          "to": "n5",
+          "effects": [
+            [
+              "flavor_n4",
+              "=",
+              1
+            ]
+          ]
+        },
+        {
+          "text": "勉强同意。",
+          "to": "n5",
+          "effects": [
+            [
+              "flavor_n4",
+              "=",
+              2
+            ]
+          ]
+        }
+      ],
+      "complete": []
+    },
+    "n5": {
+      "title": "第02章 · dummy1",
+      "chapter": "第02章",
+      "script": "b02.txt",
+      "label": "*dummy1",
+      "count": 185,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n6",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n6": {
+      "title": "第03章 · start",
+      "chapter": "第03章",
+      "script": "b03.txt",
+      "label": "*start",
+      "count": 406,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n7",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n7": {
+      "title": "第04章 · start",
+      "chapter": "第04章",
+      "script": "b04.txt",
+      "label": "*start",
+      "count": 141,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n8",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n8": {
+      "title": "第05章 · start",
+      "chapter": "第05章",
+      "script": "b05a.txt",
+      "label": "*start",
+      "count": 341,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n9",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n9": {
+      "title": "第05章 · start",
+      "chapter": "第05章",
+      "script": "b05b.txt",
+      "label": "*start",
+      "count": 257,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n10",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n10": {
+      "title": "第05章 · start",
+      "chapter": "第05章",
+      "script": "b05c.txt",
+      "label": "*start",
+      "count": 294,
+      "ops": [
+        293
+      ],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n11",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n11": {
+      "title": "第06章 · start",
+      "chapter": "第06章",
+      "script": "b06.txt",
+      "label": "*start",
+      "count": 514,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n12",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n12": {
+      "title": "第07章 · start",
+      "chapter": "第07章",
+      "script": "b07.txt",
+      "label": "*start",
+      "count": 320,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n13",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n13": {
+      "title": "第08章 · start",
+      "chapter": "第08章",
+      "script": "b08a.txt",
+      "label": "*start",
+      "count": 150,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n14",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n14": {
+      "title": "第08章 · start",
+      "chapter": "第08章",
+      "script": "b08b.txt",
+      "label": "*start",
+      "count": 411,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n15",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n15": {
+      "title": "第09章 · start",
+      "chapter": "第09章",
+      "script": "b09.txt",
+      "label": "*start",
+      "count": 402,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n16",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n16": {
+      "title": "第10章 · start",
+      "chapter": "第10章",
+      "script": "b10a.txt",
+      "label": "*start",
+      "count": 265,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n17",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n17": {
+      "title": "第10章 · start",
+      "chapter": "第10章",
+      "script": "b10b.txt",
+      "label": "*start",
+      "count": 279,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n18",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n18": {
+      "title": "第11章 · start",
+      "chapter": "第11章",
+      "script": "b11.txt",
+      "label": "*start",
+      "count": 254,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n19",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n19": {
+      "title": "第12章 · start",
+      "chapter": "第12章",
+      "script": "b12a.txt",
+      "label": "*start",
+      "count": 193,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n20",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n20": {
+      "title": "第12章 · B12b",
+      "chapter": "第12章",
+      "script": "b12b.txt",
+      "label": "*B12b",
+      "count": 398,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n21",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n21": {
+      "title": "第12章 · start",
+      "chapter": "第12章",
+      "script": "b12c.txt",
+      "label": "*start",
+      "count": 251,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n22",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n22": {
+      "title": "第13章 · start",
+      "chapter": "第13章",
+      "script": "b13.txt",
+      "label": "*start",
+      "count": 312,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n23",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n23": {
+      "title": "第13章 · B13_a1",
+      "chapter": "第13章",
+      "script": "b13.txt",
+      "label": "*B13_a1",
+      "count": 10,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n24",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n24": {
+      "title": "第13章 · conf1",
+      "chapter": "第13章",
+      "script": "b13.txt",
+      "label": "*conf1",
+      "count": 48,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n25",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n25": {
+      "title": "第13章 · B13_a2",
+      "chapter": "第13章",
+      "script": "b13.txt",
+      "label": "*B13_a2",
+      "count": 3,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n26",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n26": {
+      "title": "第13章 · conf2",
+      "chapter": "第13章",
+      "script": "b13.txt",
+      "label": "*conf2",
+      "count": 17,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n27",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n27": {
+      "title": "第14章 · start",
+      "chapter": "第14章",
+      "script": "b14.txt",
+      "label": "*start",
+      "count": 200,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n28",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n28": {
+      "title": "第15章 · start",
+      "chapter": "第15章",
+      "script": "b15a.txt",
+      "label": "*start",
+      "count": 151,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n29",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n29": {
+      "title": "第15章 · start",
+      "chapter": "第15章",
+      "script": "b15b.txt",
+      "label": "*start",
+      "count": 231,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n30",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n30": {
+      "title": "第15章 · start",
+      "chapter": "第15章",
+      "script": "b15c.txt",
+      "label": "*start",
+      "count": 151,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n31",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n31": {
+      "title": "第16章 · start",
+      "chapter": "第16章",
+      "script": "b16.txt",
+      "label": "*start",
+      "count": 398,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n32",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n32": {
+      "title": "第17章 · start",
+      "chapter": "第17章",
+      "script": "b17.txt",
+      "label": "*start",
+      "count": 361,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n33",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n33": {
+      "title": "第18章 · 分歧 · start",
+      "chapter": "第18章 · 分歧",
+      "script": "b18.txt",
+      "label": "*start",
+      "count": 195,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n34",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n34": {
+      "title": "第18章 · 分歧 · B18_select",
+      "chapter": "第18章 · 分歧",
+      "script": "b18.txt",
+      "label": "*B18_select",
+      "count": 29,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n35",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n35": {
+      "title": "第18章 · 分歧 · dummyselect1",
+      "chapter": "第18章 · 分歧",
+      "script": "b18.txt",
+      "label": "*dummyselect1",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [],
+      "choices": [
+        {
+          "text": "接受她。",
+          "to": "n40",
+          "effects": [
+            [
+              "flavor_n35",
+              "=",
+              0
+            ]
+          ]
+        },
+        {
+          "text": "不接受她。",
+          "to": "n36",
+          "effects": [
+            [
+              "flavor_n35",
+              "=",
+              1
+            ]
+          ]
+        }
+      ],
+      "complete": []
+    },
+    "n36": {
+      "title": "第18章 · 分歧 · B18_1a",
+      "chapter": "第18章 · 分歧",
+      "script": "b18_1a.txt",
+      "label": "*B18_1a",
+      "count": 215,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n37",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n37": {
+      "title": "第18章 · 分歧 · start",
+      "chapter": "第18章 · 分歧",
+      "script": "b18_1b.txt",
+      "label": "*start",
+      "count": 351,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n38",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n38": {
+      "title": "第18章 · 分歧 · start",
+      "chapter": "第18章 · 分歧",
+      "script": "b18_1c.txt",
+      "label": "*start",
+      "count": 426,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n39",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n39": {
+      "title": "第18章 · 分歧 · start",
+      "chapter": "第18章 · 分歧",
+      "script": "b18_1d.txt",
+      "label": "*start",
+      "count": 148,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n49",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n40": {
+      "title": "第18章 · 分歧 · B18_2a",
+      "chapter": "第18章 · 分歧",
+      "script": "b18_2a.txt",
+      "label": "*B18_2a",
+      "count": 206,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n41",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n41": {
+      "title": "第18章 · 分歧 · B18_2_1_a",
+      "chapter": "第18章 · 分歧",
+      "script": "b18_2a.txt",
+      "label": "*B18_2_1_a",
+      "count": 18,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n42",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n42": {
+      "title": "第18章 · 分歧 · B18_2_1_c",
+      "chapter": "第18章 · 分歧",
+      "script": "b18_2a.txt",
+      "label": "*B18_2_1_c",
+      "count": 3,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n43",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n43": {
+      "title": "第18章 · 分歧 · dummy1",
+      "chapter": "第18章 · 分歧",
+      "script": "b18_2a.txt",
+      "label": "*dummy1",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n44",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n44": {
+      "title": "第18章 · 分歧 · conf",
+      "chapter": "第18章 · 分歧",
+      "script": "b18_2a.txt",
+      "label": "*conf",
+      "count": 31,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n45",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n45": {
+      "title": "第18章 · 分歧 · B18_2_2_b",
+      "chapter": "第18章 · 分歧",
+      "script": "b18_2a.txt",
+      "label": "*B18_2_2_b",
+      "count": 12,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n46",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n46": {
+      "title": "第18章 · 分歧 · B18_2_2_c",
+      "chapter": "第18章 · 分歧",
+      "script": "b18_2a.txt",
+      "label": "*B18_2_2_c",
+      "count": 91,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n47",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n47": {
+      "title": "第18章 · 分歧 · dummyselect1",
+      "chapter": "第18章 · 分歧",
+      "script": "b18_2a.txt",
+      "label": "*dummyselect1",
+      "count": 0,
+      "ops": [],
+      "effects": [
+        [
+          "titleBg",
+          "=",
+          1
+        ]
+      ],
+      "nexts": [
+        {
+          "to": "n48",
+          "when": null
+        }
+      ],
+      "choices": [
+        {
+          "text": "重新选择。",
+          "to": "n48",
+          "effects": [
+            [
+              "loop1",
+              "=",
+              1
+            ],
+            [
+              "loop_sr",
+              "=",
+              1
+            ]
+          ]
+        }
+      ],
+      "complete": [
+        "loop1"
+      ]
+    },
+    "n48": {
+      "title": "第18章 · 分歧 · dummy3",
+      "chapter": "第18章 · 分歧",
+      "script": "b18_2a.txt",
+      "label": "*dummy3",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n34",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n49": {
+      "title": "第19章 · 天线 · start",
+      "chapter": "第19章 · 天线",
+      "script": "b19.txt",
+      "label": "*start",
+      "count": 255,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n50",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n50": {
+      "title": "第19章 · 天线 · B19_1_a",
+      "chapter": "第19章 · 天线",
+      "script": "b19.txt",
+      "label": "*B19_1_a",
+      "count": 94,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n51",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n51": {
+      "title": "第20章 · 天线 · start",
+      "chapter": "第20章 · 天线",
+      "script": "b20.txt",
+      "label": "*start",
+      "count": 0,
+      "ops": [],
+      "effects": [
+        [
+          "exvoice_sr",
+          "=",
+          1
+        ]
+      ],
+      "nexts": [
+        {
+          "to": "n52",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n52": {
+      "title": "第20章 · 天线 · dummy1",
+      "chapter": "第20章 · 天线",
+      "script": "b20.txt",
+      "label": "*dummy1",
+      "count": 89,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n53",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n53": {
+      "title": "第20章 · 天线 · B20_1_a",
+      "chapter": "第20章 · 天线",
+      "script": "b20.txt",
+      "label": "*B20_1_a",
+      "count": 40,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n54",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n54": {
+      "title": "第20章 · 天线 · B20_1_c",
+      "chapter": "第20章 · 天线",
+      "script": "b20.txt",
+      "label": "*B20_1_c",
+      "count": 158,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n55",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n55": {
+      "title": "第21章 · 尾声 · start",
+      "chapter": "第21章 · 尾声",
+      "script": "b21.txt",
+      "label": "*start",
+      "count": 45,
+      "ops": [],
+      "effects": [
+        [
+          "clear_true",
+          "=",
+          1
+        ],
+        [
+          "cf_sr",
+          "=",
+          1
+        ],
+        [
+          "titleBg",
+          "=",
+          2
+        ]
+      ],
+      "nexts": [
+        {
+          "to": "@end",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": [
+        "true"
+      ]
+    }
+  },
+  "migrations": {}
+}

@@ -1,0 +1,570 @@
+{
+  "patchSource": "I:\\galgame\\补丁\\9-nine-雪色雪花雪之痕\\unencrypted.xp3",
+  "baseSource": "G:\\SteamLibrary\\steamapps\\common\\9-nine-Episode 4\\data.xp3",
+  "scriptsTotal": 52,
+  "origScenesTotal": 229,
+  "patchScenesTotal": 229,
+  "origTextsTotal": 14538,
+  "patchTextsTotal": 14538,
+  "missingCnTotal": 0,
+  "xratedMode": false,
+  "activeNonR18Scenes": 212,
+  "activeNonR18Texts": 12665,
+  "excludedR18Scenes": [
+    {
+      "script": "d10b.txt",
+      "label": "*start",
+      "texts": 29
+    },
+    {
+      "script": "d10d.txt",
+      "label": "*start",
+      "texts": 13
+    },
+    {
+      "script": "d10d.txt",
+      "label": "*replay_hmy01",
+      "texts": 577
+    },
+    {
+      "script": "d10d.txt",
+      "label": "*dummy1",
+      "texts": 65
+    },
+    {
+      "script": "d11b.txt",
+      "label": "*start",
+      "texts": 83
+    },
+    {
+      "script": "d11b.txt",
+      "label": "*replay_hmy02",
+      "texts": 464
+    },
+    {
+      "script": "d11b.txt",
+      "label": "*dummy1",
+      "texts": 131
+    },
+    {
+      "script": "d11d.txt",
+      "label": "*start",
+      "texts": 12
+    },
+    {
+      "script": "d21b.txt",
+      "label": "*start",
+      "texts": 33
+    },
+    {
+      "script": "d21b.txt",
+      "label": "*replay_hmy03",
+      "texts": 136
+    },
+    {
+      "script": "d21b.txt",
+      "label": "*dummy1",
+      "texts": 24
+    },
+    {
+      "script": "d21b.txt",
+      "label": "*dummyselect1",
+      "texts": 0
+    },
+    {
+      "script": "d21b.txt",
+      "label": "*sel1",
+      "texts": 4
+    },
+    {
+      "script": "d21b.txt",
+      "label": "*sel2",
+      "texts": 4
+    },
+    {
+      "script": "d21b.txt",
+      "label": "*dummy2",
+      "texts": 5
+    },
+    {
+      "script": "d21b.txt",
+      "label": "*conf",
+      "texts": 176
+    },
+    {
+      "script": "d21c.txt",
+      "label": "*d21c_adult",
+      "texts": 117
+    }
+  ],
+  "perScript": [
+    {
+      "script": "d01.txt",
+      "origScenes": 32,
+      "patchScenes": 32,
+      "origTexts": 350,
+      "patchTexts": 350,
+      "missingCn": 0,
+      "coveragePct": 100.0
+    },
+    {
+      "script": "d02_1.txt",
+      "origScenes": 8,
+      "patchScenes": 8,
+      "origTexts": 222,
+      "patchTexts": 222,
+      "missingCn": 0,
+      "coveragePct": 100.0
+    },
+    {
+      "script": "d02_2.txt",
+      "origScenes": 8,
+      "patchScenes": 8,
+      "origTexts": 134,
+      "patchTexts": 134,
+      "missingCn": 0,
+      "coveragePct": 100.0
+    },
+    {
+      "script": "d02_3.txt",
+      "origScenes": 8,
+      "patchScenes": 8,
+      "origTexts": 143,
+      "patchTexts": 143,
+      "missingCn": 0,
+      "coveragePct": 100.0
+    },
+    {
+      "script": "d03.txt",
+      "origScenes": 8,
+      "patchScenes": 8,
+      "origTexts": 564,
+      "patchTexts": 564,
+      "missingCn": 0,
+      "coveragePct": 100.0
+    },
+    {
+      "script": "d04a.txt",
+      "origScenes": 2,
+      "patchScenes": 2,
+      "origTexts": 485,
+      "patchTexts": 485,
+      "missingCn": 0,
+      "coveragePct": 100.0
+    },
+    {
+      "script": "d04b.txt",
+      "origScenes": 1,
+      "patchScenes": 1,
+      "origTexts": 524,
+      "patchTexts": 524,
+      "missingCn": 0,
+      "coveragePct": 100.0
+    },
+    {
+      "script": "d05a.txt",
+      "origScenes": 2,
+      "patchScenes": 2,
+      "origTexts": 355,
+      "patchTexts": 355,
+      "missingCn": 0,
+      "coveragePct": 100.0
+    },
+    {
+      "script": "d05b.txt",
+      "origScenes": 1,
+      "patchScenes": 1,
+      "origTexts": 429,
+      "patchTexts": 429,
+      "missingCn": 0,
+      "coveragePct": 100.0
+    },
+    {
+      "script": "d06a.txt",
+      "origScenes": 2,
+      "patchScenes": 2,
+      "origTexts": 284,
+      "patchTexts": 284,
+      "missingCn": 0,
+      "coveragePct": 100.0
+    },
+    {
+      "script": "d06b.txt",
+      "origScenes": 1,
+      "patchScenes": 1,
+      "origTexts": 313,
+      "patchTexts": 313,
+      "missingCn": 0,
+      "coveragePct": 100.0
+    },
+    {
+      "script": "d06c.txt",
+      "origScenes": 1,
+      "patchScenes": 1,
+      "origTexts": 323,
+      "patchTexts": 323,
+      "missingCn": 0,
+      "coveragePct": 100.0
+    },
+    {
+      "script": "d07a.txt",
+      "origScenes": 2,
+      "patchScenes": 2,
+      "origTexts": 292,
+      "patchTexts": 292,
+      "missingCn": 0,
+      "coveragePct": 100.0
+    },
+    {
+      "script": "d07b.txt",
+      "origScenes": 1,
+      "patchScenes": 1,
+      "origTexts": 418,
+      "patchTexts": 418,
+      "missingCn": 0,
+      "coveragePct": 100.0
+    },
+    {
+      "script": "d07c.txt",
+      "origScenes": 1,
+      "patchScenes": 1,
+      "origTexts": 172,
+      "patchTexts": 172,
+      "missingCn": 0,
+      "coveragePct": 100.0
+    },
+    {
+      "script": "d08a.txt",
+      "origScenes": 2,
+      "patchScenes": 2,
+      "origTexts": 475,
+      "patchTexts": 475,
+      "missingCn": 0,
+      "coveragePct": 100.0
+    },
+    {
+      "script": "d08b.txt",
+      "origScenes": 1,
+      "patchScenes": 1,
+      "origTexts": 277,
+      "patchTexts": 277,
+      "missingCn": 0,
+      "coveragePct": 100.0
+    },
+    {
+      "script": "d09a.txt",
+      "origScenes": 2,
+      "patchScenes": 2,
+      "origTexts": 319,
+      "patchTexts": 319,
+      "missingCn": 0,
+      "coveragePct": 100.0
+    },
+    {
+      "script": "d09b.txt",
+      "origScenes": 1,
+      "patchScenes": 1,
+      "origTexts": 475,
+      "patchTexts": 475,
+      "missingCn": 0,
+      "coveragePct": 100.0
+    },
+    {
+      "script": "d10a.txt",
+      "origScenes": 3,
+      "patchScenes": 3,
+      "origTexts": 665,
+      "patchTexts": 665,
+      "missingCn": 0,
+      "coveragePct": 100.0
+    },
+    {
+      "script": "d10b.txt",
+      "origScenes": 1,
+      "patchScenes": 1,
+      "origTexts": 29,
+      "patchTexts": 29,
+      "missingCn": 0,
+      "coveragePct": 100.0
+    },
+    {
+      "script": "d10c.txt",
+      "origScenes": 2,
+      "patchScenes": 2,
+      "origTexts": 436,
+      "patchTexts": 436,
+      "missingCn": 0,
+      "coveragePct": 100.0
+    },
+    {
+      "script": "d10d.txt",
+      "origScenes": 3,
+      "patchScenes": 3,
+      "origTexts": 655,
+      "patchTexts": 655,
+      "missingCn": 0,
+      "coveragePct": 100.0
+    },
+    {
+      "script": "d11a.txt",
+      "origScenes": 3,
+      "patchScenes": 3,
+      "origTexts": 110,
+      "patchTexts": 110,
+      "missingCn": 0,
+      "coveragePct": 100.0
+    },
+    {
+      "script": "d11b.txt",
+      "origScenes": 3,
+      "patchScenes": 3,
+      "origTexts": 678,
+      "patchTexts": 678,
+      "missingCn": 0,
+      "coveragePct": 100.0
+    },
+    {
+      "script": "d11c.txt",
+      "origScenes": 2,
+      "patchScenes": 2,
+      "origTexts": 29,
+      "patchTexts": 29,
+      "missingCn": 0,
+      "coveragePct": 100.0
+    },
+    {
+      "script": "d11d.txt",
+      "origScenes": 1,
+      "patchScenes": 1,
+      "origTexts": 12,
+      "patchTexts": 12,
+      "missingCn": 0,
+      "coveragePct": 100.0
+    },
+    {
+      "script": "d11e.txt",
+      "origScenes": 1,
+      "patchScenes": 1,
+      "origTexts": 217,
+      "patchTexts": 217,
+      "missingCn": 0,
+      "coveragePct": 100.0
+    },
+    {
+      "script": "d12a.txt",
+      "origScenes": 2,
+      "patchScenes": 2,
+      "origTexts": 397,
+      "patchTexts": 397,
+      "missingCn": 0,
+      "coveragePct": 100.0
+    },
+    {
+      "script": "d12b.txt",
+      "origScenes": 1,
+      "patchScenes": 1,
+      "origTexts": 300,
+      "patchTexts": 300,
+      "missingCn": 0,
+      "coveragePct": 100.0
+    },
+    {
+      "script": "d12c.txt",
+      "origScenes": 1,
+      "patchScenes": 1,
+      "origTexts": 327,
+      "patchTexts": 327,
+      "missingCn": 0,
+      "coveragePct": 100.0
+    },
+    {
+      "script": "d12d.txt",
+      "origScenes": 1,
+      "patchScenes": 1,
+      "origTexts": 346,
+      "patchTexts": 346,
+      "missingCn": 0,
+      "coveragePct": 100.0
+    },
+    {
+      "script": "d12e.txt",
+      "origScenes": 1,
+      "patchScenes": 1,
+      "origTexts": 160,
+      "patchTexts": 160,
+      "missingCn": 0,
+      "coveragePct": 100.0
+    },
+    {
+      "script": "d13.txt",
+      "origScenes": 2,
+      "patchScenes": 2,
+      "origTexts": 146,
+      "patchTexts": 146,
+      "missingCn": 0,
+      "coveragePct": 100.0
+    },
+    {
+      "script": "d14.txt",
+      "origScenes": 10,
+      "patchScenes": 10,
+      "origTexts": 370,
+      "patchTexts": 370,
+      "missingCn": 0,
+      "coveragePct": 100.0
+    },
+    {
+      "script": "d15.txt",
+      "origScenes": 2,
+      "patchScenes": 2,
+      "origTexts": 39,
+      "patchTexts": 39,
+      "missingCn": 0,
+      "coveragePct": 100.0
+    },
+    {
+      "script": "d16.txt",
+      "origScenes": 8,
+      "patchScenes": 8,
+      "origTexts": 249,
+      "patchTexts": 249,
+      "missingCn": 0,
+      "coveragePct": 100.0
+    },
+    {
+      "script": "d17.txt",
+      "origScenes": 10,
+      "patchScenes": 10,
+      "origTexts": 196,
+      "patchTexts": 196,
+      "missingCn": 0,
+      "coveragePct": 100.0
+    },
+    {
+      "script": "d18.txt",
+      "origScenes": 4,
+      "patchScenes": 4,
+      "origTexts": 470,
+      "patchTexts": 470,
+      "missingCn": 0,
+      "coveragePct": 100.0
+    },
+    {
+      "script": "d19.txt",
+      "origScenes": 2,
+      "patchScenes": 2,
+      "origTexts": 93,
+      "patchTexts": 93,
+      "missingCn": 0,
+      "coveragePct": 100.0
+    },
+    {
+      "script": "d20_0.txt",
+      "origScenes": 9,
+      "patchScenes": 9,
+      "origTexts": 117,
+      "patchTexts": 117,
+      "missingCn": 0,
+      "coveragePct": 100.0
+    },
+    {
+      "script": "d20_1.txt",
+      "origScenes": 8,
+      "patchScenes": 8,
+      "origTexts": 61,
+      "patchTexts": 61,
+      "missingCn": 0,
+      "coveragePct": 100.0
+    },
+    {
+      "script": "d20_2.txt",
+      "origScenes": 8,
+      "patchScenes": 8,
+      "origTexts": 26,
+      "patchTexts": 26,
+      "missingCn": 0,
+      "coveragePct": 100.0
+    },
+    {
+      "script": "d20_3.txt",
+      "origScenes": 8,
+      "patchScenes": 8,
+      "origTexts": 38,
+      "patchTexts": 38,
+      "missingCn": 0,
+      "coveragePct": 100.0
+    },
+    {
+      "script": "d20_4.txt",
+      "origScenes": 8,
+      "patchScenes": 8,
+      "origTexts": 33,
+      "patchTexts": 33,
+      "missingCn": 0,
+      "coveragePct": 100.0
+    },
+    {
+      "script": "d20_5a.txt",
+      "origScenes": 2,
+      "patchScenes": 2,
+      "origTexts": 575,
+      "patchTexts": 575,
+      "missingCn": 0,
+      "coveragePct": 100.0
+    },
+    {
+      "script": "d20_5b.txt",
+      "origScenes": 19,
+      "patchScenes": 19,
+      "origTexts": 243,
+      "patchTexts": 243,
+      "missingCn": 0,
+      "coveragePct": 100.0
+    },
+    {
+      "script": "d21a.txt",
+      "origScenes": 5,
+      "patchScenes": 5,
+      "origTexts": 246,
+      "patchTexts": 246,
+      "missingCn": 0,
+      "coveragePct": 100.0
+    },
+    {
+      "script": "d21b.txt",
+      "origScenes": 8,
+      "patchScenes": 8,
+      "origTexts": 382,
+      "patchTexts": 382,
+      "missingCn": 0,
+      "coveragePct": 100.0
+    },
+    {
+      "script": "d21c.txt",
+      "origScenes": 3,
+      "patchScenes": 3,
+      "origTexts": 248,
+      "patchTexts": 248,
+      "missingCn": 0,
+      "coveragePct": 100.0
+    },
+    {
+      "script": "d22.txt",
+      "origScenes": 2,
+      "patchScenes": 2,
+      "origTexts": 66,
+      "patchTexts": 66,
+      "missingCn": 0,
+      "coveragePct": 100.0
+    },
+    {
+      "script": "d23.txt",
+      "origScenes": 2,
+      "patchScenes": 2,
+      "origTexts": 25,
+      "patchTexts": 25,
+      "missingCn": 0,
+      "coveragePct": 100.0
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "episode": "ep3",
+  "scripts": 48,
+  "nodes": 78,
+  "storyChunks": 101,
+  "maxChunkBytes": 20473,
+  "imageMapCount": 552,
+  "galleryGroups": 18,
+  "galleryVariants": 100,
+  "checkedImageFiles": 228,
+  "opFrames": 493,
+  "audioTracks": 2,
+  "fontGlyphs": 2426,
+  "fontStringsVerified": 29198,
+  "stop1ZipBytes": 9788967,
+  "stop1Entries": 846,
+  "projectedZipBytes": 9908967,
+  "projectedEntries": 866,
+  "estimatedPeakRamBytes": 2697856
+}

@@ -1,0 +1,13 @@
+{
+  "font": "NineEp3WatchText",
+  "sourceArchive": "cafestella data.xp3#31 (SourceHanSansSC-Regular.otf, ZHS baseline punctuation + baked locl ZHS)",
+  "zhsLoclCmapRemaps": 22,
+  "desubroutinize": true,
+  "hinting": false,
+  "globalSubrs": 0,
+  "codepoints": 2425,
+  "glyphs": 2426,
+  "missingChars": [],
+  "fontBytes": 473184,
+  "path": "/common/nine-text.otf"
+}

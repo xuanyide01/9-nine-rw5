@@ -1,0 +1,108 @@
+{
+  "limits": {
+    "maxPackageBytes": 10000000,
+    "maxEntries": 4100,
+    "maxRuntimeRamBytes": 10485760
+  },
+  "stop1Measured": {
+    "entries": 944,
+    "rawBytes": 10709982,
+    "zipBytes": 9766926
+  },
+  "groups": {
+    "imagesTotal": {
+      "entries": 847,
+      "rawBytes": 8010018,
+      "zipBytes": 8016971
+    },
+    "audioTotal": {
+      "entries": 2,
+      "rawBytes": 1011177,
+      "zipBytes": 1010310
+    },
+    "textFontOtherTotal": {
+      "entries": 95,
+      "rawBytes": 1688787,
+      "zipBytes": 739799
+    }
+  },
+  "breakdown": [
+    {
+      "key": "images_static",
+      "label": "Images: BG / EV CG / SD CG (JPEG q80, <=432x286)",
+      "entries": 144,
+      "rawBytes": 3102950,
+      "zipBytes": 3111336
+    },
+    {
+      "key": "images_portraits",
+      "label": "Images: Portrait Bodies (256-color PNG)",
+      "entries": 53,
+      "rawBytes": 801386,
+      "zipBytes": 806037
+    },
+    {
+      "key": "images_faces",
+      "label": "Images: Portrait Expression Atlases (256x256 256-color PNG)",
+      "entries": 13,
+      "rawBytes": 240676,
+      "zipBytes": 239789
+    },
+    {
+      "key": "images_ui",
+      "label": "Images: 9-nine- HD UI Assets & 192x192 App Icon",
+      "entries": 14,
+      "rawBytes": 174920,
+      "zipBytes": 169134
+    },
+    {
+      "key": "opening_frames",
+      "label": "Images: OP Video Frames (384x216 JPEG q70 @ 6fps)",
+      "entries": 623,
+      "rawBytes": 3690086,
+      "zipBytes": 3690675
+    },
+    {
+      "key": "audio",
+      "label": "Audio: Unified Title/Menu + OP (36 kbps Opus)",
+      "entries": 2,
+      "rawBytes": 1011177,
+      "zipBytes": 1010310
+    },
+    {
+      "key": "story_chunks",
+      "label": "Text/Data: Story Chunks (<=20 KiB UTF-8 JSON)",
+      "entries": 87,
+      "rawBytes": 1220095,
+      "zipBytes": 355509
+    },
+    {
+      "key": "text_other",
+      "label": "Text/Font/Meta: graph.js + gallery.txt + subset OTF",
+      "entries": 8,
+      "rawBytes": 468692,
+      "zipBytes": 384290
+    }
+  ],
+  "appCodeEstimate": {
+    "entries": 20,
+    "zipBytes": 120000
+  },
+  "projectedTotal": {
+    "entries": 964,
+    "zipBytes": 9886926,
+    "remainingZipBytes": 113074,
+    "remainingEntries": 3136
+  },
+  "runtimeRamEstimate": {
+    "ramCeilingBytes": 10485760,
+    "bgFramebufferBytes": 419904,
+    "titleBgFramebufferBytes": 888192,
+    "max3PortraitsBytes": 641520,
+    "max3AtlasesBytes": 786432,
+    "opSingleFrameBytes": 331776,
+    "fontWorkingBytes": 434840,
+    "graphAndChunkHeapEstBytes": 350000,
+    "estimatedPeakAssetHeapBytes": 2697856
+  }
+}

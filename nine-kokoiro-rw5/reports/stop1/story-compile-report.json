@@ -1,0 +1,43 @@
+{
+  "scriptsCompiled": 17,
+  "activeNodes": 74,
+  "excludedR18Scenes": 6,
+  "framesTotal": 8049,
+  "choicesTotal": 9,
+  "imageRequestsTotal": 379,
+  "maxSpritesPerFrame": 3,
+  "opNodes": [
+    {
+      "node": "n24",
+      "script": "a04.txt",
+      "at": [
+        614
+      ]
+    }
+  ],
+  "omittedMovies": [
+    {
+      "scene": "n70",
+      "script": "a16.txt",
+      "file": "nine_ed.mpg",
+      "atFrame": 235
+    }
+  ],
+  "bgmRefsInStory": [
+    "bgm01",
+    "bgm02",
+    "bgm03",
+    "bgm04",
+    "bgm05",
+    "bgm06",
+    "bgm07",
+    "bgm08",
+    "bgm09",
+    "bgm10",
+    "bgm11",
+    "bgm12",
+    "bgm13",
+    "bgm14"
+  ],
+  "warnings": []
+}

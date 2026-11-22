@@ -1,0 +1,5511 @@
+{
+  "version": 1,
+  "start": "n0",
+  "endings": [
+    {
+      "id": "loop1",
+      "name": "分枝观测 · 中盘分支",
+      "description": "跨越绝望节点，解锁主视觉 2"
+    },
+    {
+      "id": "true",
+      "name": "结城希亚 · 真结局",
+      "description": "达成结城希亚路线最终结局"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "d01",
+      "script": "d01.txt",
+      "title": "第01章",
+      "node": "n0",
+      "preview": "「嗨，午安啊。还是应该说晚安呢」"
+    },
+    {
+      "id": "d02_1",
+      "script": "d02_1.txt",
+      "title": "第02章 · 分枝观测",
+      "node": "n32",
+      "preview": "「……作战是？」"
+    },
+    {
+      "id": "d03",
+      "script": "d03.txt",
+      "title": "第03章",
+      "node": "n56",
+      "preview": "「回来了呢，欢迎」"
+    },
+    {
+      "id": "d04a",
+      "script": "d04a.txt",
+      "title": "第04章",
+      "node": "n64",
+      "preview": "「哦，总算来了！」"
+    },
+    {
+      "id": "d05a",
+      "script": "d05a.txt",
+      "title": "第05章",
+      "node": "n67",
+      "preview": "「早啊─！」"
+    },
+    {
+      "id": "d06a",
+      "script": "d06a.txt",
+      "title": "第06章",
+      "node": "n70",
+      "preview": "「哦、来了。早啊～」"
+    },
+    {
+      "id": "d07a",
+      "script": "d07a.txt",
+      "title": "第07章",
+      "node": "n74",
+      "preview": "在出发去学校之前，我先确认了网络新闻。"
+    },
+    {
+      "id": "d08a",
+      "script": "d08a.txt",
+      "title": "第08章",
+      "node": "n78",
+      "preview": "「要发讲义咯─。我没有仔细算，请后面的同学左右调节数量─"
+    },
+    {
+      "id": "d09a",
+      "script": "d09a.txt",
+      "title": "第09章",
+      "node": "n81",
+      "preview": "「那么，开始作战会议吧！」"
+    },
+    {
+      "id": "d10a",
+      "script": "d10a.txt",
+      "title": "第10章",
+      "node": "n84",
+      "preview": "在希亚因为幻体Cosplay而兴奋的隔天，我集合了大家，"
+    },
+    {
+      "id": "d11a",
+      "script": "d11a.txt",
+      "title": "第11章",
+      "node": "n89",
+      "preview": "「…………」"
+    },
+    {
+      "id": "d12a",
+      "script": "d12a.txt",
+      "title": "第12章",
+      "node": "n95",
+      "preview": "黄金周结束，五月也差不多过了三分之二。"
+    },
+    {
+      "id": "d13",
+      "script": "d13.txt",
+      "title": "第13章 · 决裂",
+      "node": "n101",
+      "preview": "――两天后。"
+    },
+    {
+      "id": "d14",
+      "script": "d14.txt",
+      "title": "第14章 · 觉醒",
+      "node": "n103",
+      "preview": "「指令……即刻行动！」"
+    },
+    {
+      "id": "d15",
+      "script": "d15.txt",
+      "title": "第15章",
+      "node": "n113",
+      "preview": "「欢迎回来」"
+    },
+    {
+      "id": "d16",
+      "script": "d16.txt",
+      "title": "第16章",
+      "node": "n115",
+      "preview": "「翔哥～我拿过来咧～」"
+    },
+    {
+      "id": "d17",
+      "script": "d17.txt",
+      "title": "第17章",
+      "node": "n123",
+      "preview": "「那么，开始进行作战会议吧！」"
+    },
+    {
+      "id": "d18",
+      "script": "d18.txt",
+      "title": "第18章",
+      "node": "n133",
+      "preview": "「翔哥～我拿过来咧～」"
+    },
+    {
+      "id": "d19",
+      "script": "d19.txt",
+      "title": "第19章",
+      "node": "n137",
+      "preview": "「……」"
+    },
+    {
+      "id": "d20_0",
+      "script": "d20_0.txt",
+      "title": "第20章 · 全分枝汇流",
+      "node": "n139",
+      "preview": "「……」"
+    },
+    {
+      "id": "d21a",
+      "script": "d21a.txt",
+      "title": "第21章 · 终章前奏",
+      "node": "n201",
+      "preview": "在希亚淋浴完以前，我心不在焉地看着电影。"
+    },
+    {
+      "id": "d22",
+      "script": "d22.txt",
+      "title": "第22章 · 终章",
+      "node": "n208",
+      "preview": "五月二十日。"
+    },
+    {
+      "id": "d23",
+      "script": "d23.txt",
+      "title": "第23章 · 尾声",
+      "node": "n210",
+      "preview": "「欢迎回来」"
+    }
+  ],
+  "nodes": {
+    "n0": {
+      "title": "第01章 · start",
+      "chapter": "第01章",
+      "script": "d01.txt",
+      "label": "*start",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n1",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n1": {
+      "title": "第01章 · dummy1",
+      "chapter": "第01章",
+      "script": "d01.txt",
+      "label": "*dummy1",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n2",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n2": {
+      "title": "第01章 · dummy2",
+      "chapter": "第01章",
+      "script": "d01.txt",
+      "label": "*dummy2",
+      "count": 19,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n3",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n3": {
+      "title": "第01章 · dummy3",
+      "chapter": "第01章",
+      "script": "d01.txt",
+      "label": "*dummy3",
+      "count": 0,
+      "ops": [],
+      "effects": [
+        [
+          "so01",
+          "=",
+          1
+        ]
+      ],
+      "nexts": [
+        {
+          "to": "n4",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n4": {
+      "title": "第01章 · dummy4",
+      "chapter": "第01章",
+      "script": "d01.txt",
+      "label": "*dummy4",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n5",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n5": {
+      "title": "第01章 · dummyselect1",
+      "chapter": "第01章",
+      "script": "d01.txt",
+      "label": "*dummyselect1",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n6",
+          "when": null
+        }
+      ],
+      "choices": [
+        {
+          "text": "苏菲空间 · 分枝观测",
+          "to": "n6",
+          "effects": [
+            [
+              "flavor_n5",
+              "=",
+              0
+            ]
+          ]
+        }
+      ],
+      "complete": []
+    },
+    "n6": {
+      "title": "第01章 · dummy5",
+      "chapter": "第01章",
+      "script": "d01.txt",
+      "label": "*dummy5",
+      "count": 19,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n7",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n7": {
+      "title": "第01章 · dummyselect2",
+      "chapter": "第01章",
+      "script": "d01.txt",
+      "label": "*dummyselect2",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n8",
+          "when": null
+        }
+      ],
+      "choices": [
+        {
+          "text": "都的分枝 · 一切的起源",
+          "to": "n8",
+          "effects": [
+            [
+              "flavor_n7",
+              "=",
+              0
+            ]
+          ]
+        }
+      ],
+      "complete": []
+    },
+    "n8": {
+      "title": "第01章 · dummy6",
+      "chapter": "第01章",
+      "script": "d01.txt",
+      "label": "*dummy6",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n9",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n9": {
+      "title": "第01章 · dummy7",
+      "chapter": "第01章",
+      "script": "d01.txt",
+      "label": "*dummy7",
+      "count": 22,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n10",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n10": {
+      "title": "第01章 · dummyselect3",
+      "chapter": "第01章",
+      "script": "d01.txt",
+      "label": "*dummyselect3",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n11",
+          "when": null
+        }
+      ],
+      "choices": [
+        {
+          "text": "安装记忆。",
+          "to": "n11",
+          "effects": [
+            [
+              "flavor_n10",
+              "=",
+              0
+            ]
+          ]
+        }
+      ],
+      "complete": []
+    },
+    "n11": {
+      "title": "第01章 · dummy8",
+      "chapter": "第01章",
+      "script": "d01.txt",
+      "label": "*dummy8",
+      "count": 124,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n12",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n12": {
+      "title": "第01章 · dummyselect4",
+      "chapter": "第01章",
+      "script": "d01.txt",
+      "label": "*dummyselect4",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n13",
+          "when": null
+        }
+      ],
+      "choices": [
+        {
+          "text": "苏菲空间 · 分枝观测",
+          "to": "n13",
+          "effects": [
+            [
+              "flavor_n12",
+              "=",
+              0
+            ]
+          ]
+        }
+      ],
+      "complete": []
+    },
+    "n13": {
+      "title": "第01章 · dummy9",
+      "chapter": "第01章",
+      "script": "d01.txt",
+      "label": "*dummy9",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n14",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n14": {
+      "title": "第01章 · dummy10",
+      "chapter": "第01章",
+      "script": "d01.txt",
+      "label": "*dummy10",
+      "count": 15,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n15",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n15": {
+      "title": "第01章 · dummy11",
+      "chapter": "第01章",
+      "script": "d01.txt",
+      "label": "*dummy11",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n16",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n16": {
+      "title": "第01章 · dummy12",
+      "chapter": "第01章",
+      "script": "d01.txt",
+      "label": "*dummy12",
+      "count": 3,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n17",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n17": {
+      "title": "第01章 · dummy13",
+      "chapter": "第01章",
+      "script": "d01.txt",
+      "label": "*dummy13",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n18",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n18": {
+      "title": "第01章 · dummy14",
+      "chapter": "第01章",
+      "script": "d01.txt",
+      "label": "*dummy14",
+      "count": 3,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n19",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n19": {
+      "title": "第01章 · dummy15",
+      "chapter": "第01章",
+      "script": "d01.txt",
+      "label": "*dummy15",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n20",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n20": {
+      "title": "第01章 · dummy16",
+      "chapter": "第01章",
+      "script": "d01.txt",
+      "label": "*dummy16",
+      "count": 19,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n21",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n21": {
+      "title": "第01章 · dummyselect5",
+      "chapter": "第01章",
+      "script": "d01.txt",
+      "label": "*dummyselect5",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n22",
+          "when": null
+        }
+      ],
+      "choices": [
+        {
+          "text": "春风的分枝 · 觉醒 决胜负",
+          "to": "n22",
+          "effects": [
+            [
+              "flavor_n21",
+              "=",
+              0
+            ]
+          ]
+        }
+      ],
+      "complete": []
+    },
+    "n22": {
+      "title": "第01章 · dummy17",
+      "chapter": "第01章",
+      "script": "d01.txt",
+      "label": "*dummy17",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n23",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n23": {
+      "title": "第01章 · dummy18",
+      "chapter": "第01章",
+      "script": "d01.txt",
+      "label": "*dummy18",
+      "count": 35,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n24",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n24": {
+      "title": "第01章 · dummyselect6",
+      "chapter": "第01章",
+      "script": "d01.txt",
+      "label": "*dummyselect6",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n25",
+          "when": null
+        }
+      ],
+      "choices": [
+        {
+          "text": "安装记忆。",
+          "to": "n25",
+          "effects": [
+            [
+              "flavor_n24",
+              "=",
+              0
+            ]
+          ]
+        }
+      ],
+      "complete": []
+    },
+    "n25": {
+      "title": "第01章 · dummy19",
+      "chapter": "第01章",
+      "script": "d01.txt",
+      "label": "*dummy19",
+      "count": 62,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n26",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n26": {
+      "title": "第01章 · dummyselect7",
+      "chapter": "第01章",
+      "script": "d01.txt",
+      "label": "*dummyselect7",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n27",
+          "when": null
+        }
+      ],
+      "choices": [
+        {
+          "text": "苏菲空间 · 分枝观测",
+          "to": "n27",
+          "effects": [
+            [
+              "flavor_n26",
+              "=",
+              0
+            ]
+          ]
+        }
+      ],
+      "complete": []
+    },
+    "n27": {
+      "title": "第01章 · dummy20",
+      "chapter": "第01章",
+      "script": "d01.txt",
+      "label": "*dummy20",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n28",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n28": {
+      "title": "第01章 · dummy21",
+      "chapter": "第01章",
+      "script": "d01.txt",
+      "label": "*dummy21",
+      "count": 29,
+      "ops": [],
+      "effects": [
+        [
+          "D02_branch_1",
+          "=",
+          0
+        ],
+        [
+          "D02_branch_2",
+          "=",
+          0
+        ],
+        [
+          "D02_branch_3",
+          "=",
+          0
+        ]
+      ],
+      "nexts": [
+        {
+          "to": "n29",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n29": {
+      "title": "第01章 · dummy22",
+      "chapter": "第01章",
+      "script": "d01.txt",
+      "label": "*dummy22",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n30",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n30": {
+      "title": "第01章 · dummyselect8",
+      "chapter": "第01章",
+      "script": "d01.txt",
+      "label": "*dummyselect8",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n31",
+          "when": null
+        }
+      ],
+      "choices": [
+        {
+          "text": "都的分枝 · 犯人的自杀",
+          "to": "n31",
+          "effects": [
+            [
+              "D02_branch_1",
+              "=",
+              1
+            ],
+            [
+              "D02_branch",
+              "=",
+              1
+            ]
+          ],
+          "when": [
+            "D02_branch_1",
+            "==",
+            0
+          ]
+        },
+        {
+          "text": "天的分枝 · 瓦尔哈拉结社成立",
+          "to": "n31",
+          "effects": [
+            [
+              "D02_branch_2",
+              "=",
+              1
+            ],
+            [
+              "D02_branch",
+              "=",
+              2
+            ]
+          ],
+          "when": [
+            "D02_branch_2",
+            "==",
+            0
+          ]
+        },
+        {
+          "text": "春风的分枝 · 决行",
+          "to": "n31",
+          "effects": [
+            [
+              "D02_branch_3",
+              "=",
+              1
+            ],
+            [
+              "D02_branch",
+              "=",
+              3
+            ]
+          ],
+          "when": [
+            "D02_branch_3",
+            "==",
+            0
+          ]
+        }
+      ],
+      "complete": []
+    },
+    "n31": {
+      "title": "第01章 · dummy23",
+      "chapter": "第01章",
+      "script": "d01.txt",
+      "label": "*dummy23",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n32",
+          "when": [
+            "D02_branch",
+            "==",
+            1
+          ]
+        },
+        {
+          "to": "n40",
+          "when": [
+            "D02_branch",
+            "==",
+            2
+          ]
+        },
+        {
+          "to": "n48",
+          "when": [
+            "D02_branch",
+            "==",
+            3
+          ]
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n32": {
+      "title": "第02章 · 分枝观测 · start",
+      "chapter": "第02章 · 分枝观测",
+      "script": "d02_1.txt",
+      "label": "*start",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n33",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n33": {
+      "title": "第02章 · 分枝观测 · dummy1",
+      "chapter": "第02章 · 分枝观测",
+      "script": "d02_1.txt",
+      "label": "*dummy1",
+      "count": 30,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n34",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n34": {
+      "title": "第02章 · 分枝观测 · dummyselect1",
+      "chapter": "第02章 · 分枝观测",
+      "script": "d02_1.txt",
+      "label": "*dummyselect1",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n35",
+          "when": null
+        }
+      ],
+      "choices": [
+        {
+          "text": "安装记忆。",
+          "to": "n35",
+          "effects": [
+            [
+              "flavor_n34",
+              "=",
+              0
+            ]
+          ]
+        }
+      ],
+      "complete": []
+    },
+    "n35": {
+      "title": "第02章 · 分枝观测 · dummy2",
+      "chapter": "第02章 · 分枝观测",
+      "script": "d02_1.txt",
+      "label": "*dummy2",
+      "count": 192,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n39",
+          "when": [
+            "all",
+            [
+              "D02_branch_1",
+              "!=",
+              0
+            ],
+            [
+              "D02_branch_2",
+              "!=",
+              0
+            ],
+            [
+              "D02_branch_3",
+              "!=",
+              0
+            ]
+          ]
+        },
+        {
+          "to": "n36",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n36": {
+      "title": "第02章 · 分枝观测 · dummy3",
+      "chapter": "第02章 · 分枝观测",
+      "script": "d02_1.txt",
+      "label": "*dummy3",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n37",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n37": {
+      "title": "第02章 · 分枝观测 · dummyselect2",
+      "chapter": "第02章 · 分枝观测",
+      "script": "d02_1.txt",
+      "label": "*dummyselect2",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n38",
+          "when": null
+        }
+      ],
+      "choices": [
+        {
+          "text": "都的分枝 · 犯人的自杀",
+          "to": "n38",
+          "effects": [
+            [
+              "D02_branch_1",
+              "=",
+              1
+            ],
+            [
+              "D02_branch",
+              "=",
+              1
+            ]
+          ],
+          "when": [
+            "D02_branch_1",
+            "==",
+            0
+          ]
+        },
+        {
+          "text": "天的分枝 · 瓦尔哈拉结社成立",
+          "to": "n38",
+          "effects": [
+            [
+              "D02_branch_2",
+              "=",
+              1
+            ],
+            [
+              "D02_branch",
+              "=",
+              2
+            ]
+          ],
+          "when": [
+            "D02_branch_2",
+            "==",
+            0
+          ]
+        },
+        {
+          "text": "春风的分枝 · 决行",
+          "to": "n38",
+          "effects": [
+            [
+              "D02_branch_3",
+              "=",
+              1
+            ],
+            [
+              "D02_branch",
+              "=",
+              3
+            ]
+          ],
+          "when": [
+            "D02_branch_3",
+            "==",
+            0
+          ]
+        }
+      ],
+      "complete": []
+    },
+    "n38": {
+      "title": "第02章 · 分枝观测 · dummy4",
+      "chapter": "第02章 · 分枝观测",
+      "script": "d02_1.txt",
+      "label": "*dummy4",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n32",
+          "when": [
+            "D02_branch",
+            "==",
+            1
+          ]
+        },
+        {
+          "to": "n40",
+          "when": [
+            "D02_branch",
+            "==",
+            2
+          ]
+        },
+        {
+          "to": "n48",
+          "when": [
+            "D02_branch",
+            "==",
+            3
+          ]
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n39": {
+      "title": "第02章 · 分枝观测 · select_finish",
+      "chapter": "第02章 · 分枝观测",
+      "script": "d02_1.txt",
+      "label": "*select_finish",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n56",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n40": {
+      "title": "第02章 · 分枝观测 · start",
+      "chapter": "第02章 · 分枝观测",
+      "script": "d02_2.txt",
+      "label": "*start",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n41",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n41": {
+      "title": "第02章 · 分枝观测 · dummy1",
+      "chapter": "第02章 · 分枝观测",
+      "script": "d02_2.txt",
+      "label": "*dummy1",
+      "count": 52,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n42",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n42": {
+      "title": "第02章 · 分枝观测 · dummyselect1",
+      "chapter": "第02章 · 分枝观测",
+      "script": "d02_2.txt",
+      "label": "*dummyselect1",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n43",
+          "when": null
+        }
+      ],
+      "choices": [
+        {
+          "text": "安装记忆。",
+          "to": "n43",
+          "effects": [
+            [
+              "flavor_n42",
+              "=",
+              0
+            ]
+          ]
+        }
+      ],
+      "complete": []
+    },
+    "n43": {
+      "title": "第02章 · 分枝观测 · dummy2",
+      "chapter": "第02章 · 分枝观测",
+      "script": "d02_2.txt",
+      "label": "*dummy2",
+      "count": 82,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n47",
+          "when": [
+            "all",
+            [
+              "D02_branch_1",
+              "!=",
+              0
+            ],
+            [
+              "D02_branch_2",
+              "!=",
+              0
+            ],
+            [
+              "D02_branch_3",
+              "!=",
+              0
+            ]
+          ]
+        },
+        {
+          "to": "n44",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n44": {
+      "title": "第02章 · 分枝观测 · dummy3",
+      "chapter": "第02章 · 分枝观测",
+      "script": "d02_2.txt",
+      "label": "*dummy3",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n45",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n45": {
+      "title": "第02章 · 分枝观测 · dummyselect2",
+      "chapter": "第02章 · 分枝观测",
+      "script": "d02_2.txt",
+      "label": "*dummyselect2",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n46",
+          "when": null
+        }
+      ],
+      "choices": [
+        {
+          "text": "都的分枝 · 犯人的自杀",
+          "to": "n46",
+          "effects": [
+            [
+              "D02_branch_1",
+              "=",
+              1
+            ],
+            [
+              "D02_branch",
+              "=",
+              1
+            ]
+          ],
+          "when": [
+            "D02_branch_1",
+            "==",
+            0
+          ]
+        },
+        {
+          "text": "天的分枝 · 瓦尔哈拉结社成立",
+          "to": "n46",
+          "effects": [
+            [
+              "D02_branch_2",
+              "=",
+              1
+            ],
+            [
+              "D02_branch",
+              "=",
+              2
+            ]
+          ],
+          "when": [
+            "D02_branch_2",
+            "==",
+            0
+          ]
+        },
+        {
+          "text": "春风的分枝 · 决行",
+          "to": "n46",
+          "effects": [
+            [
+              "D02_branch_3",
+              "=",
+              1
+            ],
+            [
+              "D02_branch",
+              "=",
+              3
+            ]
+          ],
+          "when": [
+            "D02_branch_3",
+            "==",
+            0
+          ]
+        }
+      ],
+      "complete": []
+    },
+    "n46": {
+      "title": "第02章 · 分枝观测 · dummy4",
+      "chapter": "第02章 · 分枝观测",
+      "script": "d02_2.txt",
+      "label": "*dummy4",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n32",
+          "when": [
+            "D02_branch",
+            "==",
+            1
+          ]
+        },
+        {
+          "to": "n40",
+          "when": [
+            "D02_branch",
+            "==",
+            2
+          ]
+        },
+        {
+          "to": "n48",
+          "when": [
+            "D02_branch",
+            "==",
+            3
+          ]
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n47": {
+      "title": "第02章 · 分枝观测 · select_finish",
+      "chapter": "第02章 · 分枝观测",
+      "script": "d02_2.txt",
+      "label": "*select_finish",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n56",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n48": {
+      "title": "第02章 · 分枝观测 · start",
+      "chapter": "第02章 · 分枝观测",
+      "script": "d02_3.txt",
+      "label": "*start",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n49",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n49": {
+      "title": "第02章 · 分枝观测 · dummy1",
+      "chapter": "第02章 · 分枝观测",
+      "script": "d02_3.txt",
+      "label": "*dummy1",
+      "count": 49,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n50",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n50": {
+      "title": "第02章 · 分枝观测 · dummyselect1",
+      "chapter": "第02章 · 分枝观测",
+      "script": "d02_3.txt",
+      "label": "*dummyselect1",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n51",
+          "when": null
+        }
+      ],
+      "choices": [
+        {
+          "text": "安装记忆。",
+          "to": "n51",
+          "effects": [
+            [
+              "flavor_n50",
+              "=",
+              0
+            ]
+          ]
+        }
+      ],
+      "complete": []
+    },
+    "n51": {
+      "title": "第02章 · 分枝观测 · dummy2",
+      "chapter": "第02章 · 分枝观测",
+      "script": "d02_3.txt",
+      "label": "*dummy2",
+      "count": 94,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n55",
+          "when": [
+            "all",
+            [
+              "D02_branch_1",
+              "!=",
+              0
+            ],
+            [
+              "D02_branch_2",
+              "!=",
+              0
+            ],
+            [
+              "D02_branch_3",
+              "!=",
+              0
+            ]
+          ]
+        },
+        {
+          "to": "n52",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n52": {
+      "title": "第02章 · 分枝观测 · dummy3",
+      "chapter": "第02章 · 分枝观测",
+      "script": "d02_3.txt",
+      "label": "*dummy3",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n53",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n53": {
+      "title": "第02章 · 分枝观测 · dummyselect2",
+      "chapter": "第02章 · 分枝观测",
+      "script": "d02_3.txt",
+      "label": "*dummyselect2",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n54",
+          "when": null
+        }
+      ],
+      "choices": [
+        {
+          "text": "都的分枝 · 犯人的自杀",
+          "to": "n54",
+          "effects": [
+            [
+              "D02_branch_1",
+              "=",
+              1
+            ],
+            [
+              "D02_branch",
+              "=",
+              1
+            ]
+          ],
+          "when": [
+            "D02_branch_1",
+            "==",
+            0
+          ]
+        },
+        {
+          "text": "天的分枝 · 瓦尔哈拉结社成立",
+          "to": "n54",
+          "effects": [
+            [
+              "D02_branch_2",
+              "=",
+              1
+            ],
+            [
+              "D02_branch",
+              "=",
+              2
+            ]
+          ],
+          "when": [
+            "D02_branch_2",
+            "==",
+            0
+          ]
+        },
+        {
+          "text": "春风的分枝 · 决行",
+          "to": "n54",
+          "effects": [
+            [
+              "D02_branch_3",
+              "=",
+              1
+            ],
+            [
+              "D02_branch",
+              "=",
+              3
+            ]
+          ],
+          "when": [
+            "D02_branch_3",
+            "==",
+            0
+          ]
+        }
+      ],
+      "complete": []
+    },
+    "n54": {
+      "title": "第02章 · 分枝观测 · dummy4",
+      "chapter": "第02章 · 分枝观测",
+      "script": "d02_3.txt",
+      "label": "*dummy4",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n32",
+          "when": [
+            "D02_branch",
+            "==",
+            1
+          ]
+        },
+        {
+          "to": "n40",
+          "when": [
+            "D02_branch",
+            "==",
+            2
+          ]
+        },
+        {
+          "to": "n48",
+          "when": [
+            "D02_branch",
+            "==",
+            3
+          ]
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n55": {
+      "title": "第02章 · 分枝观测 · select_finish",
+      "chapter": "第02章 · 分枝观测",
+      "script": "d02_3.txt",
+      "label": "*select_finish",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n56",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n56": {
+      "title": "第03章 · start",
+      "chapter": "第03章",
+      "script": "d03.txt",
+      "label": "*start",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n57",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n57": {
+      "title": "第03章 · dummy1",
+      "chapter": "第03章",
+      "script": "d03.txt",
+      "label": "*dummy1",
+      "count": 13,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n58",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n58": {
+      "title": "第03章 · dummy2",
+      "chapter": "第03章",
+      "script": "d03.txt",
+      "label": "*dummy2",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n59",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n59": {
+      "title": "第03章 · dummyselect1",
+      "chapter": "第03章",
+      "script": "d03.txt",
+      "label": "*dummyselect1",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n60",
+          "when": null
+        }
+      ],
+      "choices": [
+        {
+          "text": "希亚的分枝 · 再度从此开始",
+          "to": "n60",
+          "effects": [
+            [
+              "flavor_n59",
+              "=",
+              0
+            ]
+          ]
+        }
+      ],
+      "complete": []
+    },
+    "n60": {
+      "title": "第03章 · dummy3",
+      "chapter": "第03章",
+      "script": "d03.txt",
+      "label": "*dummy3",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n61",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n61": {
+      "title": "第03章 · dummy4",
+      "chapter": "第03章",
+      "script": "d03.txt",
+      "label": "*dummy4",
+      "count": 3,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n62",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n62": {
+      "title": "第03章 · dummyselect2",
+      "chapter": "第03章",
+      "script": "d03.txt",
+      "label": "*dummyselect2",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n63",
+          "when": null
+        }
+      ],
+      "choices": [
+        {
+          "text": "安装记忆。",
+          "to": "n63",
+          "effects": [
+            [
+              "flavor_n62",
+              "=",
+              0
+            ]
+          ]
+        }
+      ],
+      "complete": []
+    },
+    "n63": {
+      "title": "第03章 · dummy5",
+      "chapter": "第03章",
+      "script": "d03.txt",
+      "label": "*dummy5",
+      "count": 549,
+      "ops": [
+        404
+      ],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n64",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n64": {
+      "title": "第04章 · start",
+      "chapter": "第04章",
+      "script": "d04a.txt",
+      "label": "*start",
+      "count": 0,
+      "ops": [],
+      "effects": [
+        [
+          "na01",
+          "=",
+          1
+        ]
+      ],
+      "nexts": [
+        {
+          "to": "n65",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n65": {
+      "title": "第04章 · dummy1",
+      "chapter": "第04章",
+      "script": "d04a.txt",
+      "label": "*dummy1",
+      "count": 485,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n66",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n66": {
+      "title": "第04章 · start",
+      "chapter": "第04章",
+      "script": "d04b.txt",
+      "label": "*start",
+      "count": 524,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n67",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n67": {
+      "title": "第05章 · start",
+      "chapter": "第05章",
+      "script": "d05a.txt",
+      "label": "*start",
+      "count": 0,
+      "ops": [],
+      "effects": [
+        [
+          "na02",
+          "=",
+          1
+        ]
+      ],
+      "nexts": [
+        {
+          "to": "n68",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n68": {
+      "title": "第05章 · dummy1",
+      "chapter": "第05章",
+      "script": "d05a.txt",
+      "label": "*dummy1",
+      "count": 355,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n69",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n69": {
+      "title": "第05章 · start",
+      "chapter": "第05章",
+      "script": "d05b.txt",
+      "label": "*start",
+      "count": 429,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n70",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n70": {
+      "title": "第06章 · start",
+      "chapter": "第06章",
+      "script": "d06a.txt",
+      "label": "*start",
+      "count": 0,
+      "ops": [],
+      "effects": [
+        [
+          "na03",
+          "=",
+          1
+        ]
+      ],
+      "nexts": [
+        {
+          "to": "n71",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n71": {
+      "title": "第06章 · dummy1",
+      "chapter": "第06章",
+      "script": "d06a.txt",
+      "label": "*dummy1",
+      "count": 284,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n72",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n72": {
+      "title": "第06章 · start",
+      "chapter": "第06章",
+      "script": "d06b.txt",
+      "label": "*start",
+      "count": 313,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n73",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n73": {
+      "title": "第06章 · start",
+      "chapter": "第06章",
+      "script": "d06c.txt",
+      "label": "*start",
+      "count": 323,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n74",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n74": {
+      "title": "第07章 · start",
+      "chapter": "第07章",
+      "script": "d07a.txt",
+      "label": "*start",
+      "count": 0,
+      "ops": [],
+      "effects": [
+        [
+          "na04",
+          "=",
+          1
+        ]
+      ],
+      "nexts": [
+        {
+          "to": "n75",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n75": {
+      "title": "第07章 · dummy1",
+      "chapter": "第07章",
+      "script": "d07a.txt",
+      "label": "*dummy1",
+      "count": 292,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n76",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n76": {
+      "title": "第07章 · start",
+      "chapter": "第07章",
+      "script": "d07b.txt",
+      "label": "*start",
+      "count": 418,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n77",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n77": {
+      "title": "第07章 · start",
+      "chapter": "第07章",
+      "script": "d07c.txt",
+      "label": "*start",
+      "count": 172,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n78",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n78": {
+      "title": "第08章 · start",
+      "chapter": "第08章",
+      "script": "d08a.txt",
+      "label": "*start",
+      "count": 0,
+      "ops": [],
+      "effects": [
+        [
+          "na05",
+          "=",
+          1
+        ]
+      ],
+      "nexts": [
+        {
+          "to": "n79",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n79": {
+      "title": "第08章 · dummy1",
+      "chapter": "第08章",
+      "script": "d08a.txt",
+      "label": "*dummy1",
+      "count": 475,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n80",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n80": {
+      "title": "第08章 · start",
+      "chapter": "第08章",
+      "script": "d08b.txt",
+      "label": "*start",
+      "count": 277,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n81",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n81": {
+      "title": "第09章 · start",
+      "chapter": "第09章",
+      "script": "d09a.txt",
+      "label": "*start",
+      "count": 0,
+      "ops": [],
+      "effects": [
+        [
+          "na06",
+          "=",
+          1
+        ]
+      ],
+      "nexts": [
+        {
+          "to": "n82",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n82": {
+      "title": "第09章 · dummy1",
+      "chapter": "第09章",
+      "script": "d09a.txt",
+      "label": "*dummy1",
+      "count": 319,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n83",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n83": {
+      "title": "第09章 · start",
+      "chapter": "第09章",
+      "script": "d09b.txt",
+      "label": "*start",
+      "count": 475,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n84",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n84": {
+      "title": "第10章 · start",
+      "chapter": "第10章",
+      "script": "d10a.txt",
+      "label": "*start",
+      "count": 0,
+      "ops": [],
+      "effects": [
+        [
+          "na07",
+          "=",
+          1
+        ]
+      ],
+      "nexts": [
+        {
+          "to": "n85",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n85": {
+      "title": "第10章 · dummy1",
+      "chapter": "第10章",
+      "script": "d10a.txt",
+      "label": "*dummy1",
+      "count": 649,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n86",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n86": {
+      "title": "第10章 · All_ages_version",
+      "chapter": "第10章",
+      "script": "d10a.txt",
+      "label": "*All_ages_version",
+      "count": 16,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n87",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n87": {
+      "title": "第10章 · start",
+      "chapter": "第10章",
+      "script": "d10c.txt",
+      "label": "*start",
+      "count": 399,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n88",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n88": {
+      "title": "第10章 · All_ages_version",
+      "chapter": "第10章",
+      "script": "d10c.txt",
+      "label": "*All_ages_version",
+      "count": 37,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n89",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n89": {
+      "title": "第11章 · start",
+      "chapter": "第11章",
+      "script": "d11a.txt",
+      "label": "*start",
+      "count": 0,
+      "ops": [],
+      "effects": [
+        [
+          "na08",
+          "=",
+          1
+        ]
+      ],
+      "nexts": [
+        {
+          "to": "n90",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n90": {
+      "title": "第11章 · dummy1",
+      "chapter": "第11章",
+      "script": "d11a.txt",
+      "label": "*dummy1",
+      "count": 30,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n91",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n91": {
+      "title": "第11章 · All_ages_version",
+      "chapter": "第11章",
+      "script": "d11a.txt",
+      "label": "*All_ages_version",
+      "count": 80,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n92",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n92": {
+      "title": "第11章 · start",
+      "chapter": "第11章",
+      "script": "d11c.txt",
+      "label": "*start",
+      "count": 23,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n93",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n93": {
+      "title": "第11章 · All_ages_version",
+      "chapter": "第11章",
+      "script": "d11c.txt",
+      "label": "*All_ages_version",
+      "count": 6,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n94",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n94": {
+      "title": "第11章 · start",
+      "chapter": "第11章",
+      "script": "d11e.txt",
+      "label": "*start",
+      "count": 217,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n95",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n95": {
+      "title": "第12章 · start",
+      "chapter": "第12章",
+      "script": "d12a.txt",
+      "label": "*start",
+      "count": 0,
+      "ops": [],
+      "effects": [
+        [
+          "na09",
+          "=",
+          1
+        ]
+      ],
+      "nexts": [
+        {
+          "to": "n96",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n96": {
+      "title": "第12章 · dummy1",
+      "chapter": "第12章",
+      "script": "d12a.txt",
+      "label": "*dummy1",
+      "count": 397,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n97",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n97": {
+      "title": "第12章 · start",
+      "chapter": "第12章",
+      "script": "d12b.txt",
+      "label": "*start",
+      "count": 300,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n98",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n98": {
+      "title": "第12章 · start",
+      "chapter": "第12章",
+      "script": "d12c.txt",
+      "label": "*start",
+      "count": 327,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n99",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n99": {
+      "title": "第12章 · start",
+      "chapter": "第12章",
+      "script": "d12d.txt",
+      "label": "*start",
+      "count": 346,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n100",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n100": {
+      "title": "第12章 · start",
+      "chapter": "第12章",
+      "script": "d12e.txt",
+      "label": "*start",
+      "count": 160,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n101",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n101": {
+      "title": "第13章 · 决裂 · start",
+      "chapter": "第13章 · 决裂",
+      "script": "d13.txt",
+      "label": "*start",
+      "count": 0,
+      "ops": [],
+      "effects": [
+        [
+          "na10",
+          "=",
+          1
+        ]
+      ],
+      "nexts": [
+        {
+          "to": "n102",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n102": {
+      "title": "第13章 · 决裂 · dummy1",
+      "chapter": "第13章 · 决裂",
+      "script": "d13.txt",
+      "label": "*dummy1",
+      "count": 146,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n103",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n103": {
+      "title": "第14章 · 觉醒 · start",
+      "chapter": "第14章 · 觉醒",
+      "script": "d14.txt",
+      "label": "*start",
+      "count": 0,
+      "ops": [],
+      "effects": [
+        [
+          "na11",
+          "=",
+          1
+        ]
+      ],
+      "nexts": [
+        {
+          "to": "n104",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n104": {
+      "title": "第14章 · 觉醒 · dummy1",
+      "chapter": "第14章 · 觉醒",
+      "script": "d14.txt",
+      "label": "*dummy1",
+      "count": 163,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n105",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n105": {
+      "title": "第14章 · 觉醒 · dummyselect1",
+      "chapter": "第14章 · 觉醒",
+      "script": "d14.txt",
+      "label": "*dummyselect1",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n106",
+          "when": null
+        }
+      ],
+      "choices": [
+        {
+          "text": "重新来过。",
+          "to": "n106",
+          "effects": [
+            [
+              "flavor_n105",
+              "=",
+              0
+            ]
+          ]
+        }
+      ],
+      "complete": []
+    },
+    "n106": {
+      "title": "第14章 · 觉醒 · dummy2",
+      "chapter": "第14章 · 觉醒",
+      "script": "d14.txt",
+      "label": "*dummy2",
+      "count": 2,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n107",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n107": {
+      "title": "第14章 · 觉醒 · dummyselect2",
+      "chapter": "第14章 · 觉醒",
+      "script": "d14.txt",
+      "label": "*dummyselect2",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n108",
+          "when": null
+        }
+      ],
+      "choices": [
+        {
+          "text": "安装记忆。",
+          "to": "n108",
+          "effects": [
+            [
+              "flavor_n107",
+              "=",
+              0
+            ]
+          ]
+        }
+      ],
+      "complete": []
+    },
+    "n108": {
+      "title": "第14章 · 觉醒 · dummy3",
+      "chapter": "第14章 · 觉醒",
+      "script": "d14.txt",
+      "label": "*dummy3",
+      "count": 61,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n109",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n109": {
+      "title": "第14章 · 觉醒 · dummyselect3",
+      "chapter": "第14章 · 觉醒",
+      "script": "d14.txt",
+      "label": "*dummyselect3",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n110",
+          "when": null
+        }
+      ],
+      "choices": [
+        {
+          "text": "重新来过。",
+          "to": "n110",
+          "effects": [
+            [
+              "flavor_n109",
+              "=",
+              0
+            ]
+          ]
+        }
+      ],
+      "complete": []
+    },
+    "n110": {
+      "title": "第14章 · 觉醒 · dummy4",
+      "chapter": "第14章 · 觉醒",
+      "script": "d14.txt",
+      "label": "*dummy4",
+      "count": 5,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n111",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n111": {
+      "title": "第14章 · 觉醒 · dummyselect4",
+      "chapter": "第14章 · 觉醒",
+      "script": "d14.txt",
+      "label": "*dummyselect4",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n112",
+          "when": null
+        }
+      ],
+      "choices": [
+        {
+          "text": "安装记忆。",
+          "to": "n112",
+          "effects": [
+            [
+              "flavor_n111",
+              "=",
+              0
+            ]
+          ]
+        }
+      ],
+      "complete": []
+    },
+    "n112": {
+      "title": "第14章 · 觉醒 · dummy5",
+      "chapter": "第14章 · 觉醒",
+      "script": "d14.txt",
+      "label": "*dummy5",
+      "count": 139,
+      "ops": [],
+      "effects": [
+        [
+          "loop1",
+          "=",
+          1
+        ],
+        [
+          "loop_na",
+          "=",
+          1
+        ],
+        [
+          "titleBg",
+          "=",
+          1
+        ]
+      ],
+      "nexts": [
+        {
+          "to": "n113",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": [
+        "loop1"
+      ]
+    },
+    "n113": {
+      "title": "第15章 · start",
+      "chapter": "第15章",
+      "script": "d15.txt",
+      "label": "*start",
+      "count": 0,
+      "ops": [],
+      "effects": [
+        [
+          "na14",
+          "=",
+          1
+        ]
+      ],
+      "nexts": [
+        {
+          "to": "n114",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n114": {
+      "title": "第15章 · dummy1",
+      "chapter": "第15章",
+      "script": "d15.txt",
+      "label": "*dummy1",
+      "count": 39,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n115",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n115": {
+      "title": "第16章 · start",
+      "chapter": "第16章",
+      "script": "d16.txt",
+      "label": "*start",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n116",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n116": {
+      "title": "第16章 · dummyselect1",
+      "chapter": "第16章",
+      "script": "d16.txt",
+      "label": "*dummyselect1",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n117",
+          "when": null
+        }
+      ],
+      "choices": [
+        {
+          "text": "na12",
+          "to": "n117",
+          "effects": [
+            [
+              "flavor_n116",
+              "=",
+              0
+            ]
+          ]
+        }
+      ],
+      "complete": []
+    },
+    "n117": {
+      "title": "第16章 · dummy1",
+      "chapter": "第16章",
+      "script": "d16.txt",
+      "label": "*dummy1",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n118",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n118": {
+      "title": "第16章 · dummy2",
+      "chapter": "第16章",
+      "script": "d16.txt",
+      "label": "*dummy2",
+      "count": 3,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n119",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n119": {
+      "title": "第16章 · dummyselect2",
+      "chapter": "第16章",
+      "script": "d16.txt",
+      "label": "*dummyselect2",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n120",
+          "when": null
+        }
+      ],
+      "choices": [
+        {
+          "text": "安装记忆。",
+          "to": "n120",
+          "effects": [
+            [
+              "flavor_n119",
+              "=",
+              0
+            ]
+          ]
+        }
+      ],
+      "complete": []
+    },
+    "n120": {
+      "title": "第16章 · dummy3",
+      "chapter": "第16章",
+      "script": "d16.txt",
+      "label": "*dummy3",
+      "count": 246,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n121",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n121": {
+      "title": "第16章 · dummyselect3",
+      "chapter": "第16章",
+      "script": "d16.txt",
+      "label": "*dummyselect3",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n122",
+          "when": null
+        }
+      ],
+      "choices": [
+        {
+          "text": "na13",
+          "to": "n122",
+          "effects": [
+            [
+              "flavor_n121",
+              "=",
+              0
+            ]
+          ]
+        }
+      ],
+      "complete": []
+    },
+    "n122": {
+      "title": "第16章 · dummy4",
+      "chapter": "第16章",
+      "script": "d16.txt",
+      "label": "*dummy4",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n123",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n123": {
+      "title": "第17章 · start",
+      "chapter": "第17章",
+      "script": "d17.txt",
+      "label": "*start",
+      "count": 0,
+      "ops": [],
+      "effects": [
+        [
+          "na12",
+          "=",
+          1
+        ]
+      ],
+      "nexts": [
+        {
+          "to": "n124",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n124": {
+      "title": "第17章 · dummy1",
+      "chapter": "第17章",
+      "script": "d17.txt",
+      "label": "*dummy1",
+      "count": 1,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n125",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n125": {
+      "title": "第17章 · dummyselect1",
+      "chapter": "第17章",
+      "script": "d17.txt",
+      "label": "*dummyselect1",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n126",
+          "when": null
+        }
+      ],
+      "choices": [
+        {
+          "text": "安装记忆。",
+          "to": "n126",
+          "effects": [
+            [
+              "flavor_n125",
+              "=",
+              0
+            ]
+          ]
+        }
+      ],
+      "complete": []
+    },
+    "n126": {
+      "title": "第17章 · dummy2",
+      "chapter": "第17章",
+      "script": "d17.txt",
+      "label": "*dummy2",
+      "count": 139,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n127",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n127": {
+      "title": "第17章 · dummyselect2",
+      "chapter": "第17章",
+      "script": "d17.txt",
+      "label": "*dummyselect2",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n128",
+          "when": null
+        }
+      ],
+      "choices": [
+        {
+          "text": "重新来过。",
+          "to": "n128",
+          "effects": [
+            [
+              "flavor_n127",
+              "=",
+              0
+            ]
+          ]
+        }
+      ],
+      "complete": []
+    },
+    "n128": {
+      "title": "第17章 · dummy3",
+      "chapter": "第17章",
+      "script": "d17.txt",
+      "label": "*dummy3",
+      "count": 6,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n129",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n129": {
+      "title": "第17章 · dummyselect3",
+      "chapter": "第17章",
+      "script": "d17.txt",
+      "label": "*dummyselect3",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n130",
+          "when": null
+        }
+      ],
+      "choices": [
+        {
+          "text": "安装记忆。",
+          "to": "n130",
+          "effects": [
+            [
+              "flavor_n129",
+              "=",
+              0
+            ]
+          ]
+        }
+      ],
+      "complete": []
+    },
+    "n130": {
+      "title": "第17章 · dummy4",
+      "chapter": "第17章",
+      "script": "d17.txt",
+      "label": "*dummy4",
+      "count": 50,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n131",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n131": {
+      "title": "第17章 · dummyselect4",
+      "chapter": "第17章",
+      "script": "d17.txt",
+      "label": "*dummyselect4",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n132",
+          "when": null
+        }
+      ],
+      "choices": [
+        {
+          "text": "na17",
+          "to": "n132",
+          "effects": [
+            [
+              "flavor_n131",
+              "=",
+              0
+            ]
+          ]
+        }
+      ],
+      "complete": []
+    },
+    "n132": {
+      "title": "第17章 · dummy5",
+      "chapter": "第17章",
+      "script": "d17.txt",
+      "label": "*dummy5",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n133",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n133": {
+      "title": "第18章 · start",
+      "chapter": "第18章",
+      "script": "d18.txt",
+      "label": "*start",
+      "count": 0,
+      "ops": [],
+      "effects": [
+        [
+          "na13",
+          "=",
+          1
+        ]
+      ],
+      "nexts": [
+        {
+          "to": "n134",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n134": {
+      "title": "第18章 · dummy1",
+      "chapter": "第18章",
+      "script": "d18.txt",
+      "label": "*dummy1",
+      "count": 3,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n135",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n135": {
+      "title": "第18章 · dummyselect1",
+      "chapter": "第18章",
+      "script": "d18.txt",
+      "label": "*dummyselect1",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n136",
+          "when": null
+        }
+      ],
+      "choices": [
+        {
+          "text": "安装记忆。",
+          "to": "n136",
+          "effects": [
+            [
+              "flavor_n135",
+              "=",
+              0
+            ]
+          ]
+        }
+      ],
+      "complete": []
+    },
+    "n136": {
+      "title": "第18章 · dummy2",
+      "chapter": "第18章",
+      "script": "d18.txt",
+      "label": "*dummy2",
+      "count": 467,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n137",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n137": {
+      "title": "第19章 · start",
+      "chapter": "第19章",
+      "script": "d19.txt",
+      "label": "*start",
+      "count": 0,
+      "ops": [],
+      "effects": [
+        [
+          "na17",
+          "=",
+          1
+        ]
+      ],
+      "nexts": [
+        {
+          "to": "n138",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n138": {
+      "title": "第19章 · dummy1",
+      "chapter": "第19章",
+      "script": "d19.txt",
+      "label": "*dummy1",
+      "count": 93,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n139",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n139": {
+      "title": "第20章 · 全分枝汇流 · start",
+      "chapter": "第20章 · 全分枝汇流",
+      "script": "d20_0.txt",
+      "label": "*start",
+      "count": 0,
+      "ops": [],
+      "effects": [
+        [
+          "na18",
+          "=",
+          1
+        ]
+      ],
+      "nexts": [
+        {
+          "to": "n140",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n140": {
+      "title": "第20章 · 全分枝汇流 · dummy1",
+      "chapter": "第20章 · 全分枝汇流",
+      "script": "d20_0.txt",
+      "label": "*dummy1",
+      "count": 93,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n141",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n141": {
+      "title": "第20章 · 全分枝汇流 · dummyselect1",
+      "chapter": "第20章 · 全分枝汇流",
+      "script": "d20_0.txt",
+      "label": "*dummyselect1",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n142",
+          "when": null
+        }
+      ],
+      "choices": [
+        {
+          "text": "安装记忆。",
+          "to": "n142",
+          "effects": [
+            [
+              "flavor_n141",
+              "=",
+              0
+            ]
+          ]
+        }
+      ],
+      "complete": []
+    },
+    "n142": {
+      "title": "第20章 · 全分枝汇流 · dummy2",
+      "chapter": "第20章 · 全分枝汇流",
+      "script": "d20_0.txt",
+      "label": "*dummy2",
+      "count": 21,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n143",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n143": {
+      "title": "第20章 · 全分枝汇流 · dummyselect2",
+      "chapter": "第20章 · 全分枝汇流",
+      "script": "d20_0.txt",
+      "label": "*dummyselect2",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n144",
+          "when": null
+        }
+      ],
+      "choices": [
+        {
+          "text": "我知道了。",
+          "to": "n144",
+          "effects": [
+            [
+              "flavor_n143",
+              "=",
+              0
+            ]
+          ]
+        }
+      ],
+      "complete": []
+    },
+    "n144": {
+      "title": "第20章 · 全分枝汇流 · dummy3",
+      "chapter": "第20章 · 全分枝汇流",
+      "script": "d20_0.txt",
+      "label": "*dummy3",
+      "count": 3,
+      "ops": [],
+      "effects": [
+        [
+          "D20_branch_1",
+          "=",
+          0
+        ],
+        [
+          "D20_branch_2",
+          "=",
+          0
+        ],
+        [
+          "D20_branch_3",
+          "=",
+          0
+        ],
+        [
+          "D20_branch_4",
+          "=",
+          0
+        ]
+      ],
+      "nexts": [
+        {
+          "to": "n145",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n145": {
+      "title": "第20章 · 全分枝汇流 · dummy4",
+      "chapter": "第20章 · 全分枝汇流",
+      "script": "d20_0.txt",
+      "label": "*dummy4",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n146",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n146": {
+      "title": "第20章 · 全分枝汇流 · dummyselect3",
+      "chapter": "第20章 · 全分枝汇流",
+      "script": "d20_0.txt",
+      "label": "*dummyselect3",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n147",
+          "when": null
+        }
+      ],
+      "choices": [
+        {
+          "text": "都的分枝 · 犯人的自杀",
+          "to": "n147",
+          "effects": [
+            [
+              "D20_branch_1",
+              "=",
+              1
+            ],
+            [
+              "D20_branch",
+              "=",
+              1
+            ]
+          ],
+          "when": [
+            "D20_branch_1",
+            "==",
+            0
+          ]
+        },
+        {
+          "text": "天的分枝 · 别忘了喔",
+          "to": "n147",
+          "effects": [
+            [
+              "D20_branch_2",
+              "=",
+              1
+            ],
+            [
+              "D20_branch",
+              "=",
+              2
+            ]
+          ],
+          "when": [
+            "D20_branch_2",
+            "==",
+            0
+          ]
+        },
+        {
+          "text": "春风的分枝 · 不是一个人",
+          "to": "n147",
+          "effects": [
+            [
+              "D20_branch_3",
+              "=",
+              1
+            ],
+            [
+              "D20_branch",
+              "=",
+              3
+            ]
+          ],
+          "when": [
+            "D20_branch_3",
+            "==",
+            0
+          ]
+        },
+        {
+          "text": "希亚的分枝 · 和另一半迎接的早晨",
+          "to": "n147",
+          "effects": [
+            [
+              "D20_branch_4",
+              "=",
+              1
+            ],
+            [
+              "D20_branch",
+              "=",
+              4
+            ]
+          ],
+          "when": [
+            "D20_branch_4",
+            "==",
+            0
+          ]
+        }
+      ],
+      "complete": []
+    },
+    "n147": {
+      "title": "第20章 · 全分枝汇流 · dummy5",
+      "chapter": "第20章 · 全分枝汇流",
+      "script": "d20_0.txt",
+      "label": "*dummy5",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n148",
+          "when": [
+            "D20_branch",
+            "==",
+            1
+          ]
+        },
+        {
+          "to": "n156",
+          "when": [
+            "D20_branch",
+            "==",
+            2
+          ]
+        },
+        {
+          "to": "n164",
+          "when": [
+            "D20_branch",
+            "==",
+            3
+          ]
+        },
+        {
+          "to": "n172",
+          "when": [
+            "D20_branch",
+            "==",
+            4
+          ]
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n148": {
+      "title": "第20章 · 全分枝汇流 · start",
+      "chapter": "第20章 · 全分枝汇流",
+      "script": "d20_1.txt",
+      "label": "*start",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n149",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n149": {
+      "title": "第20章 · 全分枝汇流 · dummy1",
+      "chapter": "第20章 · 全分枝汇流",
+      "script": "d20_1.txt",
+      "label": "*dummy1",
+      "count": 57,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n150",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n150": {
+      "title": "第20章 · 全分枝汇流 · dummyselect1",
+      "chapter": "第20章 · 全分枝汇流",
+      "script": "d20_1.txt",
+      "label": "*dummyselect1",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n151",
+          "when": null
+        }
+      ],
+      "choices": [
+        {
+          "text": "安装记忆。",
+          "to": "n151",
+          "effects": [
+            [
+              "flavor_n150",
+              "=",
+              0
+            ]
+          ]
+        }
+      ],
+      "complete": []
+    },
+    "n151": {
+      "title": "第20章 · 全分枝汇流 · dummy2",
+      "chapter": "第20章 · 全分枝汇流",
+      "script": "d20_1.txt",
+      "label": "*dummy2",
+      "count": 4,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n155",
+          "when": [
+            "all",
+            [
+              "D20_branch_1",
+              "!=",
+              0
+            ],
+            [
+              "D20_branch_2",
+              "!=",
+              0
+            ],
+            [
+              "D20_branch_3",
+              "!=",
+              0
+            ],
+            [
+              "D20_branch_4",
+              "!=",
+              0
+            ]
+          ]
+        },
+        {
+          "to": "n152",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n152": {
+      "title": "第20章 · 全分枝汇流 · dummy3",
+      "chapter": "第20章 · 全分枝汇流",
+      "script": "d20_1.txt",
+      "label": "*dummy3",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n153",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n153": {
+      "title": "第20章 · 全分枝汇流 · dummyselect2",
+      "chapter": "第20章 · 全分枝汇流",
+      "script": "d20_1.txt",
+      "label": "*dummyselect2",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n154",
+          "when": null
+        }
+      ],
+      "choices": [
+        {
+          "text": "都的分枝 · 犯人的自杀",
+          "to": "n154",
+          "effects": [
+            [
+              "D20_branch_1",
+              "=",
+              1
+            ],
+            [
+              "D20_branch",
+              "=",
+              1
+            ]
+          ],
+          "when": [
+            "D20_branch_1",
+            "==",
+            0
+          ]
+        },
+        {
+          "text": "天的分枝 · 别忘了喔",
+          "to": "n154",
+          "effects": [
+            [
+              "D20_branch_2",
+              "=",
+              1
+            ],
+            [
+              "D20_branch",
+              "=",
+              2
+            ]
+          ],
+          "when": [
+            "D20_branch_2",
+            "==",
+            0
+          ]
+        },
+        {
+          "text": "春风的分枝 · 不是一个人",
+          "to": "n154",
+          "effects": [
+            [
+              "D20_branch_3",
+              "=",
+              1
+            ],
+            [
+              "D20_branch",
+              "=",
+              3
+            ]
+          ],
+          "when": [
+            "D20_branch_3",
+            "==",
+            0
+          ]
+        },
+        {
+          "text": "希亚的分枝 · 和另一半迎接的早晨",
+          "to": "n154",
+          "effects": [
+            [
+              "D20_branch_4",
+              "=",
+              1
+            ],
+            [
+              "D20_branch",
+              "=",
+              4
+            ]
+          ],
+          "when": [
+            "D20_branch_4",
+            "==",
+            0
+          ]
+        }
+      ],
+      "complete": []
+    },
+    "n154": {
+      "title": "第20章 · 全分枝汇流 · dummy4",
+      "chapter": "第20章 · 全分枝汇流",
+      "script": "d20_1.txt",
+      "label": "*dummy4",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n148",
+          "when": [
+            "D20_branch",
+            "==",
+            1
+          ]
+        },
+        {
+          "to": "n156",
+          "when": [
+            "D20_branch",
+            "==",
+            2
+          ]
+        },
+        {
+          "to": "n164",
+          "when": [
+            "D20_branch",
+            "==",
+            3
+          ]
+        },
+        {
+          "to": "n172",
+          "when": [
+            "D20_branch",
+            "==",
+            4
+          ]
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n155": {
+      "title": "第20章 · 全分枝汇流 · select_finish",
+      "chapter": "第20章 · 全分枝汇流",
+      "script": "d20_1.txt",
+      "label": "*select_finish",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n180",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n156": {
+      "title": "第20章 · 全分枝汇流 · start",
+      "chapter": "第20章 · 全分枝汇流",
+      "script": "d20_2.txt",
+      "label": "*start",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n157",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n157": {
+      "title": "第20章 · 全分枝汇流 · dummy1",
+      "chapter": "第20章 · 全分枝汇流",
+      "script": "d20_2.txt",
+      "label": "*dummy1",
+      "count": 22,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n158",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n158": {
+      "title": "第20章 · 全分枝汇流 · dummyselect1",
+      "chapter": "第20章 · 全分枝汇流",
+      "script": "d20_2.txt",
+      "label": "*dummyselect1",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n159",
+          "when": null
+        }
+      ],
+      "choices": [
+        {
+          "text": "安装记忆。",
+          "to": "n159",
+          "effects": [
+            [
+              "flavor_n158",
+              "=",
+              0
+            ]
+          ]
+        }
+      ],
+      "complete": []
+    },
+    "n159": {
+      "title": "第20章 · 全分枝汇流 · dummy2",
+      "chapter": "第20章 · 全分枝汇流",
+      "script": "d20_2.txt",
+      "label": "*dummy2",
+      "count": 4,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n163",
+          "when": [
+            "all",
+            [
+              "D20_branch_1",
+              "!=",
+              0
+            ],
+            [
+              "D20_branch_2",
+              "!=",
+              0
+            ],
+            [
+              "D20_branch_3",
+              "!=",
+              0
+            ],
+            [
+              "D20_branch_4",
+              "!=",
+              0
+            ]
+          ]
+        },
+        {
+          "to": "n160",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n160": {
+      "title": "第20章 · 全分枝汇流 · dummy3",
+      "chapter": "第20章 · 全分枝汇流",
+      "script": "d20_2.txt",
+      "label": "*dummy3",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n161",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n161": {
+      "title": "第20章 · 全分枝汇流 · dummyselect2",
+      "chapter": "第20章 · 全分枝汇流",
+      "script": "d20_2.txt",
+      "label": "*dummyselect2",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n162",
+          "when": null
+        }
+      ],
+      "choices": [
+        {
+          "text": "都的分枝 · 犯人的自杀",
+          "to": "n162",
+          "effects": [
+            [
+              "D20_branch_1",
+              "=",
+              1
+            ],
+            [
+              "D20_branch",
+              "=",
+              1
+            ]
+          ],
+          "when": [
+            "D20_branch_1",
+            "==",
+            0
+          ]
+        },
+        {
+          "text": "天的分枝 · 别忘了喔",
+          "to": "n162",
+          "effects": [
+            [
+              "D20_branch_2",
+              "=",
+              1
+            ],
+            [
+              "D20_branch",
+              "=",
+              2
+            ]
+          ],
+          "when": [
+            "D20_branch_2",
+            "==",
+            0
+          ]
+        },
+        {
+          "text": "春风的分枝 · 不是一个人",
+          "to": "n162",
+          "effects": [
+            [
+              "D20_branch_3",
+              "=",
+              1
+            ],
+            [
+              "D20_branch",
+              "=",
+              3
+            ]
+          ],
+          "when": [
+            "D20_branch_3",
+            "==",
+            0
+          ]
+        },
+        {
+          "text": "希亚的分枝 · 和另一半迎接的早晨",
+          "to": "n162",
+          "effects": [
+            [
+              "D20_branch_4",
+              "=",
+              1
+            ],
+            [
+              "D20_branch",
+              "=",
+              4
+            ]
+          ],
+          "when": [
+            "D20_branch_4",
+            "==",
+            0
+          ]
+        }
+      ],
+      "complete": []
+    },
+    "n162": {
+      "title": "第20章 · 全分枝汇流 · dummy4",
+      "chapter": "第20章 · 全分枝汇流",
+      "script": "d20_2.txt",
+      "label": "*dummy4",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n148",
+          "when": [
+            "D20_branch",
+            "==",
+            1
+          ]
+        },
+        {
+          "to": "n156",
+          "when": [
+            "D20_branch",
+            "==",
+            2
+          ]
+        },
+        {
+          "to": "n164",
+          "when": [
+            "D20_branch",
+            "==",
+            3
+          ]
+        },
+        {
+          "to": "n172",
+          "when": [
+            "D20_branch",
+            "==",
+            4
+          ]
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n163": {
+      "title": "第20章 · 全分枝汇流 · select_finish",
+      "chapter": "第20章 · 全分枝汇流",
+      "script": "d20_2.txt",
+      "label": "*select_finish",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n180",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n164": {
+      "title": "第20章 · 全分枝汇流 · start",
+      "chapter": "第20章 · 全分枝汇流",
+      "script": "d20_3.txt",
+      "label": "*start",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n165",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n165": {
+      "title": "第20章 · 全分枝汇流 · dummy1",
+      "chapter": "第20章 · 全分枝汇流",
+      "script": "d20_3.txt",
+      "label": "*dummy1",
+      "count": 30,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n166",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n166": {
+      "title": "第20章 · 全分枝汇流 · dummyselect1",
+      "chapter": "第20章 · 全分枝汇流",
+      "script": "d20_3.txt",
+      "label": "*dummyselect1",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n167",
+          "when": null
+        }
+      ],
+      "choices": [
+        {
+          "text": "安装记忆。",
+          "to": "n167",
+          "effects": [
+            [
+              "flavor_n166",
+              "=",
+              0
+            ]
+          ]
+        }
+      ],
+      "complete": []
+    },
+    "n167": {
+      "title": "第20章 · 全分枝汇流 · dummy2",
+      "chapter": "第20章 · 全分枝汇流",
+      "script": "d20_3.txt",
+      "label": "*dummy2",
+      "count": 8,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n171",
+          "when": [
+            "all",
+            [
+              "D20_branch_1",
+              "!=",
+              0
+            ],
+            [
+              "D20_branch_2",
+              "!=",
+              0
+            ],
+            [
+              "D20_branch_3",
+              "!=",
+              0
+            ],
+            [
+              "D20_branch_4",
+              "!=",
+              0
+            ]
+          ]
+        },
+        {
+          "to": "n168",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n168": {
+      "title": "第20章 · 全分枝汇流 · dummy3",
+      "chapter": "第20章 · 全分枝汇流",
+      "script": "d20_3.txt",
+      "label": "*dummy3",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n169",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n169": {
+      "title": "第20章 · 全分枝汇流 · dummyselect2",
+      "chapter": "第20章 · 全分枝汇流",
+      "script": "d20_3.txt",
+      "label": "*dummyselect2",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n170",
+          "when": null
+        }
+      ],
+      "choices": [
+        {
+          "text": "都的分枝 · 犯人的自杀",
+          "to": "n170",
+          "effects": [
+            [
+              "D20_branch_1",
+              "=",
+              1
+            ],
+            [
+              "D20_branch",
+              "=",
+              1
+            ]
+          ],
+          "when": [
+            "D20_branch_1",
+            "==",
+            0
+          ]
+        },
+        {
+          "text": "天的分枝 · 别忘了喔",
+          "to": "n170",
+          "effects": [
+            [
+              "D20_branch_2",
+              "=",
+              1
+            ],
+            [
+              "D20_branch",
+              "=",
+              2
+            ]
+          ],
+          "when": [
+            "D20_branch_2",
+            "==",
+            0
+          ]
+        },
+        {
+          "text": "春风的分枝 · 不是一个人",
+          "to": "n170",
+          "effects": [
+            [
+              "D20_branch_3",
+              "=",
+              1
+            ],
+            [
+              "D20_branch",
+              "=",
+              3
+            ]
+          ],
+          "when": [
+            "D20_branch_3",
+            "==",
+            0
+          ]
+        },
+        {
+          "text": "希亚的分枝 · 和另一半迎接的早晨",
+          "to": "n170",
+          "effects": [
+            [
+              "D20_branch_4",
+              "=",
+              1
+            ],
+            [
+              "D20_branch",
+              "=",
+              4
+            ]
+          ],
+          "when": [
+            "D20_branch_4",
+            "==",
+            0
+          ]
+        }
+      ],
+      "complete": []
+    },
+    "n170": {
+      "title": "第20章 · 全分枝汇流 · dummy4",
+      "chapter": "第20章 · 全分枝汇流",
+      "script": "d20_3.txt",
+      "label": "*dummy4",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n148",
+          "when": [
+            "D20_branch",
+            "==",
+            1
+          ]
+        },
+        {
+          "to": "n156",
+          "when": [
+            "D20_branch",
+            "==",
+            2
+          ]
+        },
+        {
+          "to": "n164",
+          "when": [
+            "D20_branch",
+            "==",
+            3
+          ]
+        },
+        {
+          "to": "n172",
+          "when": [
+            "D20_branch",
+            "==",
+            4
+          ]
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n171": {
+      "title": "第20章 · 全分枝汇流 · select_finish",
+      "chapter": "第20章 · 全分枝汇流",
+      "script": "d20_3.txt",
+      "label": "*select_finish",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n180",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n172": {
+      "title": "第20章 · 全分枝汇流 · start",
+      "chapter": "第20章 · 全分枝汇流",
+      "script": "d20_4.txt",
+      "label": "*start",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n173",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n173": {
+      "title": "第20章 · 全分枝汇流 · dummy1",
+      "chapter": "第20章 · 全分枝汇流",
+      "script": "d20_4.txt",
+      "label": "*dummy1",
+      "count": 26,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n174",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n174": {
+      "title": "第20章 · 全分枝汇流 · dummyselect1",
+      "chapter": "第20章 · 全分枝汇流",
+      "script": "d20_4.txt",
+      "label": "*dummyselect1",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n175",
+          "when": null
+        }
+      ],
+      "choices": [
+        {
+          "text": "安装记忆。",
+          "to": "n175",
+          "effects": [
+            [
+              "flavor_n174",
+              "=",
+              0
+            ]
+          ]
+        }
+      ],
+      "complete": []
+    },
+    "n175": {
+      "title": "第20章 · 全分枝汇流 · dummy2",
+      "chapter": "第20章 · 全分枝汇流",
+      "script": "d20_4.txt",
+      "label": "*dummy2",
+      "count": 7,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n179",
+          "when": [
+            "all",
+            [
+              "D20_branch_1",
+              "!=",
+              0
+            ],
+            [
+              "D20_branch_2",
+              "!=",
+              0
+            ],
+            [
+              "D20_branch_3",
+              "!=",
+              0
+            ],
+            [
+              "D20_branch_4",
+              "!=",
+              0
+            ]
+          ]
+        },
+        {
+          "to": "n176",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n176": {
+      "title": "第20章 · 全分枝汇流 · dummy3",
+      "chapter": "第20章 · 全分枝汇流",
+      "script": "d20_4.txt",
+      "label": "*dummy3",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n177",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n177": {
+      "title": "第20章 · 全分枝汇流 · dummyselect2",
+      "chapter": "第20章 · 全分枝汇流",
+      "script": "d20_4.txt",
+      "label": "*dummyselect2",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n178",
+          "when": null
+        }
+      ],
+      "choices": [
+        {
+          "text": "都的分枝 · 犯人的自杀",
+          "to": "n178",
+          "effects": [
+            [
+              "D20_branch_1",
+              "=",
+              1
+            ],
+            [
+              "D20_branch",
+              "=",
+              1
+            ]
+          ],
+          "when": [
+            "D20_branch_1",
+            "==",
+            0
+          ]
+        },
+        {
+          "text": "天的分枝 · 别忘了喔",
+          "to": "n178",
+          "effects": [
+            [
+              "D20_branch_2",
+              "=",
+              1
+            ],
+            [
+              "D20_branch",
+              "=",
+              2
+            ]
+          ],
+          "when": [
+            "D20_branch_2",
+            "==",
+            0
+          ]
+        },
+        {
+          "text": "春风的分枝 · 不是一个人",
+          "to": "n178",
+          "effects": [
+            [
+              "D20_branch_3",
+              "=",
+              1
+            ],
+            [
+              "D20_branch",
+              "=",
+              3
+            ]
+          ],
+          "when": [
+            "D20_branch_3",
+            "==",
+            0
+          ]
+        },
+        {
+          "text": "希亚的分枝 · 和另一半迎接的早晨",
+          "to": "n178",
+          "effects": [
+            [
+              "D20_branch_4",
+              "=",
+              1
+            ],
+            [
+              "D20_branch",
+              "=",
+              4
+            ]
+          ],
+          "when": [
+            "D20_branch_4",
+            "==",
+            0
+          ]
+        }
+      ],
+      "complete": []
+    },
+    "n178": {
+      "title": "第20章 · 全分枝汇流 · dummy4",
+      "chapter": "第20章 · 全分枝汇流",
+      "script": "d20_4.txt",
+      "label": "*dummy4",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n148",
+          "when": [
+            "D20_branch",
+            "==",
+            1
+          ]
+        },
+        {
+          "to": "n156",
+          "when": [
+            "D20_branch",
+            "==",
+            2
+          ]
+        },
+        {
+          "to": "n164",
+          "when": [
+            "D20_branch",
+            "==",
+            3
+          ]
+        },
+        {
+          "to": "n172",
+          "when": [
+            "D20_branch",
+            "==",
+            4
+          ]
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n179": {
+      "title": "第20章 · 全分枝汇流 · select_finish",
+      "chapter": "第20章 · 全分枝汇流",
+      "script": "d20_4.txt",
+      "label": "*select_finish",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n180",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n180": {
+      "title": "第20章 · 全分枝汇流 · start",
+      "chapter": "第20章 · 全分枝汇流",
+      "script": "d20_5a.txt",
+      "label": "*start",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n181",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n181": {
+      "title": "第20章 · 全分枝汇流 · dummy1",
+      "chapter": "第20章 · 全分枝汇流",
+      "script": "d20_5a.txt",
+      "label": "*dummy1",
+      "count": 575,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n182",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n182": {
+      "title": "第20章 · 全分枝汇流 · start",
+      "chapter": "第20章 · 全分枝汇流",
+      "script": "d20_5b.txt",
+      "label": "*start",
+      "count": 1,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n183",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n183": {
+      "title": "第20章 · 全分枝汇流 · dummy1",
+      "chapter": "第20章 · 全分枝汇流",
+      "script": "d20_5b.txt",
+      "label": "*dummy1",
+      "count": 41,
+      "ops": [],
+      "effects": [
+        [
+          "na19",
+          "=",
+          -1
+        ]
+      ],
+      "nexts": [
+        {
+          "to": "n184",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n184": {
+      "title": "第20章 · 全分枝汇流 · dummy2",
+      "chapter": "第20章 · 全分枝汇流",
+      "script": "d20_5b.txt",
+      "label": "*dummy2",
+      "count": 8,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n185",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n185": {
+      "title": "第20章 · 全分枝汇流 · dummyselect1",
+      "chapter": "第20章 · 全分枝汇流",
+      "script": "d20_5b.txt",
+      "label": "*dummyselect1",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n186",
+          "when": null
+        }
+      ],
+      "choices": [
+        {
+          "text": "第 1 个分枝线的伊莉丝",
+          "to": "n186",
+          "effects": [
+            [
+              "flavor_n185",
+              "=",
+              0
+            ]
+          ]
+        }
+      ],
+      "complete": []
+    },
+    "n186": {
+      "title": "第20章 · 全分枝汇流 · dummy3",
+      "chapter": "第20章 · 全分枝汇流",
+      "script": "d20_5b.txt",
+      "label": "*dummy3",
+      "count": 2,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n187",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n187": {
+      "title": "第20章 · 全分枝汇流 · dummyselect2",
+      "chapter": "第20章 · 全分枝汇流",
+      "script": "d20_5b.txt",
+      "label": "*dummyselect2",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n188",
+          "when": null
+        }
+      ],
+      "choices": [
+        {
+          "text": "第 2 个分枝线的伊莉丝",
+          "to": "n188",
+          "effects": [
+            [
+              "flavor_n187",
+              "=",
+              0
+            ]
+          ]
+        }
+      ],
+      "complete": []
+    },
+    "n188": {
+      "title": "第20章 · 全分枝汇流 · dummy4",
+      "chapter": "第20章 · 全分枝汇流",
+      "script": "d20_5b.txt",
+      "label": "*dummy4",
+      "count": 1,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n189",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n189": {
+      "title": "第20章 · 全分枝汇流 · dummyselect3",
+      "chapter": "第20章 · 全分枝汇流",
+      "script": "d20_5b.txt",
+      "label": "*dummyselect3",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n190",
+          "when": null
+        }
+      ],
+      "choices": [
+        {
+          "text": "第 3 个分枝线的伊莉丝",
+          "to": "n190",
+          "effects": [
+            [
+              "flavor_n189",
+              "=",
+              0
+            ]
+          ]
+        }
+      ],
+      "complete": []
+    },
+    "n190": {
+      "title": "第20章 · 全分枝汇流 · dummy5",
+      "chapter": "第20章 · 全分枝汇流",
+      "script": "d20_5b.txt",
+      "label": "*dummy5",
+      "count": 2,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n191",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n191": {
+      "title": "第20章 · 全分枝汇流 · dummyselect4",
+      "chapter": "第20章 · 全分枝汇流",
+      "script": "d20_5b.txt",
+      "label": "*dummyselect4",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n192",
+          "when": null
+        }
+      ],
+      "choices": [
+        {
+          "text": "第 4 个分枝线的伊莉丝",
+          "to": "n192",
+          "effects": [
+            [
+              "flavor_n191",
+              "=",
+              0
+            ]
+          ]
+        }
+      ],
+      "complete": []
+    },
+    "n192": {
+      "title": "第20章 · 全分枝汇流 · dummy6",
+      "chapter": "第20章 · 全分枝汇流",
+      "script": "d20_5b.txt",
+      "label": "*dummy6",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n193",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n193": {
+      "title": "第20章 · 全分枝汇流 · dummy7",
+      "chapter": "第20章 · 全分枝汇流",
+      "script": "d20_5b.txt",
+      "label": "*dummy7",
+      "count": 5,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n194",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n194": {
+      "title": "第20章 · 全分枝汇流 · dummy8",
+      "chapter": "第20章 · 全分枝汇流",
+      "script": "d20_5b.txt",
+      "label": "*dummy8",
+      "count": 34,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n195",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n195": {
+      "title": "第20章 · 全分枝汇流 · dummyselect5",
+      "chapter": "第20章 · 全分枝汇流",
+      "script": "d20_5b.txt",
+      "label": "*dummyselect5",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n196",
+          "when": null
+        }
+      ],
+      "choices": [
+        {
+          "text": "找到了。",
+          "to": "n196",
+          "effects": [
+            [
+              "flavor_n195",
+              "=",
+              0
+            ]
+          ]
+        }
+      ],
+      "complete": []
+    },
+    "n196": {
+      "title": "第20章 · 全分枝汇流 · dummy9",
+      "chapter": "第20章 · 全分枝汇流",
+      "script": "d20_5b.txt",
+      "label": "*dummy9",
+      "count": 49,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n197",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n197": {
+      "title": "第20章 · 全分枝汇流 · dummyselect6",
+      "chapter": "第20章 · 全分枝汇流",
+      "script": "d20_5b.txt",
+      "label": "*dummyselect6",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n198",
+          "when": null
+        }
+      ],
+      "choices": [
+        {
+          "text": "伊莉丝已经不在了。",
+          "to": "n198",
+          "effects": [
+            [
+              "flavor_n197",
+              "=",
+              0
+            ]
+          ]
+        }
+      ],
+      "complete": []
+    },
+    "n198": {
+      "title": "第20章 · 全分枝汇流 · dummy10",
+      "chapter": "第20章 · 全分枝汇流",
+      "script": "d20_5b.txt",
+      "label": "*dummy10",
+      "count": 87,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n199",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n199": {
+      "title": "第20章 · 全分枝汇流 · dummyselect7",
+      "chapter": "第20章 · 全分枝汇流",
+      "script": "d20_5b.txt",
+      "label": "*dummyselect7",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n200",
+          "when": null
+        }
+      ],
+      "choices": [
+        {
+          "text": "我知道了。",
+          "to": "n200",
+          "effects": [
+            [
+              "flavor_n199",
+              "=",
+              0
+            ]
+          ]
+        }
+      ],
+      "complete": []
+    },
+    "n200": {
+      "title": "第20章 · 全分枝汇流 · dummy11",
+      "chapter": "第20章 · 全分枝汇流",
+      "script": "d20_5b.txt",
+      "label": "*dummy11",
+      "count": 13,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n201",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n201": {
+      "title": "第21章 · 终章前奏 · start",
+      "chapter": "第21章 · 终章前奏",
+      "script": "d21a.txt",
+      "label": "*start",
+      "count": 0,
+      "ops": [],
+      "effects": [
+        [
+          "na19",
+          "=",
+          1
+        ]
+      ],
+      "nexts": [
+        {
+          "to": "n202",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n202": {
+      "title": "第21章 · 终章前奏 · dummy1",
+      "chapter": "第21章 · 终章前奏",
+      "script": "d21a.txt",
+      "label": "*dummy1",
+      "count": 12,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n203",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n203": {
+      "title": "第21章 · 终章前奏 · dummyselect1",
+      "chapter": "第21章 · 终章前奏",
+      "script": "d21a.txt",
+      "label": "*dummyselect1",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n204",
+          "when": null
+        }
+      ],
+      "choices": [
+        {
+          "text": "安装记忆。",
+          "to": "n204",
+          "effects": [
+            [
+              "flavor_n203",
+              "=",
+              0
+            ]
+          ]
+        }
+      ],
+      "complete": []
+    },
+    "n204": {
+      "title": "第21章 · 终章前奏 · dummy2",
+      "chapter": "第21章 · 终章前奏",
+      "script": "d21a.txt",
+      "label": "*dummy2",
+      "count": 201,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n205",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n205": {
+      "title": "第21章 · 终章前奏 · All_ages_version",
+      "chapter": "第21章 · 终章前奏",
+      "script": "d21a.txt",
+      "label": "*All_ages_version",
+      "count": 33,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n206",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n206": {
+      "title": "第21章 · 终章前奏 · start",
+      "chapter": "第21章 · 终章前奏",
+      "script": "d21c.txt",
+      "label": "*start",
+      "count": 14,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n207",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n207": {
+      "title": "第21章 · 终章前奏 · d21c_all_age",
+      "chapter": "第21章 · 终章前奏",
+      "script": "d21c.txt",
+      "label": "*d21c_all_age",
+      "count": 117,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n208",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n208": {
+      "title": "第22章 · 终章 · start",
+      "chapter": "第22章 · 终章",
+      "script": "d22.txt",
+      "label": "*start",
+      "count": 0,
+      "ops": [],
+      "effects": [
+        [
+          "na15",
+          "=",
+          1
+        ]
+      ],
+      "nexts": [
+        {
+          "to": "n209",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n209": {
+      "title": "第22章 · 终章 · dummy1",
+      "chapter": "第22章 · 终章",
+      "script": "d22.txt",
+      "label": "*dummy1",
+      "count": 66,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n210",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n210": {
+      "title": "第23章 · 尾声 · start",
+      "chapter": "第23章 · 尾声",
+      "script": "d23.txt",
+      "label": "*start",
+      "count": 0,
+      "ops": [],
+      "effects": [
+        [
+          "na16",
+          "=",
+          1
+        ]
+      ],
+      "nexts": [
+        {
+          "to": "n211",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n211": {
+      "title": "第23章 · 尾声 · dummy1",
+      "chapter": "第23章 · 尾声",
+      "script": "d23.txt",
+      "label": "*dummy1",
+      "count": 25,
+      "ops": [],
+      "effects": [
+        [
+          "clear_true",
+          "=",
+          1
+        ],
+        [
+          "cf_na",
+          "=",
+          1
+        ],
+        [
+          "titleBg",
+          "=",
+          2
+        ]
+      ],
+      "nexts": [
+        {
+          "to": "@end",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": [
+        "true"
+      ]
+    }
+  },
+  "migrations": {}
+}

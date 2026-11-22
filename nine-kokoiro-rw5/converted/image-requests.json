@@ -1,0 +1,2625 @@
+{
+  "a0": {
+    "file": "bg100a",
+    "options": {}
+  },
+  "a1": {
+    "file": "bg004a",
+    "options": {}
+  },
+  "a2": {
+    "file": "bg002a",
+    "options": {}
+  },
+  "a3": {
+    "file": "ev101a",
+    "options": {}
+  },
+  "a4": {
+    "file": "large_bg001a",
+    "options": {}
+  },
+  "a5": {
+    "file": "天.stand",
+    "options": {
+      "dress": "私服",
+      "face": "どや",
+      "pose": "正面"
+    }
+  },
+  "a6": {
+    "file": "bg001a",
+    "options": {}
+  },
+  "a7": {
+    "file": "天.stand",
+    "options": {
+      "dress": "私服",
+      "face": "笑み",
+      "pose": "正面"
+    }
+  },
+  "a8": {
+    "file": "天.stand",
+    "options": {
+      "dress": "私服",
+      "face": "呆れ",
+      "pose": "正面"
+    }
+  },
+  "a9": {
+    "file": "天.stand",
+    "options": {
+      "dress": "私服",
+      "face": "通常",
+      "pose": "正面"
+    }
+  },
+  "a10": {
+    "file": "沙月.stand",
+    "options": {
+      "dress": "私服",
+      "face": "通常",
+      "pose": "正面"
+    }
+  },
+  "a11": {
+    "file": "沙月.stand",
+    "options": {
+      "dress": "私服",
+      "face": "にっこり",
+      "pose": "正面"
+    }
+  },
+  "a12": {
+    "file": "沙月.stand",
+    "options": {
+      "dress": "私服",
+      "face": "ため息",
+      "pose": "正面"
+    }
+  },
+  "a13": {
+    "file": "沙月.stand",
+    "options": {
+      "dress": "私服",
+      "face": "とほほ",
+      "pose": "正面"
+    }
+  },
+  "a14": {
+    "file": "沙月.stand",
+    "options": {
+      "dress": "私服",
+      "face": "悲しみ",
+      "pose": "正面"
+    }
+  },
+  "a15": {
+    "file": "天.stand",
+    "options": {
+      "dress": "私服",
+      "face": "不安",
+      "pose": "正面"
+    }
+  },
+  "a16": {
+    "file": "ev101b",
+    "options": {}
+  },
+  "a17": {
+    "file": "large_bg007a",
+    "options": {}
+  },
+  "a18": {
+    "file": "都.stand",
+    "options": {
+      "add": "髪飾りＯＮ",
+      "dress": "制服パーカー",
+      "face": "通常",
+      "pose": "正面"
+    }
+  },
+  "a19": {
+    "file": "天.stand",
+    "options": {
+      "dress": "私服",
+      "face": "にっこり",
+      "pose": "正面"
+    }
+  },
+  "a20": {
+    "file": "天.stand",
+    "options": {
+      "dress": "私服",
+      "face": "驚き",
+      "pose": "正面"
+    }
+  },
+  "a21": {
+    "file": "天.stand",
+    "options": {
+      "dress": "私服",
+      "face": "怒り",
+      "pose": "正面"
+    }
+  },
+  "a22": {
+    "file": "天.stand",
+    "options": {
+      "dress": "私服",
+      "face": "きょとん",
+      "pose": "正面"
+    }
+  },
+  "a23": {
+    "file": "天.stand",
+    "options": {
+      "dress": "私服",
+      "face": "通常",
+      "pose": "後ろ"
+    }
+  },
+  "a24": {
+    "file": "沙月.stand",
+    "options": {
+      "dress": "私服",
+      "face": "怒り",
+      "pose": "正面"
+    }
+  },
+  "a25": {
+    "file": "ev101c",
+    "options": {}
+  },
+  "a26": {
+    "file": "天.stand",
+    "options": {
+      "dress": "私服",
+      "face": "真面目",
+      "pose": "正面"
+    }
+  },
+  "a27": {
+    "file": "天.stand",
+    "options": {
+      "dress": "私服",
+      "face": "拗ね",
+      "pose": "正面"
+    }
+  },
+  "a28": {
+    "file": "bg003a",
+    "options": {}
+  },
+  "a29": {
+    "file": "bg008b",
+    "options": {}
+  },
+  "a30": {
+    "file": "bg009b",
+    "options": {}
+  },
+  "a31": {
+    "file": "bg010b",
+    "options": {}
+  },
+  "a32": {
+    "file": "bg008c",
+    "options": {}
+  },
+  "a33": {
+    "file": "bg004c",
+    "options": {}
+  },
+  "a34": {
+    "file": "bg011c",
+    "options": {}
+  },
+  "a35": {
+    "file": "large_bg012c",
+    "options": {}
+  },
+  "a36": {
+    "file": "都.stand",
+    "options": {
+      "add": ":眼鏡ＯＮ",
+      "dress": "ウェイトレス",
+      "face": "笑み",
+      "pose": "右向き"
+    }
+  },
+  "a37": {
+    "file": "bg012c",
+    "options": {}
+  },
+  "a38": {
+    "file": "都.stand",
+    "options": {
+      "add": ":眼鏡ＯＮ",
+      "dress": "ウェイトレス",
+      "face": "通常",
+      "pose": "正面"
+    }
+  },
+  "a39": {
+    "file": "large_bg012a",
+    "options": {}
+  },
+  "a40": {
+    "file": "都.stand",
+    "options": {
+      "add": ":眼鏡ＯＮ",
+      "dress": "ウェイトレス",
+      "face": "うっとり",
+      "pose": "正面"
+    }
+  },
+  "a41": {
+    "file": "都.stand",
+    "options": {
+      "add": ":眼鏡ＯＮ",
+      "dress": "ウェイトレス",
+      "face": "拗ね",
+      "pose": "正面"
+    }
+  },
+  "a42": {
+    "file": "都.stand",
+    "options": {
+      "add": ":眼鏡ＯＮ",
+      "dress": "ウェイトレス",
+      "face": "拗ね",
+      "pose": "右向き"
+    }
+  },
+  "a43": {
+    "file": "都.stand",
+    "options": {
+      "add": ":眼鏡ＯＮ",
+      "dress": "ウェイトレス",
+      "face": "真面目",
+      "pose": "右向き"
+    }
+  },
+  "a44": {
+    "file": "都.stand",
+    "options": {
+      "add": ":眼鏡ＯＮ",
+      "dress": "ウェイトレス",
+      "face": "きょとん",
+      "pose": "正面"
+    }
+  },
+  "a45": {
+    "file": "都.stand",
+    "options": {
+      "add": ":眼鏡ＯＮ",
+      "dress": "ウェイトレス",
+      "face": "苦笑",
+      "pose": "左向き"
+    }
+  },
+  "a46": {
+    "file": "都.stand",
+    "options": {
+      "add": ":眼鏡ＯＮ",
+      "dress": "ウェイトレス",
+      "face": "通常",
+      "pose": "左向き"
+    }
+  },
+  "a47": {
+    "file": "都.stand",
+    "options": {
+      "add": ":眼鏡ＯＮ",
+      "dress": "ウェイトレス",
+      "face": "驚き",
+      "pose": "左向き"
+    }
+  },
+  "a48": {
+    "file": "都.stand",
+    "options": {
+      "add": ":眼鏡ＯＮ",
+      "dress": "ウェイトレス",
+      "face": "通常",
+      "pose": "右向き"
+    }
+  },
+  "a49": {
+    "file": "都.stand",
+    "options": {
+      "add": ":眼鏡ＯＮ",
+      "dress": "ウェイトレス",
+      "face": "不安",
+      "pose": "左向き"
+    }
+  },
+  "a50": {
+    "file": "都.stand",
+    "options": {
+      "add": ":眼鏡ＯＮ",
+      "dress": "ウェイトレス",
+      "face": "笑み",
+      "pose": "左向き"
+    }
+  },
+  "a51": {
+    "file": "都.stand",
+    "options": {
+      "add": ":眼鏡ＯＮ",
+      "dress": "ウェイトレス",
+      "face": "苦笑",
+      "pose": "正面"
+    }
+  },
+  "a52": {
+    "file": "都.stand",
+    "options": {
+      "add": ":眼鏡ＯＮ",
+      "dress": "ウェイトレス",
+      "face": "にっこり",
+      "pose": "左向き"
+    }
+  },
+  "a53": {
+    "file": "都.stand",
+    "options": {
+      "add": ":眼鏡ＯＮ",
+      "dress": "ウェイトレス",
+      "face": "ウインク",
+      "pose": "右向き"
+    }
+  },
+  "a54": {
+    "file": "black",
+    "options": {}
+  },
+  "a55": {
+    "file": "bg002c",
+    "options": {}
+  },
+  "a56": {
+    "file": "bg001c",
+    "options": {}
+  },
+  "a57": {
+    "file": "large_bg001c",
+    "options": {}
+  },
+  "a58": {
+    "file": "ソフィーティア.stand",
+    "options": {
+      "dress": "私服",
+      "face": "顔_通常:手_通常",
+      "pose": "正面"
+    }
+  },
+  "a59": {
+    "file": "ソフィーティア.stand",
+    "options": {
+      "dress": "私服",
+      "face": "顔_笑み:手_笑み",
+      "pose": "正面"
+    }
+  },
+  "a60": {
+    "file": "bg009a",
+    "options": {}
+  },
+  "a61": {
+    "file": "bg010a",
+    "options": {}
+  },
+  "a62": {
+    "file": "bg008a",
+    "options": {}
+  },
+  "a63": {
+    "file": "天.stand",
+    "options": {
+      "dress": "制服",
+      "face": "驚き",
+      "pose": "正面"
+    }
+  },
+  "a64": {
+    "file": "天.stand",
+    "options": {
+      "dress": "制服",
+      "face": "怒り",
+      "pose": "正面"
+    }
+  },
+  "a65": {
+    "file": "sd_m01a",
+    "options": {
+      "asi": 1
+    }
+  },
+  "a66": {
+    "file": "sd_m01b",
+    "options": {
+      "asi": 1
+    }
+  },
+  "a67": {
+    "file": "sd_m01c",
+    "options": {
+      "asi": 1
+    }
+  },
+  "a68": {
+    "file": "sd_m01d",
+    "options": {
+      "asi": 1
+    }
+  },
+  "a69": {
+    "file": "sd_m01e",
+    "options": {
+      "asi": 1
+    }
+  },
+  "a70": {
+    "file": "sd_m01f",
+    "options": {
+      "asi": 1
+    }
+  },
+  "a71": {
+    "file": "sd_m01g",
+    "options": {
+      "asi": 1
+    }
+  },
+  "a72": {
+    "file": "large_bg004a",
+    "options": {}
+  },
+  "a73": {
+    "file": "春風.stand",
+    "options": {
+      "dress": "制服",
+      "face": "不安",
+      "pose": "正面"
+    }
+  },
+  "a74": {
+    "file": "春風.stand",
+    "options": {
+      "dress": "制服",
+      "face": "怯え",
+      "pose": "正面"
+    }
+  },
+  "a75": {
+    "file": "天.stand",
+    "options": {
+      "dress": "制服",
+      "face": "どや",
+      "pose": "正面"
+    }
+  },
+  "a76": {
+    "file": "天.stand",
+    "options": {
+      "dress": "制服",
+      "face": "呆れ",
+      "pose": "正面"
+    }
+  },
+  "a77": {
+    "file": "天.stand",
+    "options": {
+      "dress": "制服",
+      "face": "通常",
+      "pose": "正面"
+    }
+  },
+  "a78": {
+    "file": "天.stand",
+    "options": {
+      "dress": "制服",
+      "face": "きょとん",
+      "pose": "正面"
+    }
+  },
+  "a79": {
+    "file": "bg005a",
+    "options": {}
+  },
+  "a80": {
+    "file": "bg006a",
+    "options": {}
+  },
+  "a81": {
+    "file": "天.stand",
+    "options": {
+      "dress": "制服",
+      "face": "ウインク",
+      "pose": "正面"
+    }
+  },
+  "a82": {
+    "file": "bg007a",
+    "options": {}
+  },
+  "a83": {
+    "file": "都.stand",
+    "options": {
+      "add": "髪飾りＯＮ",
+      "dress": "制服パーカー",
+      "face": "通常",
+      "pose": "後ろ"
+    }
+  },
+  "a84": {
+    "file": "与一.stand",
+    "options": {
+      "dress": "制服",
+      "face": "通常",
+      "pose": "正面"
+    }
+  },
+  "a85": {
+    "file": "与一.stand",
+    "options": {
+      "dress": "制服",
+      "face": "笑み",
+      "pose": "正面"
+    }
+  },
+  "a86": {
+    "file": "与一.stand",
+    "options": {
+      "dress": "制服",
+      "face": "にっこり",
+      "pose": "正面"
+    }
+  },
+  "a87": {
+    "file": "与一.stand",
+    "options": {
+      "dress": "制服",
+      "face": "真面目",
+      "pose": "正面"
+    }
+  },
+  "a88": {
+    "file": "与一.stand",
+    "options": {
+      "dress": "制服",
+      "face": "呆れ",
+      "pose": "正面"
+    }
+  },
+  "a89": {
+    "file": "与一.stand",
+    "options": {
+      "dress": "制服",
+      "face": "驚き",
+      "pose": "正面"
+    }
+  },
+  "a90": {
+    "file": "都.stand",
+    "options": {
+      "add": "髪飾りＯＮ",
+      "dress": "制服パーカー",
+      "face": "真面目",
+      "pose": "右向き"
+    }
+  },
+  "a91": {
+    "file": "与一.stand",
+    "options": {
+      "dress": "制服",
+      "face": "怒り",
+      "pose": "正面"
+    }
+  },
+  "a92": {
+    "file": "与一.stand",
+    "options": {
+      "dress": "制服",
+      "face": "てへぺろ",
+      "pose": "正面"
+    }
+  },
+  "a93": {
+    "file": "都.stand",
+    "options": {
+      "add": "髪飾りＯＮ",
+      "dress": "制服パーカー",
+      "face": "不安",
+      "pose": "左向き"
+    }
+  },
+  "a94": {
+    "file": "与一.stand",
+    "options": {
+      "dress": "制服",
+      "face": "ジト目",
+      "pose": "正面"
+    }
+  },
+  "a95": {
+    "file": "都.stand",
+    "options": {
+      "add": "髪飾りＯＮ",
+      "dress": "制服パーカー",
+      "face": "拗ね",
+      "pose": "正面"
+    }
+  },
+  "a96": {
+    "file": "都.stand",
+    "options": {
+      "add": "髪飾りＯＮ",
+      "dress": "制服パーカー",
+      "face": "驚き",
+      "pose": "左向き"
+    }
+  },
+  "a97": {
+    "file": "都.stand",
+    "options": {
+      "add": "髪飾りＯＮ",
+      "dress": "制服パーカー",
+      "face": "拗ね",
+      "pose": "右向き"
+    }
+  },
+  "a98": {
+    "file": "都.stand",
+    "options": {
+      "add": "髪飾りＯＮ",
+      "dress": "制服パーカー",
+      "face": "苦笑",
+      "pose": "左向き"
+    }
+  },
+  "a99": {
+    "file": "都.stand",
+    "options": {
+      "add": "髪飾りＯＮ",
+      "dress": "制服パーカー",
+      "face": "悲しみ",
+      "pose": "右向き"
+    }
+  },
+  "a100": {
+    "file": "沙月.stand",
+    "options": {
+      "dress": "私服",
+      "face": "怠惰",
+      "pose": "正面"
+    }
+  },
+  "a101": {
+    "file": "都.stand",
+    "options": {
+      "add": "髪飾りＯＮ",
+      "dress": "制服パーカー",
+      "face": "きょとん",
+      "pose": "右向き"
+    }
+  },
+  "a102": {
+    "file": "都.stand",
+    "options": {
+      "add": "髪飾りＯＮ",
+      "dress": "制服パーカー",
+      "face": "きょとん",
+      "pose": "正面"
+    }
+  },
+  "a103": {
+    "file": "都.stand",
+    "options": {
+      "add": "髪飾りＯＮ",
+      "dress": "制服パーカー",
+      "face": "苦笑",
+      "pose": "正面"
+    }
+  },
+  "a104": {
+    "file": "都.stand",
+    "options": {
+      "add": "髪飾りＯＮ",
+      "dress": "制服パーカー",
+      "face": "笑み",
+      "pose": "左向き"
+    }
+  },
+  "a105": {
+    "file": "都.stand",
+    "options": {
+      "add": "髪飾りＯＮ",
+      "dress": "制服パーカー",
+      "face": "笑み",
+      "pose": "右向き"
+    }
+  },
+  "a106": {
+    "file": "都.stand",
+    "options": {
+      "add": "髪飾りＯＮ",
+      "dress": "制服パーカー",
+      "face": "通常",
+      "pose": "右向き"
+    }
+  },
+  "a107": {
+    "file": "都.stand",
+    "options": {
+      "add": "髪飾りＯＮ",
+      "dress": "制服パーカー",
+      "face": "通常",
+      "pose": "左向き"
+    }
+  },
+  "a108": {
+    "file": "都.stand",
+    "options": {
+      "add": "髪飾りＯＮ",
+      "dress": "制服パーカー",
+      "face": "微笑",
+      "pose": "左向き"
+    }
+  },
+  "a109": {
+    "file": "bg011a",
+    "options": {}
+  },
+  "a110": {
+    "file": "都.stand",
+    "options": {
+      "add": "髪飾りＯＮ",
+      "dress": "制服パーカー",
+      "face": "にっこり",
+      "pose": "左向き"
+    }
+  },
+  "a111": {
+    "file": "bg012a",
+    "options": {}
+  },
+  "a112": {
+    "file": "都.stand",
+    "options": {
+      "add": "髪飾りＯＮ",
+      "dress": "制服パーカー",
+      "face": "驚き",
+      "pose": "正面"
+    }
+  },
+  "a113": {
+    "file": "都.stand",
+    "options": {
+      "add": "髪飾りＯＮ",
+      "dress": "制服パーカー",
+      "face": "うっとり",
+      "pose": "正面"
+    }
+  },
+  "a114": {
+    "file": "都.stand",
+    "options": {
+      "add": "髪飾りＯＮ",
+      "dress": "制服パーカー",
+      "face": "うふふ",
+      "pose": "正面"
+    }
+  },
+  "a115": {
+    "file": "天.stand",
+    "options": {
+      "dress": "私服",
+      "face": "ウインク",
+      "pose": "正面"
+    }
+  },
+  "a116": {
+    "file": "与一.stand",
+    "options": {
+      "dress": "制服",
+      "face": "戸惑い",
+      "pose": "正面"
+    }
+  },
+  "a117": {
+    "file": "bg003c",
+    "options": {}
+  },
+  "a118": {
+    "file": "都.stand",
+    "options": {
+      "add": "髪飾りＯＮ",
+      "dress": "制服パーカー",
+      "face": "ウインク",
+      "pose": "右向き"
+    }
+  },
+  "a119": {
+    "file": "bg009c",
+    "options": {}
+  },
+  "a120": {
+    "file": "large_bg009c",
+    "options": {}
+  },
+  "a121": {
+    "file": "都.stand",
+    "options": {
+      "add": "髪飾りＯＮ",
+      "dress": "制服パーカー",
+      "face": "慌て",
+      "pose": "右向き"
+    }
+  },
+  "a122": {
+    "file": "bg014a",
+    "options": {}
+  },
+  "a123": {
+    "file": "ev102a",
+    "options": {}
+  },
+  "a124": {
+    "file": "large_ev102a",
+    "options": {}
+  },
+  "a125": {
+    "file": "large_ev102b",
+    "options": {}
+  },
+  "a126": {
+    "file": "ev102b",
+    "options": {}
+  },
+  "a127": {
+    "file": "ev102c",
+    "options": {}
+  },
+  "a128": {
+    "file": "large_ev102c",
+    "options": {}
+  },
+  "a129": {
+    "file": "large_ev102d",
+    "options": {}
+  },
+  "a130": {
+    "file": "ev102d",
+    "options": {}
+  },
+  "a131": {
+    "file": "large_bg014a",
+    "options": {}
+  },
+  "a132": {
+    "file": "翔.stand",
+    "options": {
+      "dress": "制服",
+      "face": "戸惑い",
+      "pose": "正面"
+    }
+  },
+  "a133": {
+    "file": "bg011b",
+    "options": {}
+  },
+  "a134": {
+    "file": "bg012b",
+    "options": {}
+  },
+  "a135": {
+    "file": "large_bg012b",
+    "options": {}
+  },
+  "a136": {
+    "file": "都.stand",
+    "options": {
+      "add": ":眼鏡ＯＮ",
+      "dress": "ウェイトレス",
+      "face": "通常",
+      "pose": "後ろ"
+    }
+  },
+  "a137": {
+    "file": "希亜.stand",
+    "options": {
+      "dress": "制服",
+      "face": "思案",
+      "pose": "正面"
+    }
+  },
+  "a138": {
+    "file": "希亜.stand",
+    "options": {
+      "dress": "制服",
+      "face": "見つめ",
+      "pose": "正面"
+    }
+  },
+  "a139": {
+    "file": "希亜.stand",
+    "options": {
+      "dress": "制服",
+      "face": "ガン付け",
+      "pose": "正面"
+    }
+  },
+  "a140": {
+    "file": "bg010c",
+    "options": {}
+  },
+  "a141": {
+    "file": "翔.stand",
+    "options": {
+      "dress": "制服",
+      "face": "通常",
+      "pose": "正面"
+    }
+  },
+  "a142": {
+    "file": "翔.stand",
+    "options": {
+      "dress": "制服",
+      "face": "真面目",
+      "pose": "正面"
+    }
+  },
+  "a143": {
+    "file": "翔.stand",
+    "options": {
+      "dress": "制服",
+      "face": "きょとん",
+      "pose": "正面"
+    }
+  },
+  "a144": {
+    "file": "翔.stand",
+    "options": {
+      "dress": "制服",
+      "face": "驚き",
+      "pose": "正面"
+    }
+  },
+  "a145": {
+    "file": "翔.stand",
+    "options": {
+      "dress": "制服",
+      "face": "焦り",
+      "pose": "正面"
+    }
+  },
+  "a146": {
+    "file": "large_bg009a",
+    "options": {}
+  },
+  "a147": {
+    "file": "large_bg006a",
+    "options": {}
+  },
+  "a148": {
+    "file": "都.stand",
+    "options": {
+      "add": "髪飾りＯＮ",
+      "dress": "制服パーカー",
+      "face": "説教",
+      "pose": "正面"
+    }
+  },
+  "a149": {
+    "file": "large_bg006e",
+    "options": {}
+  },
+  "a150": {
+    "file": "bg006e",
+    "options": {}
+  },
+  "a151": {
+    "file": "white",
+    "options": {}
+  },
+  "a152": {
+    "file": "都.stand",
+    "options": {
+      "add": "髪飾りＯＮ",
+      "dress": "制服パーカー",
+      "face": "ジト目",
+      "pose": "右向き"
+    }
+  },
+  "a153": {
+    "file": "ev104a",
+    "options": {}
+  },
+  "a154": {
+    "file": "都.stand",
+    "options": {
+      "add": "髪飾りＯＮ",
+      "dress": "制服パーカー",
+      "face": "怒り",
+      "pose": "左向き"
+    }
+  },
+  "a155": {
+    "file": "ev103a",
+    "options": {}
+  },
+  "a156": {
+    "file": "large_ev103b",
+    "options": {}
+  },
+  "a157": {
+    "file": "ev103b",
+    "options": {}
+  },
+  "a158": {
+    "file": "ev103c",
+    "options": {}
+  },
+  "a159": {
+    "file": "ev103d",
+    "options": {}
+  },
+  "a160": {
+    "file": "large_ev104a",
+    "options": {}
+  },
+  "a161": {
+    "file": "天.stand",
+    "options": {
+      "dress": "制服",
+      "face": "拗ね",
+      "pose": "正面"
+    }
+  },
+  "a162": {
+    "file": "天.stand",
+    "options": {
+      "dress": "制服",
+      "face": "悲しみ",
+      "pose": "正面"
+    }
+  },
+  "a163": {
+    "file": "都.stand",
+    "options": {
+      "add": "髪飾りＯＮ",
+      "dress": "制服パーカー",
+      "face": "キス",
+      "pose": "正面"
+    }
+  },
+  "a164": {
+    "file": "翔.stand",
+    "options": {
+      "dress": "制服",
+      "face": "慌て",
+      "pose": "正面"
+    }
+  },
+  "a165": {
+    "file": "ソフィーティア.stand",
+    "options": {
+      "dress": "私服",
+      "face": "顔_怒り:手_怒り",
+      "pose": "正面"
+    }
+  },
+  "a166": {
+    "file": "ソフィーティア.stand",
+    "options": {
+      "dress": "私服",
+      "face": "顔_呆れ:手_呆れ",
+      "pose": "正面"
+    }
+  },
+  "a167": {
+    "file": "ソフィーティア.stand",
+    "options": {
+      "dress": "私服",
+      "face": "顔_真面目:手_真面目",
+      "pose": "正面"
+    }
+  },
+  "a168": {
+    "file": "翔.stand",
+    "options": {
+      "dress": "制服",
+      "face": "笑み",
+      "pose": "正面"
+    }
+  },
+  "a169": {
+    "file": "bg100b",
+    "options": {}
+  },
+  "a170": {
+    "file": "ev105a",
+    "options": {}
+  },
+  "a171": {
+    "file": "large_bg009b",
+    "options": {}
+  },
+  "a172": {
+    "file": "天.stand",
+    "options": {
+      "dress": "制服",
+      "face": "にっこり",
+      "pose": "正面"
+    }
+  },
+  "a173": {
+    "file": "天.stand",
+    "options": {
+      "dress": "制服",
+      "face": "真面目",
+      "pose": "正面"
+    }
+  },
+  "a174": {
+    "file": "天.stand",
+    "options": {
+      "dress": "制服",
+      "face": "笑み",
+      "pose": "正面"
+    }
+  },
+  "a175": {
+    "file": "都.stand",
+    "options": {
+      "add": "髪飾りＯＮ",
+      "dress": "制服パーカー",
+      "face": "ジト目",
+      "pose": "左向き"
+    }
+  },
+  "a176": {
+    "file": "天.stand",
+    "options": {
+      "dress": "制服",
+      "face": "不安",
+      "pose": "正面"
+    }
+  },
+  "a177": {
+    "file": "都.stand",
+    "options": {
+      "add": "髪飾りＯＮ",
+      "dress": "制服パーカー",
+      "face": "ふふん",
+      "pose": "左向き"
+    }
+  },
+  "a178": {
+    "file": "ev105b",
+    "options": {}
+  },
+  "a179": {
+    "file": "都.stand",
+    "options": {
+      "add": "髪飾りＯＮ",
+      "dress": "制服",
+      "face": "にっこり",
+      "pose": "左向き"
+    }
+  },
+  "a180": {
+    "file": "ev120a",
+    "options": {}
+  },
+  "a181": {
+    "file": "ev120b",
+    "options": {}
+  },
+  "a182": {
+    "file": "ev120c",
+    "options": {}
+  },
+  "a183": {
+    "file": "ev120d",
+    "options": {}
+  },
+  "a184": {
+    "file": "ev120e",
+    "options": {}
+  },
+  "a185": {
+    "file": "都.stand",
+    "options": {
+      "add": "髪飾りＯＮ",
+      "dress": "制服",
+      "face": "通常",
+      "pose": "右向き"
+    }
+  },
+  "a186": {
+    "file": "都.stand",
+    "options": {
+      "add": "髪飾りＯＮ",
+      "dress": "制服",
+      "face": "拗ね",
+      "pose": "正面"
+    }
+  },
+  "a187": {
+    "file": "都.stand",
+    "options": {
+      "add": "髪飾りＯＮ",
+      "dress": "制服",
+      "face": "不安",
+      "pose": "左向き"
+    }
+  },
+  "a188": {
+    "file": "都.stand",
+    "options": {
+      "add": "髪飾りＯＮ",
+      "dress": "制服",
+      "face": "通常",
+      "pose": "左向き"
+    }
+  },
+  "a189": {
+    "file": "都.stand",
+    "options": {
+      "add": "髪飾りＯＮ",
+      "dress": "制服",
+      "face": "笑み",
+      "pose": "左向き"
+    }
+  },
+  "a190": {
+    "file": "都.stand",
+    "options": {
+      "add": "髪飾りＯＮ",
+      "dress": "制服",
+      "face": "拗ね",
+      "pose": "右向き"
+    }
+  },
+  "a191": {
+    "file": "都.stand",
+    "options": {
+      "add": "髪飾りＯＮ",
+      "dress": "制服",
+      "face": "通常",
+      "pose": "正面"
+    }
+  },
+  "a192": {
+    "file": "都.stand",
+    "options": {
+      "add": "髪飾りＯＮ",
+      "dress": "制服",
+      "face": "苦笑",
+      "pose": "左向き"
+    }
+  },
+  "a193": {
+    "file": "都.stand",
+    "options": {
+      "add": "髪飾りＯＮ",
+      "dress": "制服",
+      "face": "苦笑",
+      "pose": "正面"
+    }
+  },
+  "a194": {
+    "file": "都.stand",
+    "options": {
+      "add": "髪飾りＯＮ",
+      "dress": "制服",
+      "face": "きょとん",
+      "pose": "正面"
+    }
+  },
+  "a195": {
+    "file": "都.stand",
+    "options": {
+      "add": "髪飾りＯＮ",
+      "dress": "制服",
+      "face": "うっとり",
+      "pose": "正面"
+    }
+  },
+  "a196": {
+    "file": "都.stand",
+    "options": {
+      "add": "髪飾りＯＮ",
+      "dress": "制服",
+      "face": "真面目",
+      "pose": "右向き"
+    }
+  },
+  "a197": {
+    "file": "都.stand",
+    "options": {
+      "add": "髪飾りＯＮ",
+      "dress": "制服",
+      "face": "笑み",
+      "pose": "右向き"
+    }
+  },
+  "a198": {
+    "file": "都.stand",
+    "options": {
+      "add": "髪飾りＯＮ",
+      "dress": "制服",
+      "face": "驚き",
+      "pose": "左向き"
+    }
+  },
+  "a199": {
+    "file": "都.stand",
+    "options": {
+      "add": "髪飾りＯＮ",
+      "dress": "制服",
+      "face": "微笑",
+      "pose": "左向き"
+    }
+  },
+  "a200": {
+    "file": "都.stand",
+    "options": {
+      "add": "髪飾りＯＮ",
+      "dress": "制服",
+      "face": "悲しみ",
+      "pose": "右向き"
+    }
+  },
+  "a201": {
+    "file": "ev120f",
+    "options": {}
+  },
+  "a202": {
+    "file": "sd_m02b",
+    "options": {}
+  },
+  "a203": {
+    "file": "sd_m02c",
+    "options": {}
+  },
+  "a204": {
+    "file": "sd_m02d",
+    "options": {}
+  },
+  "a205": {
+    "file": "large_bg004c",
+    "options": {}
+  },
+  "a206": {
+    "file": "希亜.stand",
+    "options": {
+      "dress": "制服",
+      "face": "睨み",
+      "pose": "正面"
+    }
+  },
+  "a207": {
+    "file": "春風.stand",
+    "options": {
+      "dress": "制服胸開け",
+      "face": "Ｑにやり",
+      "pose": "正面"
+    }
+  },
+  "a208": {
+    "file": "春風.stand",
+    "options": {
+      "dress": "制服胸開け",
+      "face": "Ｑ笑み",
+      "pose": "正面"
+    }
+  },
+  "a209": {
+    "file": "春風.stand",
+    "options": {
+      "dress": "制服胸開け",
+      "face": "Ｑふふん",
+      "pose": "正面"
+    }
+  },
+  "a210": {
+    "file": "天.stand",
+    "options": {
+      "dress": "制服",
+      "face": "通常",
+      "pose": "後ろ"
+    }
+  },
+  "a211": {
+    "file": "sd_m03a",
+    "options": {}
+  },
+  "a212": {
+    "file": "sd_m03b",
+    "options": {}
+  },
+  "a213": {
+    "file": "春風.stand",
+    "options": {
+      "dress": "制服",
+      "face": "きょとん",
+      "pose": "正面"
+    }
+  },
+  "a214": {
+    "file": "春風.stand",
+    "options": {
+      "dress": "制服",
+      "face": "見つめ",
+      "pose": "正面"
+    }
+  },
+  "a215": {
+    "file": "春風.stand",
+    "options": {
+      "dress": "制服",
+      "face": "Ｑにやり",
+      "pose": "正面"
+    }
+  },
+  "a216": {
+    "file": "春風.stand",
+    "options": {
+      "dress": "制服",
+      "face": "Ｑ笑み",
+      "pose": "正面"
+    }
+  },
+  "a217": {
+    "file": "春風.stand",
+    "options": {
+      "dress": "制服",
+      "face": "Ｑ微笑",
+      "pose": "正面"
+    }
+  },
+  "a218": {
+    "file": "春風.stand",
+    "options": {
+      "dress": "制服",
+      "face": "Ｑふふん",
+      "pose": "正面"
+    }
+  },
+  "a219": {
+    "file": "春風.stand",
+    "options": {
+      "dress": "制服",
+      "face": "Ｑにっこり",
+      "pose": "正面"
+    }
+  },
+  "a220": {
+    "file": "春風.stand",
+    "options": {
+      "dress": "制服胸開け",
+      "face": "Ｑにっこり",
+      "pose": "正面"
+    }
+  },
+  "a221": {
+    "file": "都.stand",
+    "options": {
+      "add": ":眼鏡ＯＮ",
+      "dress": "ウェイトレス",
+      "face": "悲しみ",
+      "pose": "右向き"
+    }
+  },
+  "a222": {
+    "file": "都.stand",
+    "options": {
+      "add": ":眼鏡ＯＮ",
+      "dress": "ウェイトレス",
+      "face": "きょとん",
+      "pose": "右向き"
+    }
+  },
+  "a223": {
+    "file": "都.stand",
+    "options": {
+      "add": ":眼鏡ＯＮ",
+      "dress": "ウェイトレス",
+      "face": "キス",
+      "pose": "正面"
+    }
+  },
+  "a224": {
+    "file": "都.stand",
+    "options": {
+      "add": ":眼鏡ＯＮ",
+      "dress": "ウェイトレス",
+      "face": "驚き",
+      "pose": "正面"
+    }
+  },
+  "a225": {
+    "file": "希亜.stand",
+    "options": {
+      "dress": "制服",
+      "face": "ため息",
+      "pose": "正面"
+    }
+  },
+  "a226": {
+    "file": "希亜.stand",
+    "options": {
+      "dress": "制服",
+      "face": "通常",
+      "pose": "正面"
+    }
+  },
+  "a227": {
+    "file": "希亜.stand",
+    "options": {
+      "dress": "制服",
+      "face": "嘲笑",
+      "pose": "正面"
+    }
+  },
+  "a228": {
+    "file": "bg100c",
+    "options": {}
+  },
+  "a229": {
+    "file": "都.stand",
+    "options": {
+      "add": "髪飾りＯＦＦ",
+      "dress": "私服",
+      "face": "笑み",
+      "pose": "右向き"
+    }
+  },
+  "a230": {
+    "file": "都.stand",
+    "options": {
+      "add": "髪飾りＯＦＦ",
+      "dress": "私服",
+      "face": "きょとん",
+      "pose": "正面"
+    }
+  },
+  "a231": {
+    "file": "都.stand",
+    "options": {
+      "add": "髪飾りＯＦＦ",
+      "dress": "私服",
+      "face": "笑み",
+      "pose": "左向き"
+    }
+  },
+  "a232": {
+    "file": "都.stand",
+    "options": {
+      "add": "髪飾りＯＦＦ",
+      "dress": "私服",
+      "face": "微笑",
+      "pose": "左向き"
+    }
+  },
+  "a233": {
+    "file": "都.stand",
+    "options": {
+      "add": "髪飾りＯＦＦ",
+      "dress": "私服",
+      "face": "にっこり",
+      "pose": "左向き"
+    }
+  },
+  "a234": {
+    "file": "large_bg010a",
+    "options": {}
+  },
+  "a235": {
+    "file": "都.stand",
+    "options": {
+      "add": "髪飾りＯＦＦ",
+      "dress": "私服",
+      "face": "驚き",
+      "pose": "左向き"
+    }
+  },
+  "a236": {
+    "file": "都.stand",
+    "options": {
+      "add": "髪飾りＯＦＦ",
+      "dress": "私服",
+      "face": "不安",
+      "pose": "左向き"
+    }
+  },
+  "a237": {
+    "file": "都.stand",
+    "options": {
+      "add": "髪飾りＯＦＦ",
+      "dress": "私服",
+      "face": "通常",
+      "pose": "正面"
+    }
+  },
+  "a238": {
+    "file": "都.stand",
+    "options": {
+      "add": "髪飾りＯＦＦ",
+      "dress": "私服",
+      "face": "うっとり",
+      "pose": "正面"
+    }
+  },
+  "a239": {
+    "file": "都.stand",
+    "options": {
+      "add": "髪飾りＯＦＦ",
+      "dress": "私服",
+      "face": "拗ね",
+      "pose": "右向き"
+    }
+  },
+  "a240": {
+    "file": "都.stand",
+    "options": {
+      "add": "髪飾りＯＦＦ",
+      "dress": "私服",
+      "face": "苦笑",
+      "pose": "左向き"
+    }
+  },
+  "a241": {
+    "file": "都.stand",
+    "options": {
+      "add": "髪飾りＯＦＦ",
+      "dress": "私服",
+      "face": "通常",
+      "pose": "左向き"
+    }
+  },
+  "a242": {
+    "file": "都.stand",
+    "options": {
+      "add": "髪飾りＯＦＦ",
+      "dress": "私服",
+      "face": "慌て",
+      "pose": "右向き"
+    }
+  },
+  "a243": {
+    "file": "都.stand",
+    "options": {
+      "add": "髪飾りＯＦＦ",
+      "dress": "私服",
+      "face": "通常",
+      "pose": "右向き"
+    }
+  },
+  "a244": {
+    "file": "都.stand",
+    "options": {
+      "add": "髪飾りＯＦＦ",
+      "dress": "私服",
+      "face": "拗ね",
+      "pose": "正面"
+    }
+  },
+  "a245": {
+    "file": "都.stand",
+    "options": {
+      "add": "髪飾りＯＦＦ",
+      "dress": "私服",
+      "face": "真面目",
+      "pose": "右向き"
+    }
+  },
+  "a246": {
+    "file": "都.stand",
+    "options": {
+      "add": "髪飾りＯＦＦ",
+      "dress": "私服",
+      "face": "苦笑",
+      "pose": "正面"
+    }
+  },
+  "a247": {
+    "file": "都.stand",
+    "options": {
+      "add": "髪飾りＯＦＦ",
+      "dress": "私服",
+      "face": "悲しみ",
+      "pose": "右向き"
+    }
+  },
+  "a248": {
+    "file": "都.stand",
+    "options": {
+      "add": "髪飾りＯＦＦ",
+      "dress": "私服",
+      "face": "ジト目",
+      "pose": "右向き"
+    }
+  },
+  "a249": {
+    "file": "都.stand",
+    "options": {
+      "add": "髪飾りＯＦＦ",
+      "dress": "私服",
+      "face": "きょとん",
+      "pose": "右向き"
+    }
+  },
+  "a250": {
+    "file": "都.stand",
+    "options": {
+      "add": "髪飾りＯＦＦ",
+      "dress": "私服",
+      "face": "キス",
+      "pose": "正面"
+    }
+  },
+  "a251": {
+    "file": "都.stand",
+    "options": {
+      "add": "髪飾りＯＦＦ",
+      "dress": "私服",
+      "face": "ウインク",
+      "pose": "右向き"
+    }
+  },
+  "a252": {
+    "file": "都.stand",
+    "options": {
+      "add": "髪飾りＯＦＦ",
+      "dress": "私服",
+      "face": "驚き",
+      "pose": "正面"
+    }
+  },
+  "a253": {
+    "file": "都.stand",
+    "options": {
+      "add": "髪飾りＯＦＦ",
+      "dress": "私服",
+      "face": "うふふ",
+      "pose": "正面"
+    }
+  },
+  "a254": {
+    "file": "sd_m04a",
+    "options": {}
+  },
+  "a255": {
+    "file": "sd_m04b",
+    "options": {}
+  },
+  "a256": {
+    "file": "sd_m04c",
+    "options": {}
+  },
+  "a257": {
+    "file": "sd_m04d",
+    "options": {}
+  },
+  "a258": {
+    "file": "与一.stand",
+    "options": {
+      "dress": "私服",
+      "face": "戸惑い",
+      "pose": "正面"
+    }
+  },
+  "a259": {
+    "file": "与一.stand",
+    "options": {
+      "dress": "私服",
+      "face": "驚き",
+      "pose": "正面"
+    }
+  },
+  "a260": {
+    "file": "与一.stand",
+    "options": {
+      "dress": "私服",
+      "face": "怒り",
+      "pose": "正面"
+    }
+  },
+  "a261": {
+    "file": "与一.stand",
+    "options": {
+      "dress": "私服",
+      "face": "てへぺろ",
+      "pose": "正面"
+    }
+  },
+  "a262": {
+    "file": "与一.stand",
+    "options": {
+      "dress": "私服",
+      "face": "呆れ",
+      "pose": "正面"
+    }
+  },
+  "a263": {
+    "file": "与一.stand",
+    "options": {
+      "dress": "私服",
+      "face": "通常",
+      "pose": "正面"
+    }
+  },
+  "a264": {
+    "file": "与一.stand",
+    "options": {
+      "dress": "私服",
+      "face": "ジト目",
+      "pose": "正面"
+    }
+  },
+  "a265": {
+    "file": "与一.stand",
+    "options": {
+      "dress": "私服",
+      "face": "にっこり",
+      "pose": "正面"
+    }
+  },
+  "a266": {
+    "file": "与一.stand",
+    "options": {
+      "dress": "私服",
+      "face": "笑み",
+      "pose": "正面"
+    }
+  },
+  "a267": {
+    "file": "都.stand",
+    "options": {
+      "dress": "私服",
+      "face": "うっとり",
+      "pose": "正面"
+    }
+  },
+  "a268": {
+    "file": "都.stand",
+    "options": {
+      "dress": "私服",
+      "face": "通常",
+      "pose": "正面"
+    }
+  },
+  "a269": {
+    "file": "都.stand",
+    "options": {
+      "dress": "私服",
+      "face": "笑み",
+      "pose": "左向き"
+    }
+  },
+  "a270": {
+    "file": "都.stand",
+    "options": {
+      "dress": "私服",
+      "face": "にっこり",
+      "pose": "左向き"
+    }
+  },
+  "a271": {
+    "file": "都.stand",
+    "options": {
+      "dress": "私服",
+      "face": "ふふん",
+      "pose": "左向き"
+    }
+  },
+  "a272": {
+    "file": "都.stand",
+    "options": {
+      "dress": "私服",
+      "face": "笑み",
+      "pose": "右向き"
+    }
+  },
+  "a273": {
+    "file": "都.stand",
+    "options": {
+      "dress": "私服",
+      "face": "微笑",
+      "pose": "左向き"
+    }
+  },
+  "a274": {
+    "file": "都.stand",
+    "options": {
+      "dress": "私服",
+      "face": "うふふ",
+      "pose": "正面"
+    }
+  },
+  "a275": {
+    "file": "都.stand",
+    "options": {
+      "dress": "私服",
+      "face": "ウインク",
+      "pose": "右向き"
+    }
+  },
+  "a276": {
+    "file": "都.stand",
+    "options": {
+      "dress": "私服",
+      "face": "ぷんすか",
+      "pose": "右向き"
+    }
+  },
+  "a277": {
+    "file": "都.stand",
+    "options": {
+      "dress": "私服",
+      "face": "ジト目",
+      "pose": "左向き"
+    }
+  },
+  "a278": {
+    "file": "都.stand",
+    "options": {
+      "dress": "私服",
+      "face": "真面目",
+      "pose": "右向き"
+    }
+  },
+  "a279": {
+    "file": "都.stand",
+    "options": {
+      "dress": "私服",
+      "face": "拗ね",
+      "pose": "正面"
+    }
+  },
+  "a280": {
+    "file": "都.stand",
+    "options": {
+      "dress": "私服",
+      "face": "拗ね",
+      "pose": "右向き"
+    }
+  },
+  "a281": {
+    "file": "都.stand",
+    "options": {
+      "dress": "私服",
+      "face": "苦笑",
+      "pose": "正面"
+    }
+  },
+  "a282": {
+    "file": "都.stand",
+    "options": {
+      "dress": "私服",
+      "face": "通常",
+      "pose": "左向き"
+    }
+  },
+  "a283": {
+    "file": "都.stand",
+    "options": {
+      "dress": "私服",
+      "face": "きょとん",
+      "pose": "正面"
+    }
+  },
+  "a284": {
+    "file": "都.stand",
+    "options": {
+      "dress": "私服",
+      "face": "驚き",
+      "pose": "左向き"
+    }
+  },
+  "a285": {
+    "file": "都.stand",
+    "options": {
+      "dress": "私服",
+      "face": "不安",
+      "pose": "左向き"
+    }
+  },
+  "a286": {
+    "file": "都.stand",
+    "options": {
+      "dress": "私服",
+      "face": "通常",
+      "pose": "右向き"
+    }
+  },
+  "a287": {
+    "file": "large_bg003a",
+    "options": {}
+  },
+  "a288": {
+    "file": "春風.stand",
+    "options": {
+      "dress": "私服",
+      "face": "不安",
+      "pose": "正面"
+    }
+  },
+  "a289": {
+    "file": "春風.stand",
+    "options": {
+      "dress": "私服",
+      "face": "きょとん",
+      "pose": "正面"
+    }
+  },
+  "a290": {
+    "file": "春風.stand",
+    "options": {
+      "dress": "私服",
+      "face": "Ｑ笑み",
+      "pose": "正面"
+    }
+  },
+  "a291": {
+    "file": "春風.stand",
+    "options": {
+      "dress": "私服",
+      "face": "Ｑふふん",
+      "pose": "正面腕下"
+    }
+  },
+  "a292": {
+    "file": "春風.stand",
+    "options": {
+      "dress": "私服",
+      "face": "Ｑ微笑",
+      "pose": "正面腕下"
+    }
+  },
+  "a293": {
+    "file": "春風.stand",
+    "options": {
+      "dress": "私服",
+      "face": "Ｑふふん",
+      "pose": "正面"
+    }
+  },
+  "a294": {
+    "file": "春風.stand",
+    "options": {
+      "dress": "私服",
+      "face": "Ｑにやり",
+      "pose": "正面"
+    }
+  },
+  "a295": {
+    "file": "春風.stand",
+    "options": {
+      "dress": "私服",
+      "face": "Ｑにっこり",
+      "pose": "正面"
+    }
+  },
+  "a296": {
+    "file": "都.stand",
+    "options": {
+      "dress": "私服",
+      "face": "通常",
+      "pose": "後ろ"
+    }
+  },
+  "a297": {
+    "file": "都.stand",
+    "options": {
+      "dress": "私服",
+      "face": "ジト目",
+      "pose": "右向き"
+    }
+  },
+  "a298": {
+    "file": "都.stand",
+    "options": {
+      "dress": "私服",
+      "face": "説教",
+      "pose": "正面"
+    }
+  },
+  "a299": {
+    "file": "都.stand",
+    "options": {
+      "dress": "私服",
+      "face": "苦笑",
+      "pose": "左向き"
+    }
+  },
+  "a300": {
+    "file": "都.stand",
+    "options": {
+      "dress": "私服",
+      "face": "悲しみ",
+      "pose": "右向き"
+    }
+  },
+  "a301": {
+    "file": "希亜.stand",
+    "options": {
+      "dress": "私服ケープ",
+      "face": "見つめ",
+      "pose": "正面"
+    }
+  },
+  "a302": {
+    "file": "希亜.stand",
+    "options": {
+      "dress": "私服ケープ",
+      "face": "睨み",
+      "pose": "正面"
+    }
+  },
+  "a303": {
+    "file": "希亜.stand",
+    "options": {
+      "dress": "私服ケープ",
+      "face": "思案",
+      "pose": "正面"
+    }
+  },
+  "a304": {
+    "file": "希亜.stand",
+    "options": {
+      "dress": "私服ケープ",
+      "face": "ため息",
+      "pose": "正面"
+    }
+  },
+  "a305": {
+    "file": "希亜.stand",
+    "options": {
+      "dress": "私服ケープ",
+      "face": "通常",
+      "pose": "正面"
+    }
+  },
+  "a306": {
+    "file": "希亜.stand",
+    "options": {
+      "dress": "私服ケープ",
+      "face": "嘲笑",
+      "pose": "正面"
+    }
+  },
+  "a307": {
+    "file": "希亜.stand",
+    "options": {
+      "dress": "私服ケープ",
+      "face": "ガン付け",
+      "pose": "正面"
+    }
+  },
+  "a308": {
+    "file": "都.stand",
+    "options": {
+      "dress": "私服",
+      "face": "怒り",
+      "pose": "左向き"
+    }
+  },
+  "a309": {
+    "file": "都.stand",
+    "options": {
+      "dress": "私服",
+      "face": "驚き",
+      "pose": "正面"
+    }
+  },
+  "a310": {
+    "file": "都.stand",
+    "options": {
+      "dress": "私服",
+      "face": "慌て",
+      "pose": "右向き"
+    }
+  },
+  "a311": {
+    "file": "都.stand",
+    "options": {
+      "dress": "私服",
+      "face": "ぷんすか",
+      "pose": "左向き"
+    }
+  },
+  "a312": {
+    "file": "sd_m05a",
+    "options": {}
+  },
+  "a313": {
+    "file": "sd_m05b",
+    "options": {}
+  },
+  "a314": {
+    "file": "large_bg100a",
+    "options": {}
+  },
+  "a315": {
+    "file": "沙月.stand",
+    "options": {
+      "dress": "私服",
+      "face": "きょとん",
+      "pose": "正面"
+    }
+  },
+  "a316": {
+    "file": "ev106a",
+    "options": {}
+  },
+  "a317": {
+    "file": "bg013a",
+    "options": {}
+  },
+  "a318": {
+    "file": "large_bg013a",
+    "options": {}
+  },
+  "a319": {
+    "file": "ev107a",
+    "options": {}
+  },
+  "a320": {
+    "file": "ev107b",
+    "options": {}
+  },
+  "a321": {
+    "file": "ev107c",
+    "options": {}
+  },
+  "a322": {
+    "file": "ev108a",
+    "options": {}
+  },
+  "a323": {
+    "file": "ev109a",
+    "options": {}
+  },
+  "a324": {
+    "file": "ev109b",
+    "options": {}
+  },
+  "a325": {
+    "file": "ev109c",
+    "options": {}
+  },
+  "a326": {
+    "file": "large_bg100c",
+    "options": {}
+  },
+  "a327": {
+    "file": "都.stand",
+    "options": {
+      "add": ":眼鏡ＯＮ",
+      "dress": "ウェイトレス",
+      "face": "微笑",
+      "pose": "左向き"
+    }
+  },
+  "a328": {
+    "file": "都.stand",
+    "options": {
+      "add": ":眼鏡ＯＦＦ",
+      "dress": "私服",
+      "face": "笑み",
+      "pose": "右向き"
+    }
+  },
+  "a329": {
+    "file": "都.stand",
+    "options": {
+      "add": ":眼鏡ＯＦＦ",
+      "dress": "私服",
+      "face": "通常",
+      "pose": "正面"
+    }
+  },
+  "a330": {
+    "file": "都.stand",
+    "options": {
+      "add": ":眼鏡ＯＦＦ",
+      "dress": "私服",
+      "face": "苦笑",
+      "pose": "左向き"
+    }
+  },
+  "a331": {
+    "file": "都.stand",
+    "options": {
+      "add": ":眼鏡ＯＦＦ",
+      "dress": "私服",
+      "face": "笑み",
+      "pose": "左向き"
+    }
+  },
+  "a332": {
+    "file": "都.stand",
+    "options": {
+      "add": ":眼鏡ＯＦＦ",
+      "dress": "私服",
+      "face": "苦笑",
+      "pose": "正面"
+    }
+  },
+  "a333": {
+    "file": "都.stand",
+    "options": {
+      "add": ":眼鏡ＯＦＦ",
+      "dress": "私服",
+      "face": "きょとん",
+      "pose": "正面"
+    }
+  },
+  "a334": {
+    "file": "都.stand",
+    "options": {
+      "add": ":眼鏡ＯＦＦ",
+      "dress": "私服",
+      "face": "微笑",
+      "pose": "左向き"
+    }
+  },
+  "a335": {
+    "file": "都.stand",
+    "options": {
+      "add": ":眼鏡ＯＦＦ",
+      "dress": "私服",
+      "face": "驚き",
+      "pose": "左向き"
+    }
+  },
+  "a336": {
+    "file": "都.stand",
+    "options": {
+      "add": ":眼鏡ＯＦＦ",
+      "dress": "私服",
+      "face": "不安",
+      "pose": "左向き"
+    }
+  },
+  "a337": {
+    "file": "都.stand",
+    "options": {
+      "add": ":眼鏡ＯＦＦ",
+      "dress": "私服",
+      "face": "通常",
+      "pose": "左向き"
+    }
+  },
+  "a338": {
+    "file": "都.stand",
+    "options": {
+      "add": ":眼鏡ＯＦＦ",
+      "dress": "私服",
+      "face": "拗ね",
+      "pose": "正面"
+    }
+  },
+  "a339": {
+    "file": "都.stand",
+    "options": {
+      "add": ":眼鏡ＯＦＦ",
+      "dress": "私服",
+      "face": "驚き",
+      "pose": "正面"
+    }
+  },
+  "a340": {
+    "file": "large_bg011a",
+    "options": {}
+  },
+  "a341": {
+    "file": "ev110a",
+    "options": {}
+  },
+  "a342": {
+    "file": "ev110b",
+    "options": {}
+  },
+  "a343": {
+    "file": "ev110d",
+    "options": {}
+  },
+  "a344": {
+    "file": "ev110c",
+    "options": {}
+  },
+  "a345": {
+    "file": "ev110e",
+    "options": {}
+  },
+  "a346": {
+    "file": "都.stand",
+    "options": {
+      "add": ":眼鏡ＯＦＦ",
+      "dress": "私服",
+      "face": "にっこり",
+      "pose": "左向き"
+    }
+  },
+  "a347": {
+    "file": "都.stand",
+    "options": {
+      "add": ":眼鏡ＯＦＦ",
+      "dress": "私服",
+      "face": "慌て",
+      "pose": "右向き"
+    }
+  },
+  "a348": {
+    "file": "都.stand",
+    "options": {
+      "add": ":眼鏡ＯＦＦ",
+      "dress": "私服",
+      "face": "拗ね",
+      "pose": "右向き"
+    }
+  },
+  "a349": {
+    "file": "都.stand",
+    "options": {
+      "add": ":眼鏡ＯＦＦ",
+      "dress": "私服",
+      "face": "きょとん",
+      "pose": "右向き"
+    }
+  },
+  "a350": {
+    "file": "都.stand",
+    "options": {
+      "add": ":眼鏡ＯＦＦ",
+      "dress": "私服",
+      "face": "説教",
+      "pose": "正面"
+    }
+  },
+  "a351": {
+    "file": "sd_m06a",
+    "options": {}
+  },
+  "a352": {
+    "file": "sd_m06b",
+    "options": {}
+  },
+  "a353": {
+    "file": "sd_m06c",
+    "options": {}
+  },
+  "a354": {
+    "file": "sd_m06d",
+    "options": {}
+  },
+  "a355": {
+    "file": "sd_m06e",
+    "options": {}
+  },
+  "a356": {
+    "file": "sd_m06f",
+    "options": {}
+  },
+  "a357": {
+    "file": "都.stand",
+    "options": {
+      "add": ":眼鏡ＯＦＦ",
+      "dress": "私服",
+      "face": "ジト目",
+      "pose": "左向き"
+    }
+  },
+  "a358": {
+    "file": "都.stand",
+    "options": {
+      "add": ":眼鏡ＯＦＦ",
+      "dress": "私服",
+      "face": "うっとり",
+      "pose": "正面"
+    }
+  },
+  "a359": {
+    "file": "都.stand",
+    "options": {
+      "add": ":眼鏡ＯＦＦ",
+      "dress": "私服",
+      "face": "ウインク",
+      "pose": "右向き"
+    }
+  },
+  "a360": {
+    "file": "bg003b",
+    "options": {}
+  },
+  "a361": {
+    "file": "large_bg003b",
+    "options": {}
+  },
+  "a362": {
+    "file": "large_bg100b",
+    "options": {}
+  },
+  "a363": {
+    "file": "ev111a",
+    "options": {}
+  },
+  "a364": {
+    "file": "春風.stand",
+    "options": {
+      "dress": "制服胸開け",
+      "face": "Ｑ微笑",
+      "pose": "正面"
+    }
+  },
+  "a365": {
+    "file": "large_bg002c",
+    "options": {}
+  },
+  "a366": {
+    "file": "ev115a",
+    "options": {}
+  },
+  "a367": {
+    "file": "large_ev115a",
+    "options": {}
+  },
+  "a368": {
+    "file": "ev116a2",
+    "options": {}
+  },
+  "a369": {
+    "file": "ev116c2",
+    "options": {}
+  },
+  "a370": {
+    "file": "ev116d2",
+    "options": {}
+  },
+  "a371": {
+    "file": "ev116d",
+    "options": {}
+  },
+  "a372": {
+    "file": "ev116a",
+    "options": {}
+  },
+  "a373": {
+    "file": "ev116b2",
+    "options": {}
+  },
+  "a374": {
+    "file": "ev116c",
+    "options": {}
+  },
+  "a375": {
+    "file": "ev116b",
+    "options": {}
+  },
+  "a376": {
+    "file": "都.stand",
+    "options": {
+      "add": ":眼鏡ＯＮ",
+      "dress": "ウェイトレス",
+      "face": "慌て",
+      "pose": "右向き"
+    }
+  },
+  "a377": {
+    "file": "ev121b",
+    "options": {}
+  },
+  "a378": {
+    "file": "ev121a",
+    "options": {}
+  }
+}

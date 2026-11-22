@@ -1,0 +1,53 @@
+{
+  "result": "PASS",
+  "emulator": "Xiaomi Vela Watch 5 (432x514, 128 MB RAM)",
+  "webUrl": "http://127.0.0.1:43203",
+  "packageName": "com.antigravity.nine_yukiiro.rw5",
+  "rpkBytes": 9849489,
+  "install": "onInstallResult: com.antigravity.nine_yukiiro.rw5(success 0)",
+  "screenshots": {
+    "01-title.png": 246480,
+    "02-title-locked.png": 246480,
+    "03-gallery-hub.png": 20167,
+    "04-op-movie.png": 38638,
+    "05-play-start.png": 19802,
+    "06-play-portrait.png": 36441,
+    "07-reading-menu.png": 32449,
+    "08-back-to-title.png": 246480
+  },
+  "heapSamples": [
+    {
+      "stage": "title_boot",
+      "totalBytes": 130222076,
+      "usedBytes": 7387408,
+      "freeBytes": 122834668,
+      "maxUsedBytes": 11986632,
+      "largestFreeBytes": 119300072
+    },
+    {
+      "stage": "play_portrait",
+      "totalBytes": 130222076,
+      "usedBytes": 10642720,
+      "freeBytes": 119579356,
+      "maxUsedBytes": 11986632,
+      "largestFreeBytes": 118880152
+    },
+    {
+      "stage": "back_to_title",
+      "totalBytes": 130222076,
+      "usedBytes": 10900264,
+      "freeBytes": 119321812,
+      "maxUsedBytes": 11986632,
+      "largestFreeBytes": 118880152
+    }
+  ],
+  "logChecks": {
+    "panic": false,
+    "jsError": false,
+    "unknownStyle": false,
+    "imageFailed": false,
+    "audioError": false,
+    "audioPlayingEvents": 184
+  },
+  "physicalDeviceTested": false
+}

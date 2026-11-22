@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "episode": "ep4",
+  "scripts": 52,
+  "nodes": 212,
+  "storyChunks": 143,
+  "maxChunkBytes": 20478,
+  "imageMapCount": 713,
+  "galleryGroups": 19,
+  "galleryVariants": 108,
+  "checkedImageFiles": 286,
+  "opFrames": 551,
+  "audioTracks": 2,
+  "fontGlyphs": 2461,
+  "fontStringsVerified": 35160,
+  "stop1ZipBytes": 9749805,
+  "stop1Entries": 1004,
+  "projectedZipBytes": 9869805,
+  "projectedEntries": 1024,
+  "estimatedPeakRamBytes": 2697856
+}

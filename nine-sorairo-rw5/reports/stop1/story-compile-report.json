@@ -1,0 +1,47 @@
+{
+  "scriptsCompiled": 36,
+  "chaptersCount": 21,
+  "activeNodes": 56,
+  "excludedR18Scenes": 15,
+  "framesTotal": 10385,
+  "choicesTotal": 7,
+  "imageRequestsTotal": 452,
+  "maxSpritesPerFrame": 4,
+  "opNodes": [
+    {
+      "node": "n10",
+      "script": "b05c.txt",
+      "at": [
+        293
+      ]
+    }
+  ],
+  "omittedMovies": [
+    {
+      "scene": "n54",
+      "script": "b20.txt",
+      "file": "nine_ed.mpg",
+      "atFrame": 158
+    }
+  ],
+  "bgmRefsInStory": [
+    "bgm01",
+    "bgm02",
+    "bgm03",
+    "bgm04",
+    "bgm05",
+    "bgm06",
+    "bgm07",
+    "bgm08",
+    "bgm09",
+    "bgm10",
+    "bgm12",
+    "bgm13",
+    "bgm14",
+    "bgm15",
+    "bgm16",
+    "bgm17",
+    "bgm18"
+  ],
+  "warnings": []
+}

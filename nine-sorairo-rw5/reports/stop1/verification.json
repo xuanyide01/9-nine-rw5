@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "episode": "ep2",
+  "scripts": 36,
+  "nodes": 56,
+  "storyChunks": 87,
+  "maxChunkBytes": 20475,
+  "imageMapCount": 452,
+  "galleryGroups": 22,
+  "galleryVariants": 72,
+  "checkedImageFiles": 210,
+  "opFrames": 623,
+  "audioTracks": 2,
+  "fontGlyphs": 2246,
+  "fontStringsVerified": 26845,
+  "stop1ZipBytes": 9766926,
+  "stop1Entries": 944,
+  "projectedZipBytes": 9886926,
+  "projectedEntries": 964,
+  "estimatedPeakRamBytes": 2697856
+}

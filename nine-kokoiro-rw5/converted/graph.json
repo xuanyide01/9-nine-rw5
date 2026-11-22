@@ -1,0 +1,1654 @@
+{
+  "version": 1,
+  "start": "n0",
+  "endings": [
+    {
+      "id": "loop1",
+      "name": "一周目 · 轮回终点",
+      "description": "初周目宿命线，解锁「从头来过」与二周目选项"
+    },
+    {
+      "id": "true",
+      "name": "九條都 · 真结局",
+      "description": "二周目达成九條都路线最终结局"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "a01",
+      "script": "a01.txt",
+      "title": "第01章",
+      "node": "n0",
+      "preview": "以前有一部叫做『轮回转世的莫比乌斯带』的动画。"
+    },
+    {
+      "id": "a02",
+      "script": "a02.txt",
+      "title": "第02章",
+      "node": "n11",
+      "preview": "快乐的星期天结束了。"
+    },
+    {
+      "id": "a03",
+      "script": "a03.txt",
+      "title": "第03章",
+      "node": "n19",
+      "preview": "「你知道那个传闻吗？」"
+    },
+    {
+      "id": "a04",
+      "script": "a04.txt",
+      "title": "第04章",
+      "node": "n20",
+      "preview": "「……」"
+    },
+    {
+      "id": "a05",
+      "script": "a05.txt",
+      "title": "第05章",
+      "node": "n25",
+      "preview": "在那之后，大约过了一个星期。"
+    },
+    {
+      "id": "a06",
+      "script": "a06.txt",
+      "title": "第06章",
+      "node": "n29",
+      "preview": "起床。"
+    },
+    {
+      "id": "a07",
+      "script": "a07.txt",
+      "title": "第07章",
+      "node": "n39",
+      "preview": "我让PC随机播放音乐，然后边打滚边思考。"
+    },
+    {
+      "id": "a08",
+      "script": "a08.txt",
+      "title": "第08章",
+      "node": "n52",
+      "preview": "现在差不多是吃下午茶的时间。"
+    },
+    {
+      "id": "a09",
+      "script": "a09.txt",
+      "title": "第09章 · 轮回",
+      "node": "n58",
+      "preview": "「……」"
+    },
+    {
+      "id": "a10",
+      "script": "a10.txt",
+      "title": "第10章 · 终结",
+      "node": "n59",
+      "preview": "在这几天里，我跟九条的接触点锐减……几乎可以说是零了。"
+    },
+    {
+      "id": "a11",
+      "script": "a11.txt",
+      "title": "第11章 · 都线",
+      "node": "n62",
+      "preview": "自从九条知道我的心意后，已经快要经过一星期。"
+    },
+    {
+      "id": "a12",
+      "script": "a12.txt",
+      "title": "第12章 · 都线",
+      "node": "n64",
+      "preview": "「非常感谢您的光临～」"
+    },
+    {
+      "id": "a13",
+      "script": "a13.txt",
+      "title": "第13章 · 都线",
+      "node": "n65",
+      "preview": "我今天无所事事地度过了一天。"
+    },
+    {
+      "id": "a14",
+      "script": "a14.txt",
+      "title": "第14章 · 都线",
+      "node": "n67",
+      "preview": "「呃～换句话说，西萨在第十集里说的『从祸津的深渊来了～』"
+    },
+    {
+      "id": "a15",
+      "script": "a15.txt",
+      "title": "第15章 · 都线",
+      "node": "n69",
+      "preview": "现在比平时还早一些。"
+    },
+    {
+      "id": "a16",
+      "script": "a16.txt",
+      "title": "第16章 · 都线",
+      "node": "n70",
+      "preview": "五月差不多要结束了。"
+    },
+    {
+      "id": "a17",
+      "script": "a17.txt",
+      "title": "第17章 · 尾声",
+      "node": "n71",
+      "preview": ""
+    }
+  ],
+  "nodes": {
+    "n0": {
+      "title": "第01章 · start",
+      "chapter": "第01章",
+      "script": "a01.txt",
+      "label": "*start",
+      "count": 101,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n3",
+          "when": [
+            "loop_my",
+            "==",
+            0
+          ]
+        },
+        {
+          "to": "n1",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n1": {
+      "title": "第01章 · dummyselect1",
+      "chapter": "第01章",
+      "script": "a01.txt",
+      "label": "*dummyselect1",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [],
+      "choices": [
+        {
+          "text": "过去帮忙解围。",
+          "to": "n2",
+          "effects": [
+            [
+              "select_my01",
+              "=",
+              1
+            ],
+            [
+              "likable_my",
+              "+",
+              1
+            ]
+          ]
+        },
+        {
+          "text": "不多管闲事。",
+          "to": "n3",
+          "effects": [
+            [
+              "flavor_n1",
+              "=",
+              1
+            ]
+          ]
+        }
+      ],
+      "complete": []
+    },
+    "n2": {
+      "title": "第01章 · a01_1_a",
+      "chapter": "第01章",
+      "script": "a01.txt",
+      "label": "*a01_1_a",
+      "count": 18,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n4",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n3": {
+      "title": "第01章 · a01_1_b",
+      "chapter": "第01章",
+      "script": "a01.txt",
+      "label": "*a01_1_b",
+      "count": 5,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n4",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n4": {
+      "title": "第01章 · a01_1_c",
+      "chapter": "第01章",
+      "script": "a01.txt",
+      "label": "*a01_1_c",
+      "count": 161,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n6",
+          "when": [
+            "select_my01",
+            "==",
+            0
+          ]
+        },
+        {
+          "to": "n5",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n5": {
+      "title": "第01章 · a01_2_a",
+      "chapter": "第01章",
+      "script": "a01.txt",
+      "label": "*a01_2_a",
+      "count": 23,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n7",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n6": {
+      "title": "第01章 · a01_2_b",
+      "chapter": "第01章",
+      "script": "a01.txt",
+      "label": "*a01_2_b",
+      "count": 11,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n7",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n7": {
+      "title": "第01章 · a01_2_c",
+      "chapter": "第01章",
+      "script": "a01.txt",
+      "label": "*a01_2_c",
+      "count": 15,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n9",
+          "when": [
+            "select_my01",
+            "==",
+            0
+          ]
+        },
+        {
+          "to": "n8",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n8": {
+      "title": "第01章 · a01_3_a",
+      "chapter": "第01章",
+      "script": "a01.txt",
+      "label": "*a01_3_a",
+      "count": 4,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n10",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n9": {
+      "title": "第01章 · a01_3_b",
+      "chapter": "第01章",
+      "script": "a01.txt",
+      "label": "*a01_3_b",
+      "count": 4,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n10",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n10": {
+      "title": "第01章 · a01_3_c",
+      "chapter": "第01章",
+      "script": "a01.txt",
+      "label": "*a01_3_c",
+      "count": 36,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n11",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n11": {
+      "title": "第02章 · start",
+      "chapter": "第02章",
+      "script": "a02.txt",
+      "label": "*start",
+      "count": 281,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n14",
+          "when": [
+            "loop_my",
+            "==",
+            0
+          ]
+        },
+        {
+          "to": "n12",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n12": {
+      "title": "第02章 · dummyselect1",
+      "chapter": "第02章",
+      "script": "a02.txt",
+      "label": "*dummyselect1",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [],
+      "choices": [
+        {
+          "text": "那等下就到校门口集合。",
+          "to": "n13",
+          "effects": [
+            [
+              "select_my02",
+              "=",
+              1
+            ],
+            [
+              "likable_my",
+              "+",
+              1
+            ]
+          ]
+        },
+        {
+          "text": "需要我送你回家吗？",
+          "to": "n14",
+          "effects": [
+            [
+              "flavor_n12",
+              "=",
+              1
+            ]
+          ]
+        }
+      ],
+      "complete": []
+    },
+    "n13": {
+      "title": "第02章 · a02_1_a",
+      "chapter": "第02章",
+      "script": "a02.txt",
+      "label": "*a02_1_a",
+      "count": 218,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n15",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n14": {
+      "title": "第02章 · a02_1_b",
+      "chapter": "第02章",
+      "script": "a02.txt",
+      "label": "*a02_1_b",
+      "count": 71,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n15",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n15": {
+      "title": "第02章 · a02_1_c",
+      "chapter": "第02章",
+      "script": "a02.txt",
+      "label": "*a02_1_c",
+      "count": 13,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n17",
+          "when": [
+            "select_my02",
+            "==",
+            1
+          ]
+        },
+        {
+          "to": "n16",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n16": {
+      "title": "第02章 · a02_2_a",
+      "chapter": "第02章",
+      "script": "a02.txt",
+      "label": "*a02_2_a",
+      "count": 49,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n18",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n17": {
+      "title": "第02章 · a02_2_b",
+      "chapter": "第02章",
+      "script": "a02.txt",
+      "label": "*a02_2_b",
+      "count": 4,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n18",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n18": {
+      "title": "第02章 · a02_2_c",
+      "chapter": "第02章",
+      "script": "a02.txt",
+      "label": "*a02_2_c",
+      "count": 18,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n19",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n19": {
+      "title": "第03章 · start",
+      "chapter": "第03章",
+      "script": "a03.txt",
+      "label": "*start",
+      "count": 407,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n20",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n20": {
+      "title": "第04章 · start",
+      "chapter": "第04章",
+      "script": "a04.txt",
+      "label": "*start",
+      "count": 371,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n22",
+          "when": [
+            "loop_my",
+            "==",
+            0
+          ]
+        },
+        {
+          "to": "n21",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n21": {
+      "title": "第04章 · dummyselect1",
+      "chapter": "第04章",
+      "script": "a04.txt",
+      "label": "*dummyselect1",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [],
+      "choices": [
+        {
+          "text": "迅速趴下。",
+          "to": "n22",
+          "effects": [
+            [
+              "flavor_n21",
+              "=",
+              0
+            ]
+          ]
+        },
+        {
+          "text": "挺身保护九条。",
+          "to": "n23",
+          "effects": [
+            [
+              "select_my03",
+              "=",
+              1
+            ],
+            [
+              "likable_my",
+              "+",
+              1
+            ]
+          ]
+        }
+      ],
+      "complete": []
+    },
+    "n22": {
+      "title": "第04章 · a04_1_a",
+      "chapter": "第04章",
+      "script": "a04.txt",
+      "label": "*a04_1_a",
+      "count": 14,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n24",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n23": {
+      "title": "第04章 · a04_1_b",
+      "chapter": "第04章",
+      "script": "a04.txt",
+      "label": "*a04_1_b",
+      "count": 20,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n24",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n24": {
+      "title": "第04章 · a04_1_c",
+      "chapter": "第04章",
+      "script": "a04.txt",
+      "label": "*a04_1_c",
+      "count": 615,
+      "ops": [
+        614
+      ],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n25",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n25": {
+      "title": "第05章 · start",
+      "chapter": "第05章",
+      "script": "a05.txt",
+      "label": "*start",
+      "count": 104,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n27",
+          "when": [
+            "likable_my",
+            "<",
+            2
+          ]
+        },
+        {
+          "to": "n26",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n26": {
+      "title": "第05章 · a05_1_a",
+      "chapter": "第05章",
+      "script": "a05.txt",
+      "label": "*a05_1_a",
+      "count": 32,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n28",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n27": {
+      "title": "第05章 · a05_1_b",
+      "chapter": "第05章",
+      "script": "a05.txt",
+      "label": "*a05_1_b",
+      "count": 7,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n28",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n28": {
+      "title": "第05章 · a05_1_c",
+      "chapter": "第05章",
+      "script": "a05.txt",
+      "label": "*a05_1_c",
+      "count": 531,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n29",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n29": {
+      "title": "第06章 · start",
+      "chapter": "第06章",
+      "script": "a06.txt",
+      "label": "*start",
+      "count": 405,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n32",
+          "when": [
+            "loop_my",
+            "==",
+            0
+          ]
+        },
+        {
+          "to": "n30",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n30": {
+      "title": "第06章 · dummyselect1",
+      "chapter": "第06章",
+      "script": "a06.txt",
+      "label": "*dummyselect1",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [],
+      "choices": [
+        {
+          "text": "甩开她的手。",
+          "to": "n31",
+          "effects": [
+            [
+              "select_my04",
+              "=",
+              1
+            ],
+            [
+              "likable_my",
+              "+",
+              1
+            ]
+          ]
+        },
+        {
+          "text": "听从她的指示。",
+          "to": "n32",
+          "effects": [
+            [
+              "flavor_n30",
+              "=",
+              1
+            ]
+          ]
+        }
+      ],
+      "complete": []
+    },
+    "n31": {
+      "title": "第06章 · a06_1_a",
+      "chapter": "第06章",
+      "script": "a06.txt",
+      "label": "*a06_1_a",
+      "count": 26,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n33",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n32": {
+      "title": "第06章 · a06_1_b",
+      "chapter": "第06章",
+      "script": "a06.txt",
+      "label": "*a06_1_b",
+      "count": 30,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n33",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n33": {
+      "title": "第06章 · a06_1_c",
+      "chapter": "第06章",
+      "script": "a06.txt",
+      "label": "*a06_1_c",
+      "count": 21,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n35",
+          "when": [
+            "select_my04",
+            "==",
+            0
+          ]
+        },
+        {
+          "to": "n34",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n34": {
+      "title": "第06章 · a06_2_a",
+      "chapter": "第06章",
+      "script": "a06.txt",
+      "label": "*a06_2_a",
+      "count": 24,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n36",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n35": {
+      "title": "第06章 · a06_2_b",
+      "chapter": "第06章",
+      "script": "a06.txt",
+      "label": "*a06_2_b",
+      "count": 27,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n36",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n36": {
+      "title": "第06章 · a06_2_c",
+      "chapter": "第06章",
+      "script": "a06.txt",
+      "label": "*a06_2_c",
+      "count": 123,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n38",
+          "when": [
+            "likable_my",
+            "<",
+            4
+          ]
+        },
+        {
+          "to": "n37",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n37": {
+      "title": "第06章 · a06_3_a",
+      "chapter": "第06章",
+      "script": "a06.txt",
+      "label": "*a06_3_a",
+      "count": 37,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n39",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n38": {
+      "title": "第06章 · a06_3_b",
+      "chapter": "第06章",
+      "script": "a06.txt",
+      "label": "*a06_3_b",
+      "count": 36,
+      "ops": [],
+      "effects": [
+        [
+          "bad_route_my",
+          "=",
+          1
+        ]
+      ],
+      "nexts": [
+        {
+          "to": "n39",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n39": {
+      "title": "第07章 · start",
+      "chapter": "第07章",
+      "script": "a07.txt",
+      "label": "*start",
+      "count": 17,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n41",
+          "when": [
+            "bad_route_my",
+            "==",
+            1
+          ]
+        },
+        {
+          "to": "n40",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n40": {
+      "title": "第07章 · a07_1_a",
+      "chapter": "第07章",
+      "script": "a07.txt",
+      "label": "*a07_1_a",
+      "count": 5,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n42",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n41": {
+      "title": "第07章 · a07_1_b",
+      "chapter": "第07章",
+      "script": "a07.txt",
+      "label": "*a07_1_b",
+      "count": 9,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n42",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n42": {
+      "title": "第07章 · a07_1_c",
+      "chapter": "第07章",
+      "script": "a07.txt",
+      "label": "*a07_1_c",
+      "count": 84,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n44",
+          "when": [
+            "bad_route_my",
+            "==",
+            1
+          ]
+        },
+        {
+          "to": "n43",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n43": {
+      "title": "第07章 · a07_2_a",
+      "chapter": "第07章",
+      "script": "a07.txt",
+      "label": "*a07_2_a",
+      "count": 7,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n45",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n44": {
+      "title": "第07章 · a07_2_b",
+      "chapter": "第07章",
+      "script": "a07.txt",
+      "label": "*a07_2_b",
+      "count": 6,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n45",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n45": {
+      "title": "第07章 · a07_2_c",
+      "chapter": "第07章",
+      "script": "a07.txt",
+      "label": "*a07_2_c",
+      "count": 44,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n47",
+          "when": [
+            "bad_route_my",
+            "==",
+            1
+          ]
+        },
+        {
+          "to": "n46",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n46": {
+      "title": "第07章 · a07_3_a",
+      "chapter": "第07章",
+      "script": "a07.txt",
+      "label": "*a07_3_a",
+      "count": 13,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n48",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n47": {
+      "title": "第07章 · a07_3_b",
+      "chapter": "第07章",
+      "script": "a07.txt",
+      "label": "*a07_3_b",
+      "count": 49,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n48",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n48": {
+      "title": "第07章 · a07_3_c",
+      "chapter": "第07章",
+      "script": "a07.txt",
+      "label": "*a07_3_c",
+      "count": 103,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n50",
+          "when": [
+            "bad_route_my",
+            "==",
+            1
+          ]
+        },
+        {
+          "to": "n49",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n49": {
+      "title": "第07章 · a07_4_a",
+      "chapter": "第07章",
+      "script": "a07.txt",
+      "label": "*a07_4_a",
+      "count": 10,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n51",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n50": {
+      "title": "第07章 · a07_4_b",
+      "chapter": "第07章",
+      "script": "a07.txt",
+      "label": "*a07_4_b",
+      "count": 12,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n51",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n51": {
+      "title": "第07章 · a07_4_c",
+      "chapter": "第07章",
+      "script": "a07.txt",
+      "label": "*a07_4_c",
+      "count": 235,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n52",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n52": {
+      "title": "第08章 · start",
+      "chapter": "第08章",
+      "script": "a08.txt",
+      "label": "*start",
+      "count": 135,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n54",
+          "when": [
+            "bad_route_my",
+            "==",
+            1
+          ]
+        },
+        {
+          "to": "n53",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n53": {
+      "title": "第08章 · a08_1_a",
+      "chapter": "第08章",
+      "script": "a08.txt",
+      "label": "*a08_1_a",
+      "count": 34,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n55",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n54": {
+      "title": "第08章 · a08_1_b",
+      "chapter": "第08章",
+      "script": "a08.txt",
+      "label": "*a08_1_b",
+      "count": 27,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n55",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n55": {
+      "title": "第08章 · a08_1_c",
+      "chapter": "第08章",
+      "script": "a08.txt",
+      "label": "*a08_1_c",
+      "count": 237,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n57",
+          "when": [
+            "bad_route_my",
+            "==",
+            1
+          ]
+        },
+        {
+          "to": "n56",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n56": {
+      "title": "第08章 · a08_2_a",
+      "chapter": "第08章",
+      "script": "a08.txt",
+      "label": "*a08_2_a",
+      "count": 80,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n62",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n57": {
+      "title": "第08章 · a08_2_b",
+      "chapter": "第08章",
+      "script": "a08.txt",
+      "label": "*a08_2_b",
+      "count": 31,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n58",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n58": {
+      "title": "第09章 · 轮回 · start",
+      "chapter": "第09章 · 轮回",
+      "script": "a09.txt",
+      "label": "*start",
+      "count": 93,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n59",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n59": {
+      "title": "第10章 · 终结 · start",
+      "chapter": "第10章 · 终结",
+      "script": "a10.txt",
+      "label": "*start",
+      "count": 449,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n60",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n60": {
+      "title": "第10章 · 终结 · dummyselect1",
+      "chapter": "第10章 · 终结",
+      "script": "a10.txt",
+      "label": "*dummyselect1",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [],
+      "choices": [
+        {
+          "text": "从头来过。",
+          "to": "n61",
+          "effects": [
+            [
+              "loop_my",
+              "=",
+              1
+            ]
+          ]
+        }
+      ],
+      "complete": []
+    },
+    "n61": {
+      "title": "第10章 · 终结 · a10_1_a",
+      "chapter": "第10章 · 终结",
+      "script": "a10.txt",
+      "label": "*a10_1_a",
+      "count": 0,
+      "ops": [],
+      "effects": [
+        [
+          "titleBg",
+          "=",
+          1
+        ]
+      ],
+      "nexts": [
+        {
+          "to": "@end",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": [
+        "loop1"
+      ]
+    },
+    "n62": {
+      "title": "第11章 · 都线 · start",
+      "chapter": "第11章 · 都线",
+      "script": "a11.txt",
+      "label": "*start",
+      "count": 473,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n63",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n63": {
+      "title": "第11章 · 都线 · dummy1",
+      "chapter": "第11章 · 都线",
+      "script": "a11.txt",
+      "label": "*dummy1",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n64",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n64": {
+      "title": "第12章 · 都线 · start",
+      "chapter": "第12章 · 都线",
+      "script": "a12.txt",
+      "label": "*start",
+      "count": 414,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n65",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n65": {
+      "title": "第13章 · 都线 · start",
+      "chapter": "第13章 · 都线",
+      "script": "a13.txt",
+      "label": "*start",
+      "count": 304,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n66",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n66": {
+      "title": "第13章 · 都线 · a13_1_a",
+      "chapter": "第13章 · 都线",
+      "script": "a13.txt",
+      "label": "*a13_1_a",
+      "count": 39,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n67",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n67": {
+      "title": "第14章 · 都线 · start",
+      "chapter": "第14章 · 都线",
+      "script": "a14.txt",
+      "label": "*start",
+      "count": 328,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n68",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n68": {
+      "title": "第14章 · 都线 · a14_1_a",
+      "chapter": "第14章 · 都线",
+      "script": "a14.txt",
+      "label": "*a14_1_a",
+      "count": 45,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n69",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n69": {
+      "title": "第15章 · 都线 · start",
+      "chapter": "第15章 · 都线",
+      "script": "a15.txt",
+      "label": "*start",
+      "count": 625,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n70",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n70": {
+      "title": "第16章 · 都线 · start",
+      "chapter": "第16章 · 都线",
+      "script": "a16.txt",
+      "label": "*start",
+      "count": 235,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n71",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n71": {
+      "title": "第17章 · 尾声 · start",
+      "chapter": "第17章 · 尾声",
+      "script": "a17.txt",
+      "label": "*start",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n72",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n72": {
+      "title": "第17章 · 尾声 · a17_1_a",
+      "chapter": "第17章 · 尾声",
+      "script": "a17.txt",
+      "label": "*a17_1_a",
+      "count": 45,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n73",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n73": {
+      "title": "第17章 · 尾声 · a17_1_c",
+      "chapter": "第17章 · 尾声",
+      "script": "a17.txt",
+      "label": "*a17_1_c",
+      "count": 0,
+      "ops": [],
+      "effects": [
+        [
+          "clear_true",
+          "=",
+          1
+        ],
+        [
+          "titleBg",
+          "=",
+          2
+        ]
+      ],
+      "nexts": [
+        {
+          "to": "@end",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": [
+        "true"
+      ]
+    }
+  },
+  "migrations": {}
+}

@@ -1,0 +1,8 @@
+{
+  "nodes": 78,
+  "records": 10659,
+  "chunks": 101,
+  "chunkLimitBytes": 20480,
+  "largestChunkBytes": 20473,
+  "graphJsBytes": 16436
+}

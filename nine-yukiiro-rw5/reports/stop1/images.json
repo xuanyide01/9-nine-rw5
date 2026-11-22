@@ -1,0 +1,29 @@
+{
+  "requested": 713,
+  "mapped": 713,
+  "uniqueFilesBeforeAtlas": 722,
+  "imageBytesBeforeAtlas": 5510030,
+  "unresolved": 0,
+  "galleryGroups": 19,
+  "galleryVariants": 108,
+  "skippedNonBaseGalleryItems": [
+    "ev408e",
+    "ev408f",
+    "ev410h",
+    "ev410i",
+    "ev410j",
+    "ev410k",
+    "ev410l",
+    "ev411d",
+    "ev411e",
+    "ev411f",
+    "ev411g",
+    "ev411h"
+  ],
+  "maxPatchSize": [
+    117,
+    72
+  ],
+  "jpegQuality": 64,
+  "portraitColors": 256
+}

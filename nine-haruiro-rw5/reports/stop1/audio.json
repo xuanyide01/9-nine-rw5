@@ -1,0 +1,31 @@
+{
+  "tracks": [
+    {
+      "id": "title-bgm",
+      "title": "Drowsy Morning (Title & Menu BGM)",
+      "archiveSource": "data.xp3 (bgm/bgm01.ogg)",
+      "path": "/common/title-bgm.opus",
+      "bitrate": "36k",
+      "durationMs": 85420,
+      "sourceBytes": 4510398,
+      "bytes": 452607,
+      "meanDb": -13.6,
+      "maxDb": 0.0,
+      "lufs": -11.03
+    },
+    {
+      "id": "opening-bgm",
+      "title": "ReAliZe (OP Movie Track)",
+      "archiveSource": "video.xp3#8 (nine_OP.mpg)",
+      "path": "/common/opening-bgm.opus",
+      "bitrate": "36k",
+      "durationMs": 98710,
+      "sourceBytes": 147601412,
+      "bytes": 443258,
+      "meanDb": -13.8,
+      "maxDb": 0.0,
+      "lufs": -10.5
+    }
+  ],
+  "totalBytes": 895865
+}
