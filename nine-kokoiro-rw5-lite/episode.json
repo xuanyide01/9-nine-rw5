@@ -1,0 +1,88 @@
+{
+  "key": "ep1",
+  "heroine": "九條都",
+  "chapters": [
+    [
+      "a01.txt",
+      "第01章"
+    ],
+    [
+      "a02.txt",
+      "第02章"
+    ],
+    [
+      "a03.txt",
+      "第03章"
+    ],
+    [
+      "a04.txt",
+      "第04章"
+    ],
+    [
+      "a05.txt",
+      "第05章"
+    ],
+    [
+      "a06.txt",
+      "第06章"
+    ],
+    [
+      "a07.txt",
+      "第07章"
+    ],
+    [
+      "a08.txt",
+      "第08章"
+    ],
+    [
+      "a09.txt",
+      "第09章 · 轮回"
+    ],
+    [
+      "a10.txt",
+      "第10章 · 终结"
+    ],
+    [
+      "a11.txt",
+      "第11章 · 都线"
+    ],
+    [
+      "a12.txt",
+      "第12章 · 都线"
+    ],
+    [
+      "a13.txt",
+      "第13章 · 都线"
+    ],
+    [
+      "a14.txt",
+      "第14章 · 都线"
+    ],
+    [
+      "a15.txt",
+      "第15章 · 都线"
+    ],
+    [
+      "a16.txt",
+      "第16章 · 都线"
+    ],
+    [
+      "a17.txt",
+      "第17章 · 尾声"
+    ]
+  ],
+  "edition": "lite",
+  "slug": "nine-kokoiro-rw5-lite",
+  "pkg": "com.antigravity.nine_kokoiro_lite.rw5",
+  "prefix": "nine_kokoiro_lite_rw5_",
+  "logTag": "NINE_KOKOIRO_LITE_RW5",
+  "vvdName": "NineKokoiroLiteRW5",
+  "serialPort": 5570,
+  "grpcPort": 8570,
+  "debugPort": 10070,
+  "controlPort": 43210,
+  "name": "9-nine- 九次九日九重色 轻量版",
+  "enTitle": "9 -Nine-:Episode 1 Lite",
+  "loopVar": "loop_my",
+  "cfVar": "clear_true"
+}

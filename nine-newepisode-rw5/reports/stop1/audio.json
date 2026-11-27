@@ -1,0 +1,31 @@
+{
+  "tracks": [
+    {
+      "id": "title-bgm",
+      "title": "Drowsy Morning (Title & Menu BGM)",
+      "archiveSource": "data.xp3 (bgm/bgm01.ogg)",
+      "path": "/common/title-bgm.opus",
+      "bitrate": "36k",
+      "durationMs": 85420,
+      "sourceBytes": 4510398,
+      "bytes": 452607,
+      "meanDb": -13.6,
+      "maxDb": 0.0,
+      "lufs": -11.03
+    },
+    {
+      "id": "opening-bgm",
+      "title": "ED Movie Track (nine5_ED.mpg)",
+      "archiveSource": "video.xp3 (nine5_ED.mpg)",
+      "path": "/common/opening-bgm.opus",
+      "bitrate": "36k",
+      "durationMs": 312110,
+      "sourceBytes": 350943236,
+      "bytes": 1411985,
+      "meanDb": -13.3,
+      "maxDb": 0.0,
+      "lufs": -10.47
+    }
+  ],
+  "totalBytes": 1864592
+}

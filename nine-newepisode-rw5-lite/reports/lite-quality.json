@@ -1,0 +1,20 @@
+{
+  "titleBgs": {
+    "width": 432,
+    "height": 514,
+    "q": 88,
+    "qBg1": 92,
+    "subsampling": 0,
+    "bytes": 493246
+  },
+  "staticJpegs": {
+    "count": 117,
+    "maxW": 400,
+    "maxH": 225,
+    "q": 64,
+    "subsampling": 2,
+    "bytes": 1800733
+  },
+  "nonDeflateFixed": 1602015,
+  "jpgBudgetEst": 1834635
+}

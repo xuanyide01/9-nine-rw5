@@ -1,0 +1,3357 @@
+{
+  "version": 1,
+  "start": "n0",
+  "endings": [
+    {
+      "id": "loop1",
+      "name": "后日谈分枝 · 观测",
+      "description": "体验任一女主后日谈，解锁主视觉 2"
+    },
+    {
+      "id": "true",
+      "name": "9-nine- 新章 · 终幕",
+      "description": "完成全部四位女主后日谈并迎来新章终幕"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "e01a",
+      "script": "e01a.txt",
+      "title": "第01章 · 序幕",
+      "node": "n0",
+      "preview": "「欢迎回来」"
+    },
+    {
+      "id": "e01b",
+      "script": "e01b.txt",
+      "title": "第02章 · 记忆安装",
+      "node": "n9",
+      "preview": "「……咕」"
+    },
+    {
+      "id": "e01c",
+      "script": "e01c.txt",
+      "title": "第03章 · 重铸决战",
+      "node": "n16",
+      "preview": "「……」"
+    },
+    {
+      "id": "e01d",
+      "script": "e01d.txt",
+      "title": "第04章 · 新的日常",
+      "node": "n17",
+      "preview": "转眼就过了好一段时间。"
+    },
+    {
+      "id": "e02",
+      "script": "e02.txt",
+      "title": "第05章 · 分枝选择",
+      "node": "n21",
+      "preview": "「欢迎回来」"
+    },
+    {
+      "id": "e03a",
+      "script": "e03a.txt",
+      "title": "都篇 · 序",
+      "node": "n26",
+      "preview": "「……」"
+    },
+    {
+      "id": "e03b",
+      "script": "e03b.txt",
+      "title": "都篇 · 中",
+      "node": "n30",
+      "preview": "「那么，既然大家都到齐了」"
+    },
+    {
+      "id": "e03e",
+      "script": "e03e.txt",
+      "title": "都篇 · 尾声",
+      "node": "n34",
+      "preview": "「哇，人山人海呢」"
+    },
+    {
+      "id": "e04a",
+      "script": "e04a.txt",
+      "title": "天篇 · 序",
+      "node": "n39",
+      "preview": "「…………」"
+    },
+    {
+      "id": "e04c",
+      "script": "e04c.txt",
+      "title": "天篇 · 中",
+      "node": "n45",
+      "preview": "回过神来，已经到了六月。"
+    },
+    {
+      "id": "e04d",
+      "script": "e04d.txt",
+      "title": "天篇 · 尾声",
+      "node": "n49",
+      "preview": "「好，开动吧！」"
+    },
+    {
+      "id": "e05a",
+      "script": "e05a.txt",
+      "title": "春风篇 · 序",
+      "node": "n54",
+      "preview": "「如果是我的话就可以尽情使唤是吗？」"
+    },
+    {
+      "id": "e05c",
+      "script": "e05c.txt",
+      "title": "春风篇 · 中",
+      "node": "n60",
+      "preview": "很快，六月就要结束了。"
+    },
+    {
+      "id": "e05d",
+      "script": "e05d.txt",
+      "title": "春风篇 · 尾声",
+      "node": "n62",
+      "preview": "跨越了艰难的考试，总算到了期待已久的约会的日子。"
+    },
+    {
+      "id": "e06a",
+      "script": "e06a.txt",
+      "title": "希亚篇 · 序",
+      "node": "n67",
+      "preview": "「呜哦─！要去吃─！烧肉啦─！」"
+    },
+    {
+      "id": "e06b",
+      "script": "e06b.txt",
+      "title": "希亚篇 · 中",
+      "node": "n71",
+      "preview": "从大家一起去吃烧肉以后，经过了两个礼拜。"
+    },
+    {
+      "id": "e06c",
+      "script": "e06c.txt",
+      "title": "希亚篇 · 尾声",
+      "node": "n75",
+      "preview": "「我们走吧！」"
+    },
+    {
+      "id": "e07",
+      "script": "e07.txt",
+      "title": "终章 · 未来之后",
+      "node": "n80",
+      "preview": "已经过了好一段时间了。"
+    },
+    {
+      "id": "e08",
+      "script": "e08.txt",
+      "title": "特别篇 · 苏菲堤雅",
+      "node": "n88",
+      "preview": "「……」"
+    }
+  ],
+  "nodes": {
+    "n0": {
+      "title": "第01章 · 序幕 · start",
+      "chapter": "第01章 · 序幕",
+      "script": "e01a.txt",
+      "label": "*start",
+      "count": 0,
+      "ops": [],
+      "effects": [
+        [
+          "na01",
+          "=",
+          1
+        ],
+        [
+          "na02",
+          "=",
+          1
+        ],
+        [
+          "na03",
+          "=",
+          1
+        ],
+        [
+          "na04",
+          "=",
+          1
+        ],
+        [
+          "na05",
+          "=",
+          1
+        ],
+        [
+          "na06",
+          "=",
+          1
+        ],
+        [
+          "na07",
+          "=",
+          1
+        ],
+        [
+          "na08",
+          "=",
+          1
+        ],
+        [
+          "na09",
+          "=",
+          1
+        ],
+        [
+          "na10",
+          "=",
+          1
+        ],
+        [
+          "na11",
+          "=",
+          1
+        ],
+        [
+          "na12",
+          "=",
+          1
+        ],
+        [
+          "na13",
+          "=",
+          1
+        ],
+        [
+          "na14",
+          "=",
+          1
+        ],
+        [
+          "na15",
+          "=",
+          1
+        ],
+        [
+          "na16",
+          "=",
+          1
+        ],
+        [
+          "na17",
+          "=",
+          1
+        ],
+        [
+          "na18",
+          "=",
+          1
+        ],
+        [
+          "na19",
+          "=",
+          1
+        ],
+        [
+          "so01",
+          "=",
+          1
+        ]
+      ],
+      "nexts": [
+        {
+          "to": "n1",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n1": {
+      "title": "第01章 · 序幕 · dummy1",
+      "chapter": "第01章 · 序幕",
+      "script": "e01a.txt",
+      "label": "*dummy1",
+      "count": 25,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n2",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n2": {
+      "title": "第01章 · 序幕 · dummyselect1",
+      "chapter": "第01章 · 序幕",
+      "script": "e01a.txt",
+      "label": "*dummyselect1",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n3",
+          "when": null
+        }
+      ],
+      "choices": [
+        {
+          "text": "都的分枝 · 逆转的瞬间",
+          "to": "n3",
+          "effects": [
+            [
+              "flavor_n2",
+              "=",
+              0
+            ]
+          ]
+        }
+      ],
+      "complete": []
+    },
+    "n3": {
+      "title": "第01章 · 序幕 · dummy2",
+      "chapter": "第01章 · 序幕",
+      "script": "e01a.txt",
+      "label": "*dummy2",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n4",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n4": {
+      "title": "第01章 · 序幕 · dummy3",
+      "chapter": "第01章 · 序幕",
+      "script": "e01a.txt",
+      "label": "*dummy3",
+      "count": 44,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n5",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n5": {
+      "title": "第01章 · 序幕 · dummyselect2",
+      "chapter": "第01章 · 序幕",
+      "script": "e01a.txt",
+      "label": "*dummyselect2",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n6",
+          "when": null
+        }
+      ],
+      "choices": [
+        {
+          "text": "安装记忆。",
+          "to": "n6",
+          "effects": [
+            [
+              "flavor_n5",
+              "=",
+              0
+            ]
+          ]
+        }
+      ],
+      "complete": []
+    },
+    "n6": {
+      "title": "第01章 · 序幕 · dummy4",
+      "chapter": "第01章 · 序幕",
+      "script": "e01a.txt",
+      "label": "*dummy4",
+      "count": 64,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n7",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n7": {
+      "title": "第01章 · 序幕 · dummyselect3",
+      "chapter": "第01章 · 序幕",
+      "script": "e01a.txt",
+      "label": "*dummyselect3",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n8",
+          "when": null
+        }
+      ],
+      "choices": [
+        {
+          "text": "安装记忆。",
+          "to": "n8",
+          "effects": [
+            [
+              "flavor_n7",
+              "=",
+              0
+            ]
+          ]
+        }
+      ],
+      "complete": []
+    },
+    "n8": {
+      "title": "第01章 · 序幕 · dummy5",
+      "chapter": "第01章 · 序幕",
+      "script": "e01a.txt",
+      "label": "*dummy5",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n9",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n9": {
+      "title": "第02章 · 记忆安装 · start",
+      "chapter": "第02章 · 记忆安装",
+      "script": "e01b.txt",
+      "label": "*start",
+      "count": 158,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n10",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n10": {
+      "title": "第02章 · 记忆安装 · dummyselect1",
+      "chapter": "第02章 · 记忆安装",
+      "script": "e01b.txt",
+      "label": "*dummyselect1",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [],
+      "choices": [
+        {
+          "text": "不安装记忆。",
+          "to": "n11",
+          "effects": [
+            [
+              "flavor_n10",
+              "=",
+              0
+            ]
+          ]
+        },
+        {
+          "text": "安装记忆。",
+          "to": "n14",
+          "effects": [
+            [
+              "flavor_n10",
+              "=",
+              1
+            ]
+          ]
+        }
+      ],
+      "complete": []
+    },
+    "n11": {
+      "title": "第02章 · 记忆安装 · sel1_1",
+      "chapter": "第02章 · 记忆安装",
+      "script": "e01b.txt",
+      "label": "*sel1_1",
+      "count": 2,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n12",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n12": {
+      "title": "第02章 · 记忆安装 · dummyselect2",
+      "chapter": "第02章 · 记忆安装",
+      "script": "e01b.txt",
+      "label": "*dummyselect2",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n13",
+          "when": null
+        }
+      ],
+      "choices": [
+        {
+          "text": "安装记忆。",
+          "to": "n13",
+          "effects": [
+            [
+              "flavor_n12",
+              "=",
+              0
+            ]
+          ]
+        }
+      ],
+      "complete": []
+    },
+    "n13": {
+      "title": "第02章 · 记忆安装 · dummy1",
+      "chapter": "第02章 · 记忆安装",
+      "script": "e01b.txt",
+      "label": "*dummy1",
+      "count": 1,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n15",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n14": {
+      "title": "第02章 · 记忆安装 · sel1_2",
+      "chapter": "第02章 · 记忆安装",
+      "script": "e01b.txt",
+      "label": "*sel1_2",
+      "count": 1,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n15",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n15": {
+      "title": "第02章 · 记忆安装 · conf",
+      "chapter": "第02章 · 记忆安装",
+      "script": "e01b.txt",
+      "label": "*conf",
+      "count": 17,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n16",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n16": {
+      "title": "第03章 · 重铸决战 · start",
+      "chapter": "第03章 · 重铸决战",
+      "script": "e01c.txt",
+      "label": "*start",
+      "count": 218,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n17",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n17": {
+      "title": "第04章 · 新的日常 · start",
+      "chapter": "第04章 · 新的日常",
+      "script": "e01d.txt",
+      "label": "*start",
+      "count": 0,
+      "ops": [],
+      "effects": [
+        [
+          "my20",
+          "=",
+          1
+        ]
+      ],
+      "nexts": [
+        {
+          "to": "n18",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n18": {
+      "title": "第04章 · 新的日常 · dummy1",
+      "chapter": "第04章 · 新的日常",
+      "script": "e01d.txt",
+      "label": "*dummy1",
+      "count": 239,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n19",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n19": {
+      "title": "第04章 · 新的日常 · dummyselect1",
+      "chapter": "第04章 · 新的日常",
+      "script": "e01d.txt",
+      "label": "*dummyselect1",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n20",
+          "when": null
+        }
+      ],
+      "choices": [
+        {
+          "text": "知道了。",
+          "to": "n20",
+          "effects": [
+            [
+              "flavor_n19",
+              "=",
+              0
+            ]
+          ]
+        }
+      ],
+      "complete": []
+    },
+    "n20": {
+      "title": "第04章 · 新的日常 · dummy2",
+      "chapter": "第04章 · 新的日常",
+      "script": "e01d.txt",
+      "label": "*dummy2",
+      "count": 64,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n21",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n21": {
+      "title": "第05章 · 分枝选择 · start",
+      "chapter": "第05章 · 分枝选择",
+      "script": "e02.txt",
+      "label": "*start",
+      "count": 0,
+      "ops": [],
+      "effects": [
+        [
+          "my21",
+          "=",
+          1
+        ]
+      ],
+      "nexts": [
+        {
+          "to": "n22",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n22": {
+      "title": "第05章 · 分枝选择 · dummy1",
+      "chapter": "第05章 · 分枝选择",
+      "script": "e02.txt",
+      "label": "*dummy1",
+      "count": 8,
+      "ops": [],
+      "effects": [
+        [
+          "na01",
+          "=",
+          1
+        ],
+        [
+          "na02",
+          "=",
+          1
+        ],
+        [
+          "na03",
+          "=",
+          1
+        ],
+        [
+          "na04",
+          "=",
+          1
+        ],
+        [
+          "na05",
+          "=",
+          1
+        ],
+        [
+          "na06",
+          "=",
+          1
+        ],
+        [
+          "na07",
+          "=",
+          1
+        ],
+        [
+          "na08",
+          "=",
+          1
+        ],
+        [
+          "na09",
+          "=",
+          1
+        ],
+        [
+          "na10",
+          "=",
+          1
+        ],
+        [
+          "na11",
+          "=",
+          1
+        ],
+        [
+          "na12",
+          "=",
+          1
+        ],
+        [
+          "na13",
+          "=",
+          1
+        ],
+        [
+          "na14",
+          "=",
+          1
+        ],
+        [
+          "na15",
+          "=",
+          1
+        ],
+        [
+          "na16",
+          "=",
+          1
+        ],
+        [
+          "na17",
+          "=",
+          1
+        ],
+        [
+          "na18",
+          "=",
+          1
+        ],
+        [
+          "na19",
+          "=",
+          1
+        ],
+        [
+          "after_miyako",
+          "=",
+          0
+        ],
+        [
+          "after_sora",
+          "=",
+          0
+        ],
+        [
+          "after_haruka",
+          "=",
+          0
+        ],
+        [
+          "after_noa",
+          "=",
+          0
+        ]
+      ],
+      "nexts": [
+        {
+          "to": "n23",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n23": {
+      "title": "第05章 · 分枝选择 · dummy2",
+      "chapter": "第05章 · 分枝选择",
+      "script": "e02.txt",
+      "label": "*dummy2",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n24",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n24": {
+      "title": "第05章 · 分枝选择 · dummyselect1",
+      "chapter": "第05章 · 分枝选择",
+      "script": "e02.txt",
+      "label": "*dummyselect1",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n25",
+          "when": null
+        }
+      ],
+      "choices": [
+        {
+          "text": "九条都 · 后日谈",
+          "to": "n25",
+          "effects": [
+            [
+              "after_miyako",
+              "=",
+              1
+            ],
+            [
+              "loop1",
+              "=",
+              1
+            ],
+            [
+              "after_any",
+              "=",
+              1
+            ],
+            [
+              "E02_branch",
+              "=",
+              1
+            ]
+          ],
+          "when": [
+            "after_miyako",
+            "==",
+            0
+          ]
+        },
+        {
+          "text": "新海天 · 后日谈",
+          "to": "n25",
+          "effects": [
+            [
+              "after_sora",
+              "=",
+              1
+            ],
+            [
+              "loop1",
+              "=",
+              1
+            ],
+            [
+              "after_any",
+              "=",
+              1
+            ],
+            [
+              "E02_branch",
+              "=",
+              2
+            ]
+          ],
+          "when": [
+            "after_sora",
+            "==",
+            0
+          ]
+        },
+        {
+          "text": "香坂春风 · 后日谈",
+          "to": "n25",
+          "effects": [
+            [
+              "after_haruka",
+              "=",
+              1
+            ],
+            [
+              "loop1",
+              "=",
+              1
+            ],
+            [
+              "after_any",
+              "=",
+              1
+            ],
+            [
+              "E02_branch",
+              "=",
+              3
+            ]
+          ],
+          "when": [
+            "after_haruka",
+            "==",
+            0
+          ]
+        },
+        {
+          "text": "结城希亚 · 后日谈",
+          "to": "n25",
+          "effects": [
+            [
+              "after_noa",
+              "=",
+              1
+            ],
+            [
+              "loop1",
+              "=",
+              1
+            ],
+            [
+              "after_any",
+              "=",
+              1
+            ],
+            [
+              "E02_branch",
+              "=",
+              4
+            ]
+          ],
+          "when": [
+            "after_noa",
+            "==",
+            0
+          ]
+        }
+      ],
+      "complete": [
+        "loop1"
+      ]
+    },
+    "n25": {
+      "title": "第05章 · 分枝选择 · dummy3",
+      "chapter": "第05章 · 分枝选择",
+      "script": "e02.txt",
+      "label": "*dummy3",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n26",
+          "when": [
+            "E02_branch",
+            "==",
+            1
+          ]
+        },
+        {
+          "to": "n39",
+          "when": [
+            "E02_branch",
+            "==",
+            2
+          ]
+        },
+        {
+          "to": "n54",
+          "when": [
+            "E02_branch",
+            "==",
+            3
+          ]
+        },
+        {
+          "to": "n67",
+          "when": [
+            "E02_branch",
+            "==",
+            4
+          ]
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n26": {
+      "title": "都篇 · 序 · start",
+      "chapter": "都篇 · 序",
+      "script": "e03a.txt",
+      "label": "*start",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n27",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n27": {
+      "title": "都篇 · 序 · dummy1",
+      "chapter": "都篇 · 序",
+      "script": "e03a.txt",
+      "label": "*dummy1",
+      "count": 62,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n28",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n28": {
+      "title": "都篇 · 序 · dummyselect1",
+      "chapter": "都篇 · 序",
+      "script": "e03a.txt",
+      "label": "*dummyselect1",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n29",
+          "when": null
+        }
+      ],
+      "choices": [
+        {
+          "text": "为两人安装记忆。",
+          "to": "n29",
+          "effects": [
+            [
+              "flavor_n28",
+              "=",
+              0
+            ]
+          ]
+        }
+      ],
+      "complete": []
+    },
+    "n29": {
+      "title": "都篇 · 序 · my22",
+      "chapter": "都篇 · 序",
+      "script": "e03a.txt",
+      "label": "*my22",
+      "count": 54,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n30",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n30": {
+      "title": "都篇 · 中 · start",
+      "chapter": "都篇 · 中",
+      "script": "e03b.txt",
+      "label": "*start",
+      "count": 0,
+      "ops": [],
+      "effects": [
+        [
+          "my22",
+          "=",
+          1
+        ]
+      ],
+      "nexts": [
+        {
+          "to": "n31",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n31": {
+      "title": "都篇 · 中 · dummy1",
+      "chapter": "都篇 · 中",
+      "script": "e03b.txt",
+      "label": "*dummy1",
+      "count": 293,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n32",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n32": {
+      "title": "都篇 · 尾声 · start",
+      "chapter": "都篇 · 尾声",
+      "script": "e03c.txt",
+      "label": "*start",
+      "count": 112,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n33",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n33": {
+      "title": "都篇 · 尾声 · start",
+      "chapter": "都篇 · 尾声",
+      "script": "e03d.txt",
+      "label": "*start",
+      "count": 72,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n34",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n34": {
+      "title": "都篇 · 尾声 · start",
+      "chapter": "都篇 · 尾声",
+      "script": "e03e.txt",
+      "label": "*start",
+      "count": 136,
+      "ops": [],
+      "effects": [
+        [
+          "after_miyako",
+          "=",
+          1
+        ],
+        [
+          "loop1",
+          "=",
+          1
+        ],
+        [
+          "after_any",
+          "=",
+          1
+        ],
+        [
+          "my23",
+          "=",
+          1
+        ]
+      ],
+      "nexts": [
+        {
+          "to": "n38",
+          "when": [
+            "all",
+            [
+              "after_miyako",
+              "!=",
+              0
+            ],
+            [
+              "after_sora",
+              "!=",
+              0
+            ],
+            [
+              "after_haruka",
+              "!=",
+              0
+            ],
+            [
+              "after_noa",
+              "!=",
+              0
+            ]
+          ]
+        },
+        {
+          "to": "n35",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": [
+        "loop1"
+      ]
+    },
+    "n35": {
+      "title": "都篇 · 尾声 · dummy1",
+      "chapter": "都篇 · 尾声",
+      "script": "e03e.txt",
+      "label": "*dummy1",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n36",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n36": {
+      "title": "都篇 · 尾声 · dummyselect1",
+      "chapter": "都篇 · 尾声",
+      "script": "e03e.txt",
+      "label": "*dummyselect1",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n37",
+          "when": null
+        }
+      ],
+      "choices": [
+        {
+          "text": "九条都 · 后日谈",
+          "to": "n37",
+          "effects": [
+            [
+              "after_miyako",
+              "=",
+              1
+            ],
+            [
+              "loop1",
+              "=",
+              1
+            ],
+            [
+              "after_any",
+              "=",
+              1
+            ],
+            [
+              "E02_branch",
+              "=",
+              1
+            ]
+          ],
+          "when": [
+            "after_miyako",
+            "==",
+            0
+          ]
+        },
+        {
+          "text": "新海天 · 后日谈",
+          "to": "n37",
+          "effects": [
+            [
+              "after_sora",
+              "=",
+              1
+            ],
+            [
+              "loop1",
+              "=",
+              1
+            ],
+            [
+              "after_any",
+              "=",
+              1
+            ],
+            [
+              "E02_branch",
+              "=",
+              2
+            ]
+          ],
+          "when": [
+            "after_sora",
+            "==",
+            0
+          ]
+        },
+        {
+          "text": "香坂春风 · 后日谈",
+          "to": "n37",
+          "effects": [
+            [
+              "after_haruka",
+              "=",
+              1
+            ],
+            [
+              "loop1",
+              "=",
+              1
+            ],
+            [
+              "after_any",
+              "=",
+              1
+            ],
+            [
+              "E02_branch",
+              "=",
+              3
+            ]
+          ],
+          "when": [
+            "after_haruka",
+            "==",
+            0
+          ]
+        },
+        {
+          "text": "结城希亚 · 后日谈",
+          "to": "n37",
+          "effects": [
+            [
+              "after_noa",
+              "=",
+              1
+            ],
+            [
+              "loop1",
+              "=",
+              1
+            ],
+            [
+              "after_any",
+              "=",
+              1
+            ],
+            [
+              "E02_branch",
+              "=",
+              4
+            ]
+          ],
+          "when": [
+            "after_noa",
+            "==",
+            0
+          ]
+        }
+      ],
+      "complete": [
+        "loop1"
+      ]
+    },
+    "n37": {
+      "title": "都篇 · 尾声 · dummy2",
+      "chapter": "都篇 · 尾声",
+      "script": "e03e.txt",
+      "label": "*dummy2",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n26",
+          "when": [
+            "E02_branch",
+            "==",
+            1
+          ]
+        },
+        {
+          "to": "n39",
+          "when": [
+            "E02_branch",
+            "==",
+            2
+          ]
+        },
+        {
+          "to": "n54",
+          "when": [
+            "E02_branch",
+            "==",
+            3
+          ]
+        },
+        {
+          "to": "n67",
+          "when": [
+            "E02_branch",
+            "==",
+            4
+          ]
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n38": {
+      "title": "都篇 · 尾声 · select_finish",
+      "chapter": "都篇 · 尾声",
+      "script": "e03e.txt",
+      "label": "*select_finish",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n80",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n39": {
+      "title": "天篇 · 序 · start",
+      "chapter": "天篇 · 序",
+      "script": "e04a.txt",
+      "label": "*start",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n40",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n40": {
+      "title": "天篇 · 序 · dummy1",
+      "chapter": "天篇 · 序",
+      "script": "e04a.txt",
+      "label": "*dummy1",
+      "count": 9,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n41",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n41": {
+      "title": "天篇 · 序 · dummyselect1",
+      "chapter": "天篇 · 序",
+      "script": "e04a.txt",
+      "label": "*dummyselect1",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n42",
+          "when": null
+        }
+      ],
+      "choices": [
+        {
+          "text": "安装记忆。",
+          "to": "n42",
+          "effects": [
+            [
+              "flavor_n41",
+              "=",
+              0
+            ]
+          ]
+        }
+      ],
+      "complete": []
+    },
+    "n42": {
+      "title": "天篇 · 序 · sr23",
+      "chapter": "天篇 · 序",
+      "script": "e04a.txt",
+      "label": "*sr23",
+      "count": 236,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n43",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n43": {
+      "title": "天篇 · 尾声 · start",
+      "chapter": "天篇 · 尾声",
+      "script": "e04b.txt",
+      "label": "*start",
+      "count": 0,
+      "ops": [],
+      "effects": [
+        [
+          "sr23",
+          "=",
+          1
+        ]
+      ],
+      "nexts": [
+        {
+          "to": "n44",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n44": {
+      "title": "天篇 · 尾声 · dummy1",
+      "chapter": "天篇 · 尾声",
+      "script": "e04b.txt",
+      "label": "*dummy1",
+      "count": 118,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n45",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n45": {
+      "title": "天篇 · 中 · start",
+      "chapter": "天篇 · 中",
+      "script": "e04c.txt",
+      "label": "*start",
+      "count": 0,
+      "ops": [],
+      "effects": [
+        [
+          "sr24",
+          "=",
+          1
+        ]
+      ],
+      "nexts": [
+        {
+          "to": "n46",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n46": {
+      "title": "天篇 · 中 · dummy1",
+      "chapter": "天篇 · 中",
+      "script": "e04c.txt",
+      "label": "*dummy1",
+      "count": 1,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n48",
+          "when": [
+            "any",
+            [
+              "after_miyako",
+              "==",
+              1
+            ],
+            [
+              "after_haruka",
+              "==",
+              1
+            ],
+            [
+              "after_noa",
+              "==",
+              1
+            ]
+          ]
+        },
+        {
+          "to": "n47",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n47": {
+      "title": "天篇 · 中 · brunch_E04_1",
+      "chapter": "天篇 · 中",
+      "script": "e04c.txt",
+      "label": "*brunch_E04_1",
+      "count": 25,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n48",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n48": {
+      "title": "天篇 · 中 · brunch_E04_2",
+      "chapter": "天篇 · 中",
+      "script": "e04c.txt",
+      "label": "*brunch_E04_2",
+      "count": 207,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n49",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n49": {
+      "title": "天篇 · 尾声 · start",
+      "chapter": "天篇 · 尾声",
+      "script": "e04d.txt",
+      "label": "*start",
+      "count": 298,
+      "ops": [],
+      "effects": [
+        [
+          "after_sora",
+          "=",
+          1
+        ],
+        [
+          "loop1",
+          "=",
+          1
+        ],
+        [
+          "after_any",
+          "=",
+          1
+        ],
+        [
+          "sr25",
+          "=",
+          1
+        ]
+      ],
+      "nexts": [
+        {
+          "to": "n53",
+          "when": [
+            "all",
+            [
+              "after_miyako",
+              "!=",
+              0
+            ],
+            [
+              "after_sora",
+              "!=",
+              0
+            ],
+            [
+              "after_haruka",
+              "!=",
+              0
+            ],
+            [
+              "after_noa",
+              "!=",
+              0
+            ]
+          ]
+        },
+        {
+          "to": "n50",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": [
+        "loop1"
+      ]
+    },
+    "n50": {
+      "title": "天篇 · 尾声 · dummy1",
+      "chapter": "天篇 · 尾声",
+      "script": "e04d.txt",
+      "label": "*dummy1",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n51",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n51": {
+      "title": "天篇 · 尾声 · dummyselect1",
+      "chapter": "天篇 · 尾声",
+      "script": "e04d.txt",
+      "label": "*dummyselect1",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n52",
+          "when": null
+        }
+      ],
+      "choices": [
+        {
+          "text": "九条都 · 后日谈",
+          "to": "n52",
+          "effects": [
+            [
+              "after_miyako",
+              "=",
+              1
+            ],
+            [
+              "loop1",
+              "=",
+              1
+            ],
+            [
+              "after_any",
+              "=",
+              1
+            ],
+            [
+              "E02_branch",
+              "=",
+              1
+            ]
+          ],
+          "when": [
+            "after_miyako",
+            "==",
+            0
+          ]
+        },
+        {
+          "text": "新海天 · 后日谈",
+          "to": "n52",
+          "effects": [
+            [
+              "after_sora",
+              "=",
+              1
+            ],
+            [
+              "loop1",
+              "=",
+              1
+            ],
+            [
+              "after_any",
+              "=",
+              1
+            ],
+            [
+              "E02_branch",
+              "=",
+              2
+            ]
+          ],
+          "when": [
+            "after_sora",
+            "==",
+            0
+          ]
+        },
+        {
+          "text": "香坂春风 · 后日谈",
+          "to": "n52",
+          "effects": [
+            [
+              "after_haruka",
+              "=",
+              1
+            ],
+            [
+              "loop1",
+              "=",
+              1
+            ],
+            [
+              "after_any",
+              "=",
+              1
+            ],
+            [
+              "E02_branch",
+              "=",
+              3
+            ]
+          ],
+          "when": [
+            "after_haruka",
+            "==",
+            0
+          ]
+        },
+        {
+          "text": "结城希亚 · 后日谈",
+          "to": "n52",
+          "effects": [
+            [
+              "after_noa",
+              "=",
+              1
+            ],
+            [
+              "loop1",
+              "=",
+              1
+            ],
+            [
+              "after_any",
+              "=",
+              1
+            ],
+            [
+              "E02_branch",
+              "=",
+              4
+            ]
+          ],
+          "when": [
+            "after_noa",
+            "==",
+            0
+          ]
+        }
+      ],
+      "complete": [
+        "loop1"
+      ]
+    },
+    "n52": {
+      "title": "天篇 · 尾声 · dummy2",
+      "chapter": "天篇 · 尾声",
+      "script": "e04d.txt",
+      "label": "*dummy2",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n26",
+          "when": [
+            "E02_branch",
+            "==",
+            1
+          ]
+        },
+        {
+          "to": "n39",
+          "when": [
+            "E02_branch",
+            "==",
+            2
+          ]
+        },
+        {
+          "to": "n54",
+          "when": [
+            "E02_branch",
+            "==",
+            3
+          ]
+        },
+        {
+          "to": "n67",
+          "when": [
+            "E02_branch",
+            "==",
+            4
+          ]
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n53": {
+      "title": "天篇 · 尾声 · select_finish",
+      "chapter": "天篇 · 尾声",
+      "script": "e04d.txt",
+      "label": "*select_finish",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n80",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n54": {
+      "title": "春风篇 · 序 · start",
+      "chapter": "春风篇 · 序",
+      "script": "e05a.txt",
+      "label": "*start",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n55",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n55": {
+      "title": "春风篇 · 序 · dummy1",
+      "chapter": "春风篇 · 序",
+      "script": "e05a.txt",
+      "label": "*dummy1",
+      "count": 34,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n56",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n56": {
+      "title": "春风篇 · 序 · dummyselect1",
+      "chapter": "春风篇 · 序",
+      "script": "e05a.txt",
+      "label": "*dummyselect1",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n57",
+          "when": null
+        }
+      ],
+      "choices": [
+        {
+          "text": "安装记忆。",
+          "to": "n57",
+          "effects": [
+            [
+              "flavor_n56",
+              "=",
+              0
+            ]
+          ]
+        }
+      ],
+      "complete": []
+    },
+    "n57": {
+      "title": "春风篇 · 序 · hk16",
+      "chapter": "春风篇 · 序",
+      "script": "e05a.txt",
+      "label": "*hk16",
+      "count": 59,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n58",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n58": {
+      "title": "春风篇 · 尾声 · start",
+      "chapter": "春风篇 · 尾声",
+      "script": "e05b.txt",
+      "label": "*start",
+      "count": 0,
+      "ops": [],
+      "effects": [
+        [
+          "hk16",
+          "=",
+          1
+        ]
+      ],
+      "nexts": [
+        {
+          "to": "n59",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n59": {
+      "title": "春风篇 · 尾声 · dummy1",
+      "chapter": "春风篇 · 尾声",
+      "script": "e05b.txt",
+      "label": "*dummy1",
+      "count": 151,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n60",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n60": {
+      "title": "春风篇 · 中 · start",
+      "chapter": "春风篇 · 中",
+      "script": "e05c.txt",
+      "label": "*start",
+      "count": 0,
+      "ops": [],
+      "effects": [
+        [
+          "hk17",
+          "=",
+          1
+        ]
+      ],
+      "nexts": [
+        {
+          "to": "n61",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n61": {
+      "title": "春风篇 · 中 · dummy1",
+      "chapter": "春风篇 · 中",
+      "script": "e05c.txt",
+      "label": "*dummy1",
+      "count": 168,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n62",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n62": {
+      "title": "春风篇 · 尾声 · start",
+      "chapter": "春风篇 · 尾声",
+      "script": "e05d.txt",
+      "label": "*start",
+      "count": 220,
+      "ops": [],
+      "effects": [
+        [
+          "after_haruka",
+          "=",
+          1
+        ],
+        [
+          "loop1",
+          "=",
+          1
+        ],
+        [
+          "after_any",
+          "=",
+          1
+        ],
+        [
+          "hk18",
+          "=",
+          1
+        ]
+      ],
+      "nexts": [
+        {
+          "to": "n66",
+          "when": [
+            "all",
+            [
+              "after_miyako",
+              "!=",
+              0
+            ],
+            [
+              "after_sora",
+              "!=",
+              0
+            ],
+            [
+              "after_haruka",
+              "!=",
+              0
+            ],
+            [
+              "after_noa",
+              "!=",
+              0
+            ]
+          ]
+        },
+        {
+          "to": "n63",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": [
+        "loop1"
+      ]
+    },
+    "n63": {
+      "title": "春风篇 · 尾声 · dummy1",
+      "chapter": "春风篇 · 尾声",
+      "script": "e05d.txt",
+      "label": "*dummy1",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n64",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n64": {
+      "title": "春风篇 · 尾声 · dummyselect1",
+      "chapter": "春风篇 · 尾声",
+      "script": "e05d.txt",
+      "label": "*dummyselect1",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n65",
+          "when": null
+        }
+      ],
+      "choices": [
+        {
+          "text": "九条都 · 后日谈",
+          "to": "n65",
+          "effects": [
+            [
+              "after_miyako",
+              "=",
+              1
+            ],
+            [
+              "loop1",
+              "=",
+              1
+            ],
+            [
+              "after_any",
+              "=",
+              1
+            ],
+            [
+              "E02_branch",
+              "=",
+              1
+            ]
+          ],
+          "when": [
+            "after_miyako",
+            "==",
+            0
+          ]
+        },
+        {
+          "text": "新海天 · 后日谈",
+          "to": "n65",
+          "effects": [
+            [
+              "after_sora",
+              "=",
+              1
+            ],
+            [
+              "loop1",
+              "=",
+              1
+            ],
+            [
+              "after_any",
+              "=",
+              1
+            ],
+            [
+              "E02_branch",
+              "=",
+              2
+            ]
+          ],
+          "when": [
+            "after_sora",
+            "==",
+            0
+          ]
+        },
+        {
+          "text": "香坂春风 · 后日谈",
+          "to": "n65",
+          "effects": [
+            [
+              "after_haruka",
+              "=",
+              1
+            ],
+            [
+              "loop1",
+              "=",
+              1
+            ],
+            [
+              "after_any",
+              "=",
+              1
+            ],
+            [
+              "E02_branch",
+              "=",
+              3
+            ]
+          ],
+          "when": [
+            "after_haruka",
+            "==",
+            0
+          ]
+        },
+        {
+          "text": "结城希亚 · 后日谈",
+          "to": "n65",
+          "effects": [
+            [
+              "after_noa",
+              "=",
+              1
+            ],
+            [
+              "loop1",
+              "=",
+              1
+            ],
+            [
+              "after_any",
+              "=",
+              1
+            ],
+            [
+              "E02_branch",
+              "=",
+              4
+            ]
+          ],
+          "when": [
+            "after_noa",
+            "==",
+            0
+          ]
+        }
+      ],
+      "complete": [
+        "loop1"
+      ]
+    },
+    "n65": {
+      "title": "春风篇 · 尾声 · dummy2",
+      "chapter": "春风篇 · 尾声",
+      "script": "e05d.txt",
+      "label": "*dummy2",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n26",
+          "when": [
+            "E02_branch",
+            "==",
+            1
+          ]
+        },
+        {
+          "to": "n39",
+          "when": [
+            "E02_branch",
+            "==",
+            2
+          ]
+        },
+        {
+          "to": "n54",
+          "when": [
+            "E02_branch",
+            "==",
+            3
+          ]
+        },
+        {
+          "to": "n67",
+          "when": [
+            "E02_branch",
+            "==",
+            4
+          ]
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n66": {
+      "title": "春风篇 · 尾声 · select_finish",
+      "chapter": "春风篇 · 尾声",
+      "script": "e05d.txt",
+      "label": "*select_finish",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n80",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n67": {
+      "title": "希亚篇 · 序 · start",
+      "chapter": "希亚篇 · 序",
+      "script": "e06a.txt",
+      "label": "*start",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n68",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n68": {
+      "title": "希亚篇 · 序 · dummy1",
+      "chapter": "希亚篇 · 序",
+      "script": "e06a.txt",
+      "label": "*dummy1",
+      "count": 203,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n69",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n69": {
+      "title": "希亚篇 · 序 · dummyselect1",
+      "chapter": "希亚篇 · 序",
+      "script": "e06a.txt",
+      "label": "*dummyselect1",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n70",
+          "when": null
+        }
+      ],
+      "choices": [
+        {
+          "text": "安装记忆。",
+          "to": "n70",
+          "effects": [
+            [
+              "flavor_n69",
+              "=",
+              0
+            ]
+          ]
+        }
+      ],
+      "complete": []
+    },
+    "n70": {
+      "title": "希亚篇 · 序 · na20",
+      "chapter": "希亚篇 · 序",
+      "script": "e06a.txt",
+      "label": "*na20",
+      "count": 120,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n71",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n71": {
+      "title": "希亚篇 · 中 · start",
+      "chapter": "希亚篇 · 中",
+      "script": "e06b.txt",
+      "label": "*start",
+      "count": 0,
+      "ops": [],
+      "effects": [
+        [
+          "na20",
+          "=",
+          1
+        ]
+      ],
+      "nexts": [
+        {
+          "to": "n72",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n72": {
+      "title": "希亚篇 · 中 · dummy1",
+      "chapter": "希亚篇 · 中",
+      "script": "e06b.txt",
+      "label": "*dummy1",
+      "count": 1,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n74",
+          "when": [
+            "any",
+            [
+              "after_miyako",
+              "==",
+              1
+            ],
+            [
+              "after_sora",
+              "==",
+              1
+            ],
+            [
+              "after_haruka",
+              "==",
+              1
+            ]
+          ]
+        },
+        {
+          "to": "n73",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n73": {
+      "title": "希亚篇 · 中 · brunch_E06_1",
+      "chapter": "希亚篇 · 中",
+      "script": "e06b.txt",
+      "label": "*brunch_E06_1",
+      "count": 25,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n74",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n74": {
+      "title": "希亚篇 · 中 · brunch_E06_2",
+      "chapter": "希亚篇 · 中",
+      "script": "e06b.txt",
+      "label": "*brunch_E06_2",
+      "count": 245,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n75",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n75": {
+      "title": "希亚篇 · 尾声 · start",
+      "chapter": "希亚篇 · 尾声",
+      "script": "e06c.txt",
+      "label": "*start",
+      "count": 243,
+      "ops": [],
+      "effects": [
+        [
+          "after_noa",
+          "=",
+          1
+        ],
+        [
+          "loop1",
+          "=",
+          1
+        ],
+        [
+          "after_any",
+          "=",
+          1
+        ],
+        [
+          "na21",
+          "=",
+          1
+        ]
+      ],
+      "nexts": [
+        {
+          "to": "n79",
+          "when": [
+            "all",
+            [
+              "after_miyako",
+              "!=",
+              0
+            ],
+            [
+              "after_sora",
+              "!=",
+              0
+            ],
+            [
+              "after_haruka",
+              "!=",
+              0
+            ],
+            [
+              "after_noa",
+              "!=",
+              0
+            ]
+          ]
+        },
+        {
+          "to": "n76",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": [
+        "loop1"
+      ]
+    },
+    "n76": {
+      "title": "希亚篇 · 尾声 · dummy1",
+      "chapter": "希亚篇 · 尾声",
+      "script": "e06c.txt",
+      "label": "*dummy1",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n77",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n77": {
+      "title": "希亚篇 · 尾声 · dummyselect1",
+      "chapter": "希亚篇 · 尾声",
+      "script": "e06c.txt",
+      "label": "*dummyselect1",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n78",
+          "when": null
+        }
+      ],
+      "choices": [
+        {
+          "text": "九条都 · 后日谈",
+          "to": "n78",
+          "effects": [
+            [
+              "after_miyako",
+              "=",
+              1
+            ],
+            [
+              "loop1",
+              "=",
+              1
+            ],
+            [
+              "after_any",
+              "=",
+              1
+            ],
+            [
+              "E02_branch",
+              "=",
+              1
+            ]
+          ],
+          "when": [
+            "after_miyako",
+            "==",
+            0
+          ]
+        },
+        {
+          "text": "新海天 · 后日谈",
+          "to": "n78",
+          "effects": [
+            [
+              "after_sora",
+              "=",
+              1
+            ],
+            [
+              "loop1",
+              "=",
+              1
+            ],
+            [
+              "after_any",
+              "=",
+              1
+            ],
+            [
+              "E02_branch",
+              "=",
+              2
+            ]
+          ],
+          "when": [
+            "after_sora",
+            "==",
+            0
+          ]
+        },
+        {
+          "text": "香坂春风 · 后日谈",
+          "to": "n78",
+          "effects": [
+            [
+              "after_haruka",
+              "=",
+              1
+            ],
+            [
+              "loop1",
+              "=",
+              1
+            ],
+            [
+              "after_any",
+              "=",
+              1
+            ],
+            [
+              "E02_branch",
+              "=",
+              3
+            ]
+          ],
+          "when": [
+            "after_haruka",
+            "==",
+            0
+          ]
+        },
+        {
+          "text": "结城希亚 · 后日谈",
+          "to": "n78",
+          "effects": [
+            [
+              "after_noa",
+              "=",
+              1
+            ],
+            [
+              "loop1",
+              "=",
+              1
+            ],
+            [
+              "after_any",
+              "=",
+              1
+            ],
+            [
+              "E02_branch",
+              "=",
+              4
+            ]
+          ],
+          "when": [
+            "after_noa",
+            "==",
+            0
+          ]
+        }
+      ],
+      "complete": [
+        "loop1"
+      ]
+    },
+    "n78": {
+      "title": "希亚篇 · 尾声 · dummy2",
+      "chapter": "希亚篇 · 尾声",
+      "script": "e06c.txt",
+      "label": "*dummy2",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n26",
+          "when": [
+            "E02_branch",
+            "==",
+            1
+          ]
+        },
+        {
+          "to": "n39",
+          "when": [
+            "E02_branch",
+            "==",
+            2
+          ]
+        },
+        {
+          "to": "n54",
+          "when": [
+            "E02_branch",
+            "==",
+            3
+          ]
+        },
+        {
+          "to": "n67",
+          "when": [
+            "E02_branch",
+            "==",
+            4
+          ]
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n79": {
+      "title": "希亚篇 · 尾声 · select_finish",
+      "chapter": "希亚篇 · 尾声",
+      "script": "e06c.txt",
+      "label": "*select_finish",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n80",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n80": {
+      "title": "终章 · 未来之后 · start",
+      "chapter": "终章 · 未来之后",
+      "script": "e07.txt",
+      "label": "*start",
+      "count": 83,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n81",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n81": {
+      "title": "终章 · 未来之后 · dummyselect1",
+      "chapter": "终章 · 未来之后",
+      "script": "e07.txt",
+      "label": "*dummyselect1",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n82",
+          "when": null
+        }
+      ],
+      "choices": [
+        {
+          "text": "一切的起点 · 新章终幕",
+          "to": "n82",
+          "effects": [
+            [
+              "flavor_n81",
+              "=",
+              0
+            ]
+          ]
+        }
+      ],
+      "complete": []
+    },
+    "n82": {
+      "title": "终章 · 未来之后 · dummy1",
+      "chapter": "终章 · 未来之后",
+      "script": "e07.txt",
+      "label": "*dummy1",
+      "count": 0,
+      "ops": [],
+      "effects": [
+        [
+          "dschart",
+          "=",
+          0
+        ]
+      ],
+      "nexts": [
+        {
+          "to": "n83",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n83": {
+      "title": "终章 · 未来之后 · dummy2",
+      "chapter": "终章 · 未来之后",
+      "script": "e07.txt",
+      "label": "*dummy2",
+      "count": 3,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n84",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n84": {
+      "title": "终章 · 未来之后 · dummyselect2",
+      "chapter": "终章 · 未来之后",
+      "script": "e07.txt",
+      "label": "*dummyselect2",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n85",
+          "when": null
+        }
+      ],
+      "choices": [
+        {
+          "text": "安装记忆。",
+          "to": "n85",
+          "effects": [
+            [
+              "flavor_n84",
+              "=",
+              0
+            ]
+          ]
+        }
+      ],
+      "complete": []
+    },
+    "n85": {
+      "title": "终章 · 未来之后 · dummy3",
+      "chapter": "终章 · 未来之后",
+      "script": "e07.txt",
+      "label": "*dummy3",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n86",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n86": {
+      "title": "终章 · 未来之后 · ending",
+      "chapter": "终章 · 未来之后",
+      "script": "e07.txt",
+      "label": "*ending",
+      "count": 38,
+      "ops": [],
+      "effects": [
+        [
+          "dschart",
+          "=",
+          1
+        ]
+      ],
+      "nexts": [
+        {
+          "to": "n87",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n87": {
+      "title": "终章 · 未来之后 · dummy4",
+      "chapter": "终章 · 未来之后",
+      "script": "e07.txt",
+      "label": "*dummy4",
+      "count": 14,
+      "ops": [
+        13
+      ],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "@end",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": [
+        "true"
+      ]
+    },
+    "n88": {
+      "title": "特别篇 · 苏菲堤雅 · start",
+      "chapter": "特别篇 · 苏菲堤雅",
+      "script": "e08.txt",
+      "label": "*start",
+      "count": 0,
+      "ops": [],
+      "effects": [
+        [
+          "dschart",
+          "=",
+          1
+        ]
+      ],
+      "nexts": [
+        {
+          "to": "n89",
+          "when": [
+            "E08_count",
+            "==",
+            0
+          ]
+        },
+        {
+          "to": "n91",
+          "when": [
+            "E08_count",
+            "==",
+            1
+          ]
+        },
+        {
+          "to": "n93",
+          "when": [
+            "E08_count",
+            "==",
+            2
+          ]
+        },
+        {
+          "to": "n95",
+          "when": [
+            "E08_count",
+            "==",
+            3
+          ]
+        },
+        {
+          "to": "n97",
+          "when": [
+            "E08_count",
+            "==",
+            4
+          ]
+        },
+        {
+          "to": "n89",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n89": {
+      "title": "特别篇 · 苏菲堤雅 · E08_1",
+      "chapter": "特别篇 · 苏菲堤雅",
+      "script": "e08.txt",
+      "label": "*E08_1",
+      "count": 28,
+      "ops": [],
+      "effects": [
+        [
+          "E08_count",
+          "=",
+          1
+        ]
+      ],
+      "nexts": [
+        {
+          "to": "n90",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n90": {
+      "title": "特别篇 · 苏菲堤雅 · dummy1",
+      "chapter": "特别篇 · 苏菲堤雅",
+      "script": "e08.txt",
+      "label": "*dummy1",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "@end",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n91": {
+      "title": "特别篇 · 苏菲堤雅 · E08_2",
+      "chapter": "特别篇 · 苏菲堤雅",
+      "script": "e08.txt",
+      "label": "*E08_2",
+      "count": 7,
+      "ops": [],
+      "effects": [
+        [
+          "E08_count",
+          "=",
+          2
+        ]
+      ],
+      "nexts": [
+        {
+          "to": "n92",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n92": {
+      "title": "特别篇 · 苏菲堤雅 · dummy2",
+      "chapter": "特别篇 · 苏菲堤雅",
+      "script": "e08.txt",
+      "label": "*dummy2",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "@end",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n93": {
+      "title": "特别篇 · 苏菲堤雅 · E08_3",
+      "chapter": "特别篇 · 苏菲堤雅",
+      "script": "e08.txt",
+      "label": "*E08_3",
+      "count": 7,
+      "ops": [],
+      "effects": [
+        [
+          "E08_count",
+          "=",
+          3
+        ]
+      ],
+      "nexts": [
+        {
+          "to": "n94",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n94": {
+      "title": "特别篇 · 苏菲堤雅 · dummy3",
+      "chapter": "特别篇 · 苏菲堤雅",
+      "script": "e08.txt",
+      "label": "*dummy3",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "@end",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n95": {
+      "title": "特别篇 · 苏菲堤雅 · E08_4",
+      "chapter": "特别篇 · 苏菲堤雅",
+      "script": "e08.txt",
+      "label": "*E08_4",
+      "count": 5,
+      "ops": [],
+      "effects": [
+        [
+          "E08_count",
+          "=",
+          4
+        ]
+      ],
+      "nexts": [
+        {
+          "to": "n96",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n96": {
+      "title": "特别篇 · 苏菲堤雅 · dummy4",
+      "chapter": "特别篇 · 苏菲堤雅",
+      "script": "e08.txt",
+      "label": "*dummy4",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "@end",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n97": {
+      "title": "特别篇 · 苏菲堤雅 · E08_5",
+      "chapter": "特别篇 · 苏菲堤雅",
+      "script": "e08.txt",
+      "label": "*E08_5",
+      "count": 8,
+      "ops": [],
+      "effects": [
+        [
+          "E08_count",
+          "=",
+          3
+        ]
+      ],
+      "nexts": [
+        {
+          "to": "n98",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n98": {
+      "title": "特别篇 · 苏菲堤雅 · dummy5",
+      "chapter": "特别篇 · 苏菲堤雅",
+      "script": "e08.txt",
+      "label": "*dummy5",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "@end",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    }
+  },
+  "migrations": {}
+}

@@ -1,0 +1,125 @@
+{
+  "key": "ep2",
+  "slug": "nine-sorairo-rw5-lite",
+  "pkg": "com.antigravity.nine_sorairo_lite.rw5",
+  "prefix": "nine_sorairo_lite_rw5_",
+  "logTag": "NINE_SORAIRO_LITE_RW5",
+  "vvdName": "NineSorairoLiteRW5",
+  "serialPort": 5572,
+  "grpcPort": 8572,
+  "debugPort": 10072,
+  "controlPort": 43211,
+  "name": "9-nine- 天色天歌天籁音 轻量版",
+  "enTitle": "9 -Nine-:Episode 2 Lite",
+  "heroine": "新海天",
+  "gameRoot": "G:\\SteamLibrary\\steamapps\\common\\9-nine-Episode 2",
+  "patchRoot": "I:\\galgame\\补丁\\9-nine-天色天歌天籁音",
+  "startScript": "b01.txt",
+  "loopScript": "b18_2a.txt",
+  "trueScript": "b21.txt",
+  "loopVar": "loop_sr",
+  "cfVar": "cf_sr",
+  "bgCropsX": [
+    155,
+    155,
+    240
+  ],
+  "iconCrop": [
+    290,
+    20,
+    330
+  ],
+  "loopEndName": "一周目 · 轮回分支",
+  "loopEndDesc": "接受她的分支，解锁主视觉 2 与「重新选择」",
+  "trueEndName": "新海天 · 真结局",
+  "trueEndDesc": "达成新海天路线最终结局",
+  "trueEndDetail": "已解锁全部标题主视觉与章节内容",
+  "loopEndDetail": "已解锁主视觉 2 与关键分支",
+  "chapters": [
+    [
+      "b01.txt",
+      "第01章"
+    ],
+    [
+      "b02.txt",
+      "第02章"
+    ],
+    [
+      "b03.txt",
+      "第03章"
+    ],
+    [
+      "b04.txt",
+      "第04章"
+    ],
+    [
+      "b05a.txt",
+      "第05章"
+    ],
+    [
+      "b06.txt",
+      "第06章"
+    ],
+    [
+      "b07.txt",
+      "第07章"
+    ],
+    [
+      "b08a.txt",
+      "第08章"
+    ],
+    [
+      "b09.txt",
+      "第09章"
+    ],
+    [
+      "b10a.txt",
+      "第10章"
+    ],
+    [
+      "b11.txt",
+      "第11章"
+    ],
+    [
+      "b12a.txt",
+      "第12章"
+    ],
+    [
+      "b13.txt",
+      "第13章"
+    ],
+    [
+      "b14.txt",
+      "第14章"
+    ],
+    [
+      "b15a.txt",
+      "第15章"
+    ],
+    [
+      "b16.txt",
+      "第16章"
+    ],
+    [
+      "b17.txt",
+      "第17章"
+    ],
+    [
+      "b18.txt",
+      "第18章 · 分歧"
+    ],
+    [
+      "b19.txt",
+      "第19章 · 天线"
+    ],
+    [
+      "b20.txt",
+      "第20章 · 天线"
+    ],
+    [
+      "b21.txt",
+      "第21章 · 尾声"
+    ]
+  ],
+  "edition": "lite"
+}

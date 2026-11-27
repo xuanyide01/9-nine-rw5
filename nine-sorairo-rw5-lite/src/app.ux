@@ -1,0 +1,6 @@
+<script>
+export default {
+  onCreate() { console.log('NINE_SORAIRO_RW5 app created'); },
+  onDestroy() { console.log('NINE_SORAIRO_RW5 app destroyed'); },
+};
+</script>

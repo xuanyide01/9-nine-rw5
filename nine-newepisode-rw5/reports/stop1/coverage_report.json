@@ -1,0 +1,223 @@
+{
+  "patchSource": "G:\\SteamLibrary\\steamapps\\common\\9-nine-NewEpisode\\unencrypted.xp3",
+  "baseSource": "G:\\SteamLibrary\\steamapps\\common\\9-nine-NewEpisode\\data.xp3",
+  "scriptsTotal": 23,
+  "origScenesTotal": 99,
+  "patchScenesTotal": 99,
+  "origTextsTotal": 4125,
+  "patchTextsTotal": 4125,
+  "missingCnTotal": 0,
+  "xratedMode": false,
+  "activeNonR18Scenes": 99,
+  "activeNonR18Texts": 4125,
+  "excludedR18Scenes": [],
+  "perScript": [
+    {
+      "script": "e01a.txt",
+      "origScenes": 9,
+      "patchScenes": 9,
+      "origTexts": 133,
+      "patchTexts": 133,
+      "missingCn": 0,
+      "coveragePct": 100.0
+    },
+    {
+      "script": "e01b.txt",
+      "origScenes": 7,
+      "patchScenes": 7,
+      "origTexts": 179,
+      "patchTexts": 179,
+      "missingCn": 0,
+      "coveragePct": 100.0
+    },
+    {
+      "script": "e01c.txt",
+      "origScenes": 1,
+      "patchScenes": 1,
+      "origTexts": 218,
+      "patchTexts": 218,
+      "missingCn": 0,
+      "coveragePct": 100.0
+    },
+    {
+      "script": "e01d.txt",
+      "origScenes": 4,
+      "patchScenes": 4,
+      "origTexts": 303,
+      "patchTexts": 303,
+      "missingCn": 0,
+      "coveragePct": 100.0
+    },
+    {
+      "script": "e02.txt",
+      "origScenes": 5,
+      "patchScenes": 5,
+      "origTexts": 8,
+      "patchTexts": 8,
+      "missingCn": 0,
+      "coveragePct": 100.0
+    },
+    {
+      "script": "e03a.txt",
+      "origScenes": 4,
+      "patchScenes": 4,
+      "origTexts": 116,
+      "patchTexts": 116,
+      "missingCn": 0,
+      "coveragePct": 100.0
+    },
+    {
+      "script": "e03b.txt",
+      "origScenes": 2,
+      "patchScenes": 2,
+      "origTexts": 293,
+      "patchTexts": 293,
+      "missingCn": 0,
+      "coveragePct": 100.0
+    },
+    {
+      "script": "e03c.txt",
+      "origScenes": 1,
+      "patchScenes": 1,
+      "origTexts": 112,
+      "patchTexts": 112,
+      "missingCn": 0,
+      "coveragePct": 100.0
+    },
+    {
+      "script": "e03d.txt",
+      "origScenes": 1,
+      "patchScenes": 1,
+      "origTexts": 72,
+      "patchTexts": 72,
+      "missingCn": 0,
+      "coveragePct": 100.0
+    },
+    {
+      "script": "e03e.txt",
+      "origScenes": 5,
+      "patchScenes": 5,
+      "origTexts": 136,
+      "patchTexts": 136,
+      "missingCn": 0,
+      "coveragePct": 100.0
+    },
+    {
+      "script": "e04a.txt",
+      "origScenes": 4,
+      "patchScenes": 4,
+      "origTexts": 245,
+      "patchTexts": 245,
+      "missingCn": 0,
+      "coveragePct": 100.0
+    },
+    {
+      "script": "e04b.txt",
+      "origScenes": 2,
+      "patchScenes": 2,
+      "origTexts": 118,
+      "patchTexts": 118,
+      "missingCn": 0,
+      "coveragePct": 100.0
+    },
+    {
+      "script": "e04c.txt",
+      "origScenes": 4,
+      "patchScenes": 4,
+      "origTexts": 233,
+      "patchTexts": 233,
+      "missingCn": 0,
+      "coveragePct": 100.0
+    },
+    {
+      "script": "e04d.txt",
+      "origScenes": 5,
+      "patchScenes": 5,
+      "origTexts": 298,
+      "patchTexts": 298,
+      "missingCn": 0,
+      "coveragePct": 100.0
+    },
+    {
+      "script": "e05a.txt",
+      "origScenes": 4,
+      "patchScenes": 4,
+      "origTexts": 93,
+      "patchTexts": 93,
+      "missingCn": 0,
+      "coveragePct": 100.0
+    },
+    {
+      "script": "e05b.txt",
+      "origScenes": 2,
+      "patchScenes": 2,
+      "origTexts": 151,
+      "patchTexts": 151,
+      "missingCn": 0,
+      "coveragePct": 100.0
+    },
+    {
+      "script": "e05c.txt",
+      "origScenes": 2,
+      "patchScenes": 2,
+      "origTexts": 168,
+      "patchTexts": 168,
+      "missingCn": 0,
+      "coveragePct": 100.0
+    },
+    {
+      "script": "e05d.txt",
+      "origScenes": 5,
+      "patchScenes": 5,
+      "origTexts": 220,
+      "patchTexts": 220,
+      "missingCn": 0,
+      "coveragePct": 100.0
+    },
+    {
+      "script": "e06a.txt",
+      "origScenes": 4,
+      "patchScenes": 4,
+      "origTexts": 323,
+      "patchTexts": 323,
+      "missingCn": 0,
+      "coveragePct": 100.0
+    },
+    {
+      "script": "e06b.txt",
+      "origScenes": 4,
+      "patchScenes": 4,
+      "origTexts": 271,
+      "patchTexts": 271,
+      "missingCn": 0,
+      "coveragePct": 100.0
+    },
+    {
+      "script": "e06c.txt",
+      "origScenes": 5,
+      "patchScenes": 5,
+      "origTexts": 243,
+      "patchTexts": 243,
+      "missingCn": 0,
+      "coveragePct": 100.0
+    },
+    {
+      "script": "e07.txt",
+      "origScenes": 8,
+      "patchScenes": 8,
+      "origTexts": 137,
+      "patchTexts": 137,
+      "missingCn": 0,
+      "coveragePct": 100.0
+    },
+    {
+      "script": "e08.txt",
+      "origScenes": 11,
+      "patchScenes": 11,
+      "origTexts": 55,
+      "patchTexts": 55,
+      "missingCn": 0,
+      "coveragePct": 100.0
+    }
+  ]
+}

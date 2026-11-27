@@ -1,0 +1,133 @@
+{
+  "key": "ep4",
+  "slug": "nine-yukiiro-rw5-lite",
+  "pkg": "com.antigravity.nine_yukiiro_lite.rw5",
+  "prefix": "nine_yukiiro_lite_rw5_",
+  "logTag": "NINE_YUKIIRO_LITE_RW5",
+  "vvdName": "NineYukiiroLiteRW5",
+  "serialPort": 5576,
+  "grpcPort": 8576,
+  "debugPort": 10076,
+  "controlPort": 43213,
+  "name": "9-nine- 雪色雪花雪之痕 轻量版",
+  "enTitle": "9 -Nine-:Episode 4 Lite",
+  "heroine": "结城希亚",
+  "gameRoot": "G:\\SteamLibrary\\steamapps\\common\\9-nine-Episode 4",
+  "patchRoot": "I:\\galgame\\补丁\\9-nine-雪色雪花雪之痕",
+  "startScript": "d01.txt",
+  "loopScript": "d14.txt",
+  "trueScript": "d23.txt",
+  "loopVar": "loop_na",
+  "cfVar": "cf_na",
+  "bgCropsX": [
+    338,
+    338,
+    90
+  ],
+  "iconCrop": [
+    490,
+    25,
+    320
+  ],
+  "loopEndName": "分枝观测 · 中盘分支",
+  "loopEndDesc": "跨越绝望节点，解锁主视觉 2",
+  "trueEndName": "结城希亚 · 真结局",
+  "trueEndDesc": "达成结城希亚路线最终结局",
+  "trueEndDetail": "已解锁全部标题主视觉与章节内容",
+  "loopEndDetail": "已解锁主视觉 2",
+  "chapters": [
+    [
+      "d01.txt",
+      "第01章"
+    ],
+    [
+      "d02_1.txt",
+      "第02章 · 分枝观测"
+    ],
+    [
+      "d03.txt",
+      "第03章"
+    ],
+    [
+      "d04a.txt",
+      "第04章"
+    ],
+    [
+      "d05a.txt",
+      "第05章"
+    ],
+    [
+      "d06a.txt",
+      "第06章"
+    ],
+    [
+      "d07a.txt",
+      "第07章"
+    ],
+    [
+      "d08a.txt",
+      "第08章"
+    ],
+    [
+      "d09a.txt",
+      "第09章"
+    ],
+    [
+      "d10a.txt",
+      "第10章"
+    ],
+    [
+      "d11a.txt",
+      "第11章"
+    ],
+    [
+      "d12a.txt",
+      "第12章"
+    ],
+    [
+      "d13.txt",
+      "第13章 · 决裂"
+    ],
+    [
+      "d14.txt",
+      "第14章 · 觉醒"
+    ],
+    [
+      "d15.txt",
+      "第15章"
+    ],
+    [
+      "d16.txt",
+      "第16章"
+    ],
+    [
+      "d17.txt",
+      "第17章"
+    ],
+    [
+      "d18.txt",
+      "第18章"
+    ],
+    [
+      "d19.txt",
+      "第19章"
+    ],
+    [
+      "d20_0.txt",
+      "第20章 · 全分枝汇流"
+    ],
+    [
+      "d21a.txt",
+      "第21章 · 终章前奏"
+    ],
+    [
+      "d22.txt",
+      "第22章 · 终章"
+    ],
+    [
+      "d23.txt",
+      "第23章 · 尾声"
+    ]
+  ],
+  "edition": "lite"
+}

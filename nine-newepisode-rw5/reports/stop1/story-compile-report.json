@@ -1,0 +1,45 @@
+{
+  "scriptsCompiled": 23,
+  "chaptersCount": 19,
+  "activeNodes": 99,
+  "excludedR18Scenes": 0,
+  "framesTotal": 4125,
+  "choicesTotal": 33,
+  "imageRequestsTotal": 504,
+  "maxSpritesPerFrame": 4,
+  "opNodes": [
+    {
+      "node": "n87",
+      "script": "e07.txt",
+      "at": [
+        13
+      ]
+    }
+  ],
+  "omittedMovies": [],
+  "bgmRefsInStory": [
+    "bgm01",
+    "bgm02",
+    "bgm03",
+    "bgm04",
+    "bgm05",
+    "bgm07",
+    "bgm08",
+    "bgm10",
+    "bgm11",
+    "bgm12",
+    "bgm13",
+    "bgm14",
+    "bgm15",
+    "bgm17",
+    "bgm19",
+    "bgm20",
+    "bgm21",
+    "bgm22",
+    "bgm24",
+    "bgm25",
+    "bgm26",
+    "bgm27"
+  ],
+  "warnings": []
+}

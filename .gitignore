@@ -8,6 +8,8 @@ reports/stop0/*.json
 **/reports/stop0/*.json
 __pycache__/
 *.pyc
+*.exe
+docs/screenshots/*-234x278.png
 *.log
 *.tmp
 .DS_Store

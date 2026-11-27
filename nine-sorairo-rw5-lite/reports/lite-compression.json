@@ -1,0 +1,75 @@
+{
+  "episode": "ep2",
+  "losslessSourcedJpegs": 142,
+  "totalJpegs": 144,
+  "titleBgs": {
+    "totalBytes": 203554,
+    "preset": "432x514 q=[94, 92, 92] 4:4:4 (lossless Steam XP3)",
+    "files": [
+      {
+        "file": "title-bg1.jpg",
+        "size": [
+          432,
+          514
+        ],
+        "quality": 94,
+        "subsampling": "4:4:4",
+        "bytes": 85419
+      },
+      {
+        "file": "title-bg2.jpg",
+        "size": [
+          432,
+          514
+        ],
+        "quality": 92,
+        "subsampling": "4:4:4",
+        "bytes": 30154
+      },
+      {
+        "file": "title-bg3.jpg",
+        "size": [
+          432,
+          514
+        ],
+        "quality": 92,
+        "subsampling": "4:4:4",
+        "bytes": 87981
+      }
+    ]
+  },
+  "portraitsAndFacesPng": {
+    "count": 66,
+    "palette": "256-color (v0.1.2 lossless)",
+    "afterBytes": 1042062
+  },
+  "eventCgs": {
+    "count": 81,
+    "size": [
+      400,
+      225
+    ],
+    "quality": 67,
+    "subsampling": "4:2:0",
+    "afterBytes": 1297712,
+    "meanPsnrDb": 29.54
+  },
+  "backgrounds": {
+    "count": 63,
+    "size": [
+      320,
+      180
+    ],
+    "quality": 61,
+    "subsampling": "4:2:0",
+    "afterBytes": 536547,
+    "meanPsnrDb": 31.2
+  },
+  "staticJpegs": {
+    "count": 144,
+    "afterBytes": 1834259,
+    "meanPsnrDb": 30.27
+  },
+  "estimatedRpkBytes": 3972300,
+  "headroomBelow4MB": 27700
+}

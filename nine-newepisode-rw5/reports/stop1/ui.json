@@ -1,0 +1,185 @@
+{
+  "assets": [
+    {
+      "id": "title-bg1",
+      "source": "data.xp3:image/title_bg2.png",
+      "path": "/common/ui/title-bg1.jpg",
+      "width": 432,
+      "height": 514,
+      "mode": "RGB",
+      "bytes": 31532,
+      "note": "9-nine- 标题主视觉 (HD)"
+    },
+    {
+      "id": "title-bg2",
+      "source": "data.xp3:image/title_bg9.png",
+      "path": "/common/ui/title-bg2.jpg",
+      "width": 432,
+      "height": 514,
+      "mode": "RGB",
+      "bytes": 2419,
+      "note": "9-nine- 标题主视觉 (HD)"
+    },
+    {
+      "id": "title-bg3",
+      "source": "data.xp3:image/title_bg.png",
+      "path": "/common/ui/title-bg3.jpg",
+      "width": 432,
+      "height": 514,
+      "mode": "RGB",
+      "bytes": 53445,
+      "note": "9-nine- 标题主视觉 (HD)"
+    },
+    {
+      "id": "title-bg4",
+      "source": "data.xp3:image/title_bg3.png",
+      "path": "/common/ui/title-bg4.jpg",
+      "width": 432,
+      "height": 514,
+      "mode": "RGB",
+      "bytes": 46105,
+      "note": "9-nine- 标题主视觉 (HD)"
+    },
+    {
+      "id": "title-bg5",
+      "source": "data.xp3:image/title_bg4.png",
+      "path": "/common/ui/title-bg5.jpg",
+      "width": 432,
+      "height": 514,
+      "mode": "RGB",
+      "bytes": 42236,
+      "note": "9-nine- 标题主视觉 (HD)"
+    },
+    {
+      "id": "title-bg6",
+      "source": "data.xp3:image/title_bg5.png",
+      "path": "/common/ui/title-bg6.jpg",
+      "width": 432,
+      "height": 514,
+      "mode": "RGB",
+      "bytes": 50358,
+      "note": "9-nine- 标题主视觉 (HD)"
+    },
+    {
+      "id": "title-bg7",
+      "source": "data.xp3:image/title_bg6.png",
+      "path": "/common/ui/title-bg7.jpg",
+      "width": 432,
+      "height": 514,
+      "mode": "RGB",
+      "bytes": 47693,
+      "note": "9-nine- 标题主视觉 (HD)"
+    },
+    {
+      "id": "title-logo",
+      "source": "data.xp3:uipsd/title.pimg#2665",
+      "path": "/common/ui/title-logo.png",
+      "width": 128,
+      "height": 230,
+      "mode": "P",
+      "bytes": 8760,
+      "note": "原作 9-nine- 竖排标题 Logo"
+    },
+    {
+      "id": "btn-new",
+      "source": "data.xp3:uipsd/title.pimg#2558 (New Game)",
+      "path": "/common/ui/btn-new.png",
+      "width": 188,
+      "height": 36,
+      "mode": "P",
+      "bytes": 2195,
+      "note": "原作标题按钮 New Game"
+    },
+    {
+      "id": "btn-load",
+      "source": "data.xp3:uipsd/title.pimg#2484 (Load Game)",
+      "path": "/common/ui/btn-load.png",
+      "width": 188,
+      "height": 36,
+      "mode": "P",
+      "bytes": 2198,
+      "note": "原作标题按钮 Load Game"
+    },
+    {
+      "id": "btn-config",
+      "source": "data.xp3:uipsd/title.pimg#2485 (Config)",
+      "path": "/common/ui/btn-config.png",
+      "width": 188,
+      "height": 36,
+      "mode": "P",
+      "bytes": 1939,
+      "note": "原作标题按钮 Config"
+    },
+    {
+      "id": "btn-gallery",
+      "source": "data.xp3:uipsd/title.pimg#2486 (Gallery)",
+      "path": "/common/ui/btn-gallery.png",
+      "width": 188,
+      "height": 36,
+      "mode": "P",
+      "bytes": 1971,
+      "note": "原作标题按钮 Gallery"
+    },
+    {
+      "id": "btn-end",
+      "source": "data.xp3:uipsd/title.pimg#2488 (End Game)",
+      "path": "/common/ui/btn-end.png",
+      "width": 188,
+      "height": 36,
+      "mode": "P",
+      "bytes": 2228,
+      "note": "原作标题按钮 End Game"
+    },
+    {
+      "id": "select-normal",
+      "source": "data.xp3:main/select_normal.png",
+      "path": "/common/ui/select-normal.png",
+      "width": 392,
+      "height": 50,
+      "mode": "P",
+      "bytes": 4286,
+      "note": "原作选项条底图"
+    },
+    {
+      "id": "select-over",
+      "source": "data.xp3:main/select_over.png",
+      "path": "/common/ui/select-over.png",
+      "width": 392,
+      "height": 50,
+      "mode": "P",
+      "bytes": 4348,
+      "note": "原作选项条底图"
+    },
+    {
+      "id": "nameplate",
+      "source": "data.xp3:uipsd/cn/message_cn.pimg#5501",
+      "path": "/common/ui/nameplate.png",
+      "width": 148,
+      "height": 28,
+      "mode": "P",
+      "bytes": 1724,
+      "note": "原作对话角色铭牌"
+    },
+    {
+      "id": "clickglyph",
+      "source": "data.xp3:main/clickglyph.png (frame 0)",
+      "path": "/common/ui/clickglyph.png",
+      "width": 20,
+      "height": 20,
+      "mode": "RGBA",
+      "bytes": 747,
+      "note": "原作翻页提示光标"
+    },
+    {
+      "id": "app-logo",
+      "source": "data.xp3:image/title_bg.png (九条都 & 苏菲堤雅 circle)",
+      "path": "/common/logo.png",
+      "width": 192,
+      "height": 192,
+      "mode": "RGBA",
+      "bytes": 56909,
+      "note": "192x192 RGBA 圆形应用图标"
+    }
+  ],
+  "totalBytes": 361093
+}

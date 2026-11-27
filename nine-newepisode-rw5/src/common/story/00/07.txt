@@ -1,0 +1,1 @@
+[{"s":"都","t":"「……痛」","b":"/common/images/00/31.jpg","p":[["/common/images/00/45.png",204,97,null,"/common/faces/00/10.png",47,43,190,39,256,256,0,-197,243]]}]

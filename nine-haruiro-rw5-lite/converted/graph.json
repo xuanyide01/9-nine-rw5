@@ -1,0 +1,1641 @@
+{
+  "version": 1,
+  "start": "n0",
+  "endings": [
+    {
+      "id": "loop1",
+      "name": "剧情回溯 · 中盘分支",
+      "description": "回溯过去打倒伊莉丝，解锁主视觉 2"
+    },
+    {
+      "id": "true",
+      "name": "香坂春风 · 真结局",
+      "description": "达成香坂春风路线最终结局"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "c01a",
+      "script": "c01a.txt",
+      "title": "第01章",
+      "node": "n0",
+      "preview": "升上了二年级，新学期刚开始也才只过了半个月左右。"
+    },
+    {
+      "id": "c02a",
+      "script": "c02a.txt",
+      "title": "第02章",
+      "node": "n10",
+      "preview": "下课后在中庭等着学姐。"
+    },
+    {
+      "id": "c03a",
+      "script": "c03a.txt",
+      "title": "第03章",
+      "node": "n18",
+      "preview": "天亮了。"
+    },
+    {
+      "id": "c04a",
+      "script": "c04a.txt",
+      "title": "第04章",
+      "node": "n24",
+      "preview": "「好了～连络事项就是这些。起立敬礼就不用了～大家回家要小"
+    },
+    {
+      "id": "c05a",
+      "script": "c05a.txt",
+      "title": "第05章",
+      "node": "n28",
+      "preview": "「……」"
+    },
+    {
+      "id": "c06a",
+      "script": "c06a.txt",
+      "title": "第06章",
+      "node": "n30",
+      "preview": "周末结束，迎来了星期一。"
+    },
+    {
+      "id": "c07a",
+      "script": "c07a.txt",
+      "title": "第07章",
+      "node": "n33",
+      "preview": "黄金周第一天的午后。我们在九号球集合了。"
+    },
+    {
+      "id": "c08a",
+      "script": "c08a.txt",
+      "title": "第08章 · 转折",
+      "node": "n38",
+      "preview": "今天不在九号球集合，而是请大家来我的房间。"
+    },
+    {
+      "id": "c09",
+      "script": "c09.txt",
+      "title": "第09章 · 逆转",
+      "node": "n42",
+      "preview": "「啊……」"
+    },
+    {
+      "id": "c10a",
+      "script": "c10a.txt",
+      "title": "第10章",
+      "node": "n45",
+      "preview": "今天原本打算变更预定，让大家在我的房间集合。"
+    },
+    {
+      "id": "c11a1",
+      "script": "c11a1.txt",
+      "title": "第11章 · 决战",
+      "node": "n47",
+      "preview": "过了午夜十二点。"
+    },
+    {
+      "id": "c12a",
+      "script": "c12a.txt",
+      "title": "第12章 · 春风线",
+      "node": "n65",
+      "preview": "「哈啰哈啰～！」"
+    },
+    {
+      "id": "c13a",
+      "script": "c13a.txt",
+      "title": "第13章 · 春风线",
+      "node": "n67",
+      "preview": "「嗨ー」"
+    },
+    {
+      "id": "c14a",
+      "script": "c14a.txt",
+      "title": "第14章 · 春风线",
+      "node": "n72",
+      "preview": "「……」"
+    },
+    {
+      "id": "c15",
+      "script": "c15.txt",
+      "title": "第15章 · 尾声",
+      "node": "n77",
+      "preview": "跟伊莉丝的战斗，已经过了数周。"
+    }
+  ],
+  "nodes": {
+    "n0": {
+      "title": "第01章 · start",
+      "chapter": "第01章",
+      "script": "c01a.txt",
+      "label": "*start",
+      "count": 59,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n1",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n1": {
+      "title": "第01章 · start",
+      "chapter": "第01章",
+      "script": "c01b.txt",
+      "label": "*start",
+      "count": 114,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n2",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n2": {
+      "title": "第01章 · dummyselect1",
+      "chapter": "第01章",
+      "script": "c01b.txt",
+      "label": "*dummyselect1",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n3",
+          "when": null
+        }
+      ],
+      "choices": [
+        {
+          "text": "制止天。",
+          "to": "n3",
+          "effects": [
+            [
+              "flavor_n2",
+              "=",
+              0
+            ]
+          ]
+        }
+      ],
+      "complete": []
+    },
+    "n3": {
+      "title": "第01章 · dummy1",
+      "chapter": "第01章",
+      "script": "c01b.txt",
+      "label": "*dummy1",
+      "count": 33,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n4",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n4": {
+      "title": "第01章 · start",
+      "chapter": "第01章",
+      "script": "c01c.txt",
+      "label": "*start",
+      "count": 112,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n5",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n5": {
+      "title": "第01章 · dummyselect1",
+      "chapter": "第01章",
+      "script": "c01c.txt",
+      "label": "*dummyselect1",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n6",
+          "when": null
+        }
+      ],
+      "choices": [
+        {
+          "text": "魔眼使用者就在那里面。",
+          "to": "n6",
+          "effects": [
+            [
+              "flavor_n5",
+              "=",
+              0
+            ]
+          ]
+        }
+      ],
+      "complete": []
+    },
+    "n6": {
+      "title": "第01章 · dummy1",
+      "chapter": "第01章",
+      "script": "c01c.txt",
+      "label": "*dummy1",
+      "count": 22,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n7",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n7": {
+      "title": "第01章 · dummyselect2",
+      "chapter": "第01章",
+      "script": "c01c.txt",
+      "label": "*dummyselect2",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n8",
+          "when": null
+        }
+      ],
+      "choices": [
+        {
+          "text": "幽魂",
+          "to": "n8",
+          "effects": [
+            [
+              "flavor_n7",
+              "=",
+              0
+            ]
+          ]
+        }
+      ],
+      "complete": []
+    },
+    "n8": {
+      "title": "第01章 · dummy2",
+      "chapter": "第01章",
+      "script": "c01c.txt",
+      "label": "*dummy2",
+      "count": 55,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n9",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n9": {
+      "title": "第01章 · start",
+      "chapter": "第01章",
+      "script": "c01d.txt",
+      "label": "*start",
+      "count": 227,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n10",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n10": {
+      "title": "第02章 · start",
+      "chapter": "第02章",
+      "script": "c02a.txt",
+      "label": "*start",
+      "count": 326,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n11",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n11": {
+      "title": "第02章 · C02a_skip",
+      "chapter": "第02章",
+      "script": "c02a.txt",
+      "label": "*C02a_skip",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n12",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n12": {
+      "title": "第02章 · C02a_cont",
+      "chapter": "第02章",
+      "script": "c02a.txt",
+      "label": "*C02a_cont",
+      "count": 145,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n13",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n13": {
+      "title": "第02章 · start",
+      "chapter": "第02章",
+      "script": "c02b.txt",
+      "label": "*start",
+      "count": 185,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n14",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n14": {
+      "title": "第02章 · start",
+      "chapter": "第02章",
+      "script": "c02c.txt",
+      "label": "*start",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n15",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n15": {
+      "title": "第02章 · C02c_all",
+      "chapter": "第02章",
+      "script": "c02c.txt",
+      "label": "*C02c_all",
+      "count": 17,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n16",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n16": {
+      "title": "第02章 · C02c_join",
+      "chapter": "第02章",
+      "script": "c02c.txt",
+      "label": "*C02c_join",
+      "count": 15,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n17",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n17": {
+      "title": "第02章 · C02c_skip",
+      "chapter": "第02章",
+      "script": "c02c.txt",
+      "label": "*C02c_skip",
+      "count": 161,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n18",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n18": {
+      "title": "第03章 · start",
+      "chapter": "第03章",
+      "script": "c03a.txt",
+      "label": "*start",
+      "count": 278,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n19",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n19": {
+      "title": "第03章 · start",
+      "chapter": "第03章",
+      "script": "c03b.txt",
+      "label": "*start",
+      "count": 264,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n20",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n20": {
+      "title": "第03章 · start",
+      "chapter": "第03章",
+      "script": "c03c.txt",
+      "label": "*start",
+      "count": 271,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n21",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n21": {
+      "title": "第03章 · dummyselect1",
+      "chapter": "第03章",
+      "script": "c03c.txt",
+      "label": "*dummyselect1",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n22",
+          "when": null
+        }
+      ],
+      "choices": [
+        {
+          "text": "与一",
+          "to": "n22",
+          "effects": [
+            [
+              "flavor_n21",
+              "=",
+              0
+            ]
+          ]
+        }
+      ],
+      "complete": []
+    },
+    "n22": {
+      "title": "第03章 · dummy1",
+      "chapter": "第03章",
+      "script": "c03c.txt",
+      "label": "*dummy1",
+      "count": 111,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n23",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n23": {
+      "title": "第03章 · start",
+      "chapter": "第03章",
+      "script": "c03d.txt",
+      "label": "*start",
+      "count": 248,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n24",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n24": {
+      "title": "第04章 · start",
+      "chapter": "第04章",
+      "script": "c04a.txt",
+      "label": "*start",
+      "count": 251,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n25",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n25": {
+      "title": "第04章 · start",
+      "chapter": "第04章",
+      "script": "c04b.txt",
+      "label": "*start",
+      "count": 196,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n26",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n26": {
+      "title": "第04章 · start",
+      "chapter": "第04章",
+      "script": "c04c.txt",
+      "label": "*start",
+      "count": 181,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n27",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n27": {
+      "title": "第04章 · start",
+      "chapter": "第04章",
+      "script": "c04d.txt",
+      "label": "*start",
+      "count": 230,
+      "ops": [
+        229
+      ],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n28",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n28": {
+      "title": "第05章 · start",
+      "chapter": "第05章",
+      "script": "c05a.txt",
+      "label": "*start",
+      "count": 298,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n29",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n29": {
+      "title": "第05章 · start",
+      "chapter": "第05章",
+      "script": "c05b.txt",
+      "label": "*start",
+      "count": 402,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n30",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n30": {
+      "title": "第06章 · start",
+      "chapter": "第06章",
+      "script": "c06a.txt",
+      "label": "*start",
+      "count": 162,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n31",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n31": {
+      "title": "第06章 · start",
+      "chapter": "第06章",
+      "script": "c06b.txt",
+      "label": "*start",
+      "count": 218,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n32",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n32": {
+      "title": "第06章 · start",
+      "chapter": "第06章",
+      "script": "c06c.txt",
+      "label": "*start",
+      "count": 403,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n33",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n33": {
+      "title": "第07章 · start",
+      "chapter": "第07章",
+      "script": "c07a.txt",
+      "label": "*start",
+      "count": 99,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n34",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n34": {
+      "title": "第07章 · dummyselect1",
+      "chapter": "第07章",
+      "script": "c07a.txt",
+      "label": "*dummyselect1",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n35",
+          "when": null
+        }
+      ],
+      "choices": [
+        {
+          "text": "告知能力的使用方式。",
+          "to": "n35",
+          "effects": [
+            [
+              "flavor_n34",
+              "=",
+              0
+            ]
+          ]
+        }
+      ],
+      "complete": []
+    },
+    "n35": {
+      "title": "第07章 · dummy1",
+      "chapter": "第07章",
+      "script": "c07a.txt",
+      "label": "*dummy1",
+      "count": 143,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n36",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n36": {
+      "title": "第07章 · start",
+      "chapter": "第07章",
+      "script": "c07b.txt",
+      "label": "*start",
+      "count": 228,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n37",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n37": {
+      "title": "第07章 · start",
+      "chapter": "第07章",
+      "script": "c07c.txt",
+      "label": "*start",
+      "count": 220,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n38",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n38": {
+      "title": "第08章 · 转折 · start",
+      "chapter": "第08章 · 转折",
+      "script": "c08a.txt",
+      "label": "*start",
+      "count": 283,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n39",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n39": {
+      "title": "第08章 · 转折 · start",
+      "chapter": "第08章 · 转折",
+      "script": "c08b.txt",
+      "label": "*start",
+      "count": 302,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n40",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n40": {
+      "title": "第08章 · 转折 · dummyselect1",
+      "chapter": "第08章 · 转折",
+      "script": "c08b.txt",
+      "label": "*dummyselect1",
+      "count": 0,
+      "ops": [],
+      "effects": [
+        [
+          "titleBg",
+          "=",
+          1
+        ]
+      ],
+      "nexts": [
+        {
+          "to": "n41",
+          "when": null
+        }
+      ],
+      "choices": [
+        {
+          "text": "回溯到过去打倒伊莉丝。",
+          "to": "n41",
+          "effects": [
+            [
+              "loop1",
+              "=",
+              1
+            ],
+            [
+              "loop_hk",
+              "=",
+              1
+            ]
+          ]
+        }
+      ],
+      "complete": [
+        "loop1"
+      ]
+    },
+    "n41": {
+      "title": "第08章 · 转折 · dummy1",
+      "chapter": "第08章 · 转折",
+      "script": "c08b.txt",
+      "label": "*dummy1",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n42",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n42": {
+      "title": "第09章 · 逆转 · start",
+      "chapter": "第09章 · 逆转",
+      "script": "c09.txt",
+      "label": "*start",
+      "count": 12,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n43",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n43": {
+      "title": "第09章 · 逆转 · dummyselect1",
+      "chapter": "第09章 · 逆转",
+      "script": "c09.txt",
+      "label": "*dummyselect1",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n44",
+          "when": null
+        }
+      ],
+      "choices": [
+        {
+          "text": "安装记忆。",
+          "to": "n44",
+          "effects": [
+            [
+              "flavor_n43",
+              "=",
+              0
+            ]
+          ]
+        }
+      ],
+      "complete": []
+    },
+    "n44": {
+      "title": "第09章 · 逆转 · dummy1",
+      "chapter": "第09章 · 逆转",
+      "script": "c09.txt",
+      "label": "*dummy1",
+      "count": 286,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n45",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n45": {
+      "title": "第10章 · start",
+      "chapter": "第10章",
+      "script": "c10a.txt",
+      "label": "*start",
+      "count": 291,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n46",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n46": {
+      "title": "第10章 · start",
+      "chapter": "第10章",
+      "script": "c10b.txt",
+      "label": "*start",
+      "count": 172,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n47",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n47": {
+      "title": "第11章 · 决战 · start",
+      "chapter": "第11章 · 决战",
+      "script": "c11a1.txt",
+      "label": "*start",
+      "count": 237,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n48",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n48": {
+      "title": "第11章 · 决战 · start",
+      "chapter": "第11章 · 决战",
+      "script": "c11a2.txt",
+      "label": "*start",
+      "count": 241,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n49",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n49": {
+      "title": "第11章 · 决战 · start",
+      "chapter": "第11章 · 决战",
+      "script": "c11a3.txt",
+      "label": "*start",
+      "count": 9,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n50",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n50": {
+      "title": "第11章 · 决战 · dummyselect1",
+      "chapter": "第11章 · 决战",
+      "script": "c11a3.txt",
+      "label": "*dummyselect1",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n51",
+          "when": null
+        }
+      ],
+      "choices": [
+        {
+          "text": "重来一遍。",
+          "to": "n51",
+          "effects": [
+            [
+              "flavor_n50",
+              "=",
+              0
+            ]
+          ]
+        }
+      ],
+      "complete": []
+    },
+    "n51": {
+      "title": "第11章 · 决战 · dummy1",
+      "chapter": "第11章 · 决战",
+      "script": "c11a3.txt",
+      "label": "*dummy1",
+      "count": 3,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n52",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n52": {
+      "title": "第11章 · 决战 · dummyselect2",
+      "chapter": "第11章 · 决战",
+      "script": "c11a3.txt",
+      "label": "*dummyselect2",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n53",
+          "when": null
+        }
+      ],
+      "choices": [
+        {
+          "text": "安装记忆。",
+          "to": "n53",
+          "effects": [
+            [
+              "flavor_n52",
+              "=",
+              0
+            ]
+          ]
+        }
+      ],
+      "complete": []
+    },
+    "n53": {
+      "title": "第11章 · 决战 · dummy2",
+      "chapter": "第11章 · 决战",
+      "script": "c11a3.txt",
+      "label": "*dummy2",
+      "count": 22,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n54",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n54": {
+      "title": "第11章 · 决战 · dummyselect3",
+      "chapter": "第11章 · 决战",
+      "script": "c11a3.txt",
+      "label": "*dummyselect3",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n55",
+          "when": null
+        }
+      ],
+      "choices": [
+        {
+          "text": "重来一次。",
+          "to": "n55",
+          "effects": [
+            [
+              "flavor_n54",
+              "=",
+              0
+            ]
+          ]
+        }
+      ],
+      "complete": []
+    },
+    "n55": {
+      "title": "第11章 · 决战 · dummy3",
+      "chapter": "第11章 · 决战",
+      "script": "c11a3.txt",
+      "label": "*dummy3",
+      "count": 2,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n56",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n56": {
+      "title": "第11章 · 决战 · dummyselect4",
+      "chapter": "第11章 · 决战",
+      "script": "c11a3.txt",
+      "label": "*dummyselect4",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n57",
+          "when": null
+        }
+      ],
+      "choices": [
+        {
+          "text": "安装记忆。",
+          "to": "n57",
+          "effects": [
+            [
+              "flavor_n56",
+              "=",
+              0
+            ]
+          ]
+        }
+      ],
+      "complete": []
+    },
+    "n57": {
+      "title": "第11章 · 决战 · dummy4",
+      "chapter": "第11章 · 决战",
+      "script": "c11a3.txt",
+      "label": "*dummy4",
+      "count": 20,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n58",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n58": {
+      "title": "第11章 · 决战 · dummyselect5",
+      "chapter": "第11章 · 决战",
+      "script": "c11a3.txt",
+      "label": "*dummyselect5",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n59",
+          "when": null
+        }
+      ],
+      "choices": [
+        {
+          "text": "打破结界！",
+          "to": "n59",
+          "effects": [
+            [
+              "flavor_n58",
+              "=",
+              0
+            ]
+          ]
+        }
+      ],
+      "complete": []
+    },
+    "n59": {
+      "title": "第11章 · 决战 · dummy5",
+      "chapter": "第11章 · 决战",
+      "script": "c11a3.txt",
+      "label": "*dummy5",
+      "count": 3,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n60",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n60": {
+      "title": "第11章 · 决战 · dummyselect6",
+      "chapter": "第11章 · 决战",
+      "script": "c11a3.txt",
+      "label": "*dummyselect6",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n61",
+          "when": null
+        }
+      ],
+      "choices": [
+        {
+          "text": "我立刻抬起左手，保护喉咙。",
+          "to": "n61",
+          "effects": [
+            [
+              "flavor_n60",
+              "=",
+              0
+            ]
+          ]
+        }
+      ],
+      "complete": []
+    },
+    "n61": {
+      "title": "第11章 · 决战 · dummy6",
+      "chapter": "第11章 · 决战",
+      "script": "c11a3.txt",
+      "label": "*dummy6",
+      "count": 164,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n62",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n62": {
+      "title": "第11章 · 决战 · start",
+      "chapter": "第11章 · 决战",
+      "script": "c11a4.txt",
+      "label": "*start",
+      "count": 271,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n63",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n63": {
+      "title": "第11章 · 决战 · start",
+      "chapter": "第11章 · 决战",
+      "script": "c11b.txt",
+      "label": "*start",
+      "count": 190,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n64",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n64": {
+      "title": "第11章 · 决战 · start",
+      "chapter": "第11章 · 决战",
+      "script": "c11c.txt",
+      "label": "*start",
+      "count": 348,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n65",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n65": {
+      "title": "第12章 · 春风线 · start",
+      "chapter": "第12章 · 春风线",
+      "script": "c12a.txt",
+      "label": "*start",
+      "count": 237,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n66",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n66": {
+      "title": "第12章 · 春风线 · start",
+      "chapter": "第12章 · 春风线",
+      "script": "c12b.txt",
+      "label": "*start",
+      "count": 182,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n67",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n67": {
+      "title": "第13章 · 春风线 · start",
+      "chapter": "第13章 · 春风线",
+      "script": "c13a.txt",
+      "label": "*start",
+      "count": 213,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n68",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n68": {
+      "title": "第13章 · 春风线 · start",
+      "chapter": "第13章 · 春风线",
+      "script": "c13b.txt",
+      "label": "*start",
+      "count": 311,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n69",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n69": {
+      "title": "第13章 · 春风线 · start",
+      "chapter": "第13章 · 春风线",
+      "script": "c13c.txt",
+      "label": "*start",
+      "count": 227,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n70",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n70": {
+      "title": "第13章 · 春风线 · start",
+      "chapter": "第13章 · 春风线",
+      "script": "c13d.txt",
+      "label": "*start",
+      "count": 77,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n71",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n71": {
+      "title": "第13章 · 春风线 · start",
+      "chapter": "第13章 · 春风线",
+      "script": "c13e.txt",
+      "label": "*start",
+      "count": 65,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n72",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n72": {
+      "title": "第14章 · 春风线 · start",
+      "chapter": "第14章 · 春风线",
+      "script": "c14a.txt",
+      "label": "*start",
+      "count": 67,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n73",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n73": {
+      "title": "第14章 · 春风线 · All_ages_version",
+      "chapter": "第14章 · 春风线",
+      "script": "c14a.txt",
+      "label": "*All_ages_version",
+      "count": 36,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n74",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n74": {
+      "title": "第14章 · 春风线 · start",
+      "chapter": "第14章 · 春风线",
+      "script": "c14c.txt",
+      "label": "*start",
+      "count": 277,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n75",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n75": {
+      "title": "第14章 · 春风线 · All_ages_version",
+      "chapter": "第14章 · 春风线",
+      "script": "c14c.txt",
+      "label": "*All_ages_version",
+      "count": 13,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n76",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n76": {
+      "title": "第14章 · 春风线 · start",
+      "chapter": "第14章 · 春风线",
+      "script": "c14e.txt",
+      "label": "*start",
+      "count": 291,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n77",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n77": {
+      "title": "第15章 · 尾声 · start",
+      "chapter": "第15章 · 尾声",
+      "script": "c15.txt",
+      "label": "*start",
+      "count": 134,
+      "ops": [],
+      "effects": [
+        [
+          "clear_true",
+          "=",
+          1
+        ],
+        [
+          "cf_hk",
+          "=",
+          1
+        ],
+        [
+          "titleBg",
+          "=",
+          2
+        ]
+      ],
+      "nexts": [
+        {
+          "to": "@end",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": [
+        "true"
+      ]
+    }
+  },
+  "migrations": {}
+}
