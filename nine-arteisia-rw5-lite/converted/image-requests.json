@@ -1,0 +1,5414 @@
+{
+  "a0": {
+    "file": "white",
+    "options": {}
+  },
+  "a1": {
+    "file": "ev01a",
+    "options": {}
+  },
+  "a2": {
+    "file": "ev01b",
+    "options": {}
+  },
+  "a3": {
+    "file": "ev01c",
+    "options": {}
+  },
+  "a4": {
+    "file": "pev03a",
+    "options": {}
+  },
+  "a5": {
+    "file": "pev03b",
+    "options": {}
+  },
+  "a6": {
+    "file": "black",
+    "options": {}
+  },
+  "a7": {
+    "file": "bg004a",
+    "options": {}
+  },
+  "a8": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "白衣",
+      "face": "表情_真剣:ひげ_無:宇宙_無",
+      "pose": "正面１"
+    }
+  },
+  "a9": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "白衣",
+      "face": "表情_微笑３:ひげ_無",
+      "pose": "斜め１"
+    }
+  },
+  "a10": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "白衣",
+      "face": "表情_微笑:ひげ_無:宇宙_無",
+      "pose": "正面１"
+    }
+  },
+  "a11": {
+    "file": "bg002a",
+    "options": {}
+  },
+  "a12": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "白衣",
+      "face": "表情_微笑１:ひげ_無",
+      "pose": "斜め１"
+    }
+  },
+  "a13": {
+    "file": "ev02a",
+    "options": {}
+  },
+  "a14": {
+    "file": "ev02b",
+    "options": {}
+  },
+  "a15": {
+    "file": "ev02c",
+    "options": {}
+  },
+  "a16": {
+    "file": "アルテシア.stand",
+    "options": {
+      "dress": "セフィロト服",
+      "face": "微笑１",
+      "pose": "斜め"
+    }
+  },
+  "a17": {
+    "file": "アルテシア.stand",
+    "options": {
+      "dress": "セフィロト服",
+      "face": "笑顔１",
+      "pose": "正面"
+    }
+  },
+  "a18": {
+    "file": "アルテシア.stand",
+    "options": {
+      "dress": "セフィロト服",
+      "face": "にひひ",
+      "pose": "斜め"
+    }
+  },
+  "a19": {
+    "file": "アルテシア.stand",
+    "options": {
+      "dress": "セフィロト服",
+      "face": "困り",
+      "pose": "斜め"
+    }
+  },
+  "a20": {
+    "file": "アルテシア.stand",
+    "options": {
+      "dress": "セフィロト服",
+      "face": "喜び",
+      "pose": "正面"
+    }
+  },
+  "a21": {
+    "file": "アルテシア.stand",
+    "options": {
+      "dress": "セフィロト服",
+      "face": "ドヤ",
+      "pose": "斜め"
+    }
+  },
+  "a22": {
+    "file": "pev04a2",
+    "options": {}
+  },
+  "a23": {
+    "file": "pev05a",
+    "options": {}
+  },
+  "a24": {
+    "file": "アルテシア.stand",
+    "options": {
+      "dress": "セフィロト服",
+      "face": "笑顔２",
+      "pose": "正面"
+    }
+  },
+  "a25": {
+    "file": "アルテシア.stand",
+    "options": {
+      "dress": "セフィロト服",
+      "face": "喜び",
+      "pose": "斜め"
+    }
+  },
+  "a26": {
+    "file": "アルテシア.stand",
+    "options": {
+      "dress": "セフィロト服",
+      "face": "困り１",
+      "pose": "正面"
+    }
+  },
+  "a27": {
+    "file": "アルテシア.stand",
+    "options": {
+      "dress": "セフィロト服",
+      "face": "困り２",
+      "pose": "正面"
+    }
+  },
+  "a28": {
+    "file": "pev04a",
+    "options": {}
+  },
+  "a29": {
+    "file": "アルテシア.stand",
+    "options": {
+      "dress": "セフィロト服",
+      "face": "微笑２",
+      "pose": "正面"
+    }
+  },
+  "a30": {
+    "file": "アルテシア.stand",
+    "options": {
+      "dress": "セフィロト服",
+      "face": "微笑１",
+      "pose": "正面"
+    }
+  },
+  "a31": {
+    "file": "アルテシア.stand",
+    "options": {
+      "dress": "セフィロト服",
+      "face": "微笑２",
+      "pose": "斜め"
+    }
+  },
+  "a32": {
+    "file": "アルテシア.stand",
+    "options": {
+      "dress": "セフィロト服",
+      "face": "照れ１",
+      "pose": "正面"
+    }
+  },
+  "a33": {
+    "file": "bg001a",
+    "options": {}
+  },
+  "a34": {
+    "file": "アルテシア.stand",
+    "options": {
+      "dress": "セフィロト服",
+      "face": "照れ",
+      "pose": "斜め"
+    }
+  },
+  "a35": {
+    "file": "アルテシア.stand",
+    "options": {
+      "dress": "セフィロト服",
+      "face": "にひひ",
+      "pose": "正面"
+    }
+  },
+  "a36": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "白衣",
+      "face": "表情_微笑３:ひげ_無",
+      "pose": "斜め２"
+    }
+  },
+  "a37": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "白衣",
+      "face": "表情_☆笑顔:ひげ_無:宇宙_無",
+      "pose": "正面２"
+    }
+  },
+  "a38": {
+    "file": "アルテシア.stand",
+    "options": {
+      "dress": "セフィロト服",
+      "face": "微笑３",
+      "pose": "斜め"
+    }
+  },
+  "a39": {
+    "file": "アルテシア.stand",
+    "options": {
+      "dress": "セフィロト服",
+      "face": "驚き",
+      "pose": "正面"
+    }
+  },
+  "a40": {
+    "file": "クリスネイア.stand",
+    "options": {
+      "dress": "羽織",
+      "face": "表情_照れ１:モノクル_有",
+      "pose": "正面"
+    }
+  },
+  "a41": {
+    "file": "クリスネイア.stand",
+    "options": {
+      "dress": "羽織",
+      "face": "表情_驚き２:モノクル_有",
+      "pose": "正面"
+    }
+  },
+  "a42": {
+    "file": "アルテシア.stand",
+    "options": {
+      "dress": "セフィロト服",
+      "face": "☆ぐむ",
+      "pose": "斜め"
+    }
+  },
+  "a43": {
+    "file": "クリスネイア.stand",
+    "options": {
+      "dress": "羽織",
+      "face": "表情_照れ２:モノクル_有",
+      "pose": "正面"
+    }
+  },
+  "a44": {
+    "file": "クリスネイア.stand",
+    "options": {
+      "dress": "羽織",
+      "face": "表情_☆ふふーん:モノクル_有",
+      "pose": "正面"
+    }
+  },
+  "a45": {
+    "file": "クリスネイア.stand",
+    "options": {
+      "dress": "羽織",
+      "face": "表情_通常:モノクル_有",
+      "pose": "正面"
+    }
+  },
+  "a46": {
+    "file": "クリスネイア.stand",
+    "options": {
+      "dress": "羽織",
+      "face": "表情_微笑４:モノクル_有",
+      "pose": "正面"
+    }
+  },
+  "a47": {
+    "file": "アルテシア.stand",
+    "options": {
+      "dress": "セフィロト服",
+      "face": "ジト目",
+      "pose": "正面"
+    }
+  },
+  "a48": {
+    "file": "クリスネイア.stand",
+    "options": {
+      "dress": "羽織",
+      "face": "表情_困り２:モノクル_有",
+      "pose": "正面"
+    }
+  },
+  "a49": {
+    "file": "クリスネイア.stand",
+    "options": {
+      "dress": "羽織",
+      "face": "表情_困り１:モノクル_有",
+      "pose": "正面"
+    }
+  },
+  "a50": {
+    "file": "クリスネイア.stand",
+    "options": {
+      "dress": "羽織",
+      "face": "表情_微笑２:モノクル_有",
+      "pose": "正面"
+    }
+  },
+  "a51": {
+    "file": "クリスネイア.stand",
+    "options": {
+      "dress": "羽織",
+      "face": "表情_微笑１:モノクル_有",
+      "pose": "正面"
+    }
+  },
+  "a52": {
+    "file": "クリスネイア.stand",
+    "options": {
+      "dress": "羽織",
+      "face": "表情_驚き１:モノクル_有",
+      "pose": "正面"
+    }
+  },
+  "a53": {
+    "file": "アルテシア.stand",
+    "options": {
+      "dress": "セフィロト服",
+      "face": "驚き",
+      "pose": "斜め"
+    }
+  },
+  "a54": {
+    "file": "クリスネイア.stand",
+    "options": {
+      "dress": "羽織",
+      "face": "表情_悲しみ１:モノクル_有",
+      "pose": "正面"
+    }
+  },
+  "a55": {
+    "file": "クリスネイア.stand",
+    "options": {
+      "dress": "羽織",
+      "face": "表情_怒り２:モノクル_有",
+      "pose": "正面"
+    }
+  },
+  "a56": {
+    "file": "bg003a",
+    "options": {}
+  },
+  "a57": {
+    "file": "ソフィーティア真体.stand",
+    "options": {
+      "dress": "真体",
+      "face": "真面目",
+      "pose": "正面"
+    }
+  },
+  "a58": {
+    "file": "ヴァシレウス.stand",
+    "options": {
+      "dress": "制服",
+      "face": "表情_通常:モノクル_通常:杖_有",
+      "pose": "正面"
+    }
+  },
+  "a59": {
+    "file": "ソフィーティア真体.stand",
+    "options": {
+      "dress": "真体",
+      "face": "通常",
+      "pose": "正面"
+    }
+  },
+  "a60": {
+    "file": "ソフィーティア真体.stand",
+    "options": {
+      "dress": "真体",
+      "face": "笑み",
+      "pose": "正面"
+    }
+  },
+  "a61": {
+    "file": "ソフィーティア真体.stand",
+    "options": {
+      "dress": "真体",
+      "face": "思案",
+      "pose": "正面"
+    }
+  },
+  "a62": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "白衣",
+      "face": "表情_真剣２:ひげ_無",
+      "pose": "斜め２"
+    }
+  },
+  "a63": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "白衣",
+      "face": "表情_真剣:ひげ_無:宇宙_無",
+      "pose": "正面２"
+    }
+  },
+  "a64": {
+    "file": "ソフィーティア真体.stand",
+    "options": {
+      "dress": "真体",
+      "face": "にっこり",
+      "pose": "正面"
+    }
+  },
+  "a65": {
+    "file": "ヴァシレウス.stand",
+    "options": {
+      "dress": "制服",
+      "face": "表情_微笑１:モノクル_通常:杖_無",
+      "pose": "正面"
+    }
+  },
+  "a66": {
+    "file": "ヴァシレウス.stand",
+    "options": {
+      "dress": "制服",
+      "face": "表情_微笑２:モノクル_通常:杖_有",
+      "pose": "正面"
+    }
+  },
+  "a67": {
+    "file": "ヴァシレウス.stand",
+    "options": {
+      "dress": "制服",
+      "face": "表情_微笑１:モノクル_通常:杖_有",
+      "pose": "正面"
+    }
+  },
+  "a68": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "白衣",
+      "face": "表情_微笑２:ひげ_無",
+      "pose": "斜め２"
+    }
+  },
+  "a69": {
+    "file": "ヴァシレウス.stand",
+    "options": {
+      "dress": "制服",
+      "face": "表情_悲しみ:モノクル_通常:杖_有",
+      "pose": "正面"
+    }
+  },
+  "a70": {
+    "file": "bg005a",
+    "options": {}
+  },
+  "a71": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "白衣",
+      "face": "表情_怒り:ひげ_無",
+      "pose": "斜め２"
+    }
+  },
+  "a72": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "白衣",
+      "face": "表情_微笑:ひげ_無:宇宙_無",
+      "pose": "正面２"
+    }
+  },
+  "a73": {
+    "file": "ヴァシレウス.stand",
+    "options": {
+      "dress": "制服",
+      "face": "表情_微笑３:モノクル_通常:杖_有",
+      "pose": "正面"
+    }
+  },
+  "a74": {
+    "file": "ヴァシレウス.stand",
+    "options": {
+      "dress": "制服",
+      "face": "表情_呆れ:モノクル_通常:杖_有",
+      "pose": "正面"
+    }
+  },
+  "a75": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "白衣",
+      "face": "表情_微笑１:ひげ_無",
+      "pose": "斜め２"
+    }
+  },
+  "a76": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "白衣",
+      "face": "表情_怒り:ひげ_無",
+      "pose": "斜め１"
+    }
+  },
+  "a77": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "白衣",
+      "face": "表情_悲しみ２:ひげ_無",
+      "pose": "斜め２"
+    }
+  },
+  "a78": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "白衣",
+      "face": "表情_悲しみ１:ひげ_無",
+      "pose": "斜め２"
+    }
+  },
+  "a79": {
+    "file": "ヴァシレウス.stand",
+    "options": {
+      "dress": "制服",
+      "face": "表情_嘲笑い:モノクル_通常:杖_有",
+      "pose": "正面"
+    }
+  },
+  "a80": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "白衣",
+      "face": "表情_困り:ひげ_無:宇宙_無",
+      "pose": "正面１"
+    }
+  },
+  "a81": {
+    "file": "ヴァシレウス.stand",
+    "options": {
+      "dress": "制服",
+      "face": "表情_怒り２:モノクル_通常:杖_有",
+      "pose": "正面"
+    }
+  },
+  "a82": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "白衣",
+      "face": "表情_悲しみ２:ひげ_無",
+      "pose": "斜め１"
+    }
+  },
+  "a83": {
+    "file": "ヴァシレウス.stand",
+    "options": {
+      "dress": "制服",
+      "face": "表情_驚き２:モノクル_通常:杖_有",
+      "pose": "正面"
+    }
+  },
+  "a84": {
+    "file": "bg100a",
+    "options": {}
+  },
+  "a85": {
+    "file": "pev06a",
+    "options": {}
+  },
+  "a86": {
+    "file": "ev03a",
+    "options": {}
+  },
+  "a87": {
+    "file": "ev03b",
+    "options": {}
+  },
+  "a88": {
+    "file": "bg002b",
+    "options": {}
+  },
+  "a89": {
+    "file": "クリスネイア.stand",
+    "options": {
+      "dress": "羽織",
+      "face": "表情_笑顔:モノクル_有",
+      "pose": "正面"
+    }
+  },
+  "a90": {
+    "file": "アルテシア.stand",
+    "options": {
+      "dress": "セフィロト服",
+      "face": "☆力説",
+      "pose": "斜め"
+    }
+  },
+  "a91": {
+    "file": "ヴァシレウス.stand",
+    "options": {
+      "dress": "制服",
+      "face": "表情_ギャグ笑:モノクル_通常:杖_無",
+      "pose": "正面"
+    }
+  },
+  "a92": {
+    "file": "クリスネイア.stand",
+    "options": {
+      "dress": "羽織",
+      "face": "表情_☆だぱー:モノクル_有",
+      "pose": "正面"
+    }
+  },
+  "a93": {
+    "file": "クリスネイア.stand",
+    "options": {
+      "dress": "羽織",
+      "face": "表情_☆はわわ:モノクル_有",
+      "pose": "正面"
+    }
+  },
+  "a94": {
+    "file": "クリスネイア.stand",
+    "options": {
+      "dress": "羽織",
+      "face": "表情_微笑３:モノクル_有",
+      "pose": "正面"
+    }
+  },
+  "a95": {
+    "file": "アルテシア.stand",
+    "options": {
+      "dress": "セフィロト服",
+      "face": "いたずら",
+      "pose": "斜め"
+    }
+  },
+  "a96": {
+    "file": "bg006a",
+    "options": {}
+  },
+  "a97": {
+    "file": "bg007a",
+    "options": {}
+  },
+  "a98": {
+    "file": "bg001c",
+    "options": {}
+  },
+  "a99": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "私服",
+      "face": "表情_真剣２:ひげ_無",
+      "pose": "斜め１"
+    }
+  },
+  "a100": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "私服",
+      "face": "表情_真剣１:ひげ_無",
+      "pose": "斜め１"
+    }
+  },
+  "a101": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "私服",
+      "face": "表情_怒り２:ひげ_無:宇宙_無",
+      "pose": "正面１"
+    }
+  },
+  "a102": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "私服",
+      "face": "表情_怒り１:ひげ_無:宇宙_無",
+      "pose": "正面１"
+    }
+  },
+  "a103": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "私服",
+      "face": "表情_困り:ひげ_無:宇宙_無",
+      "pose": "正面２"
+    }
+  },
+  "a104": {
+    "file": "bg100c",
+    "options": {}
+  },
+  "a105": {
+    "file": "ヴァシレウス.stand",
+    "options": {
+      "dress": "制服",
+      "face": "表情_怒り１:モノクル_通常:杖_有",
+      "pose": "正面"
+    }
+  },
+  "a106": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "私服",
+      "face": "表情_真剣:ひげ_無:宇宙_無",
+      "pose": "正面１"
+    }
+  },
+  "a107": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "私服",
+      "face": "表情_微笑:ひげ_無:宇宙_無",
+      "pose": "正面１"
+    }
+  },
+  "a108": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "私服",
+      "face": "表情_微笑１:ひげ_無",
+      "pose": "斜め２"
+    }
+  },
+  "a109": {
+    "file": "bg005c1",
+    "options": {}
+  },
+  "a110": {
+    "file": "pev94a",
+    "options": {}
+  },
+  "a111": {
+    "file": "bg007c",
+    "options": {}
+  },
+  "a112": {
+    "file": "bg006c",
+    "options": {}
+  },
+  "a113": {
+    "file": "pev08a",
+    "options": {}
+  },
+  "a114": {
+    "file": "ヴァシレウス.stand",
+    "options": {
+      "dress": "制服",
+      "face": "表情_怒り２:モノクル_通常:杖_無",
+      "pose": "正面"
+    }
+  },
+  "a115": {
+    "file": "ヴァシレウス.stand",
+    "options": {
+      "dress": "制服",
+      "face": "表情_怒り３:モノクル_通常:杖_無",
+      "pose": "正面"
+    }
+  },
+  "a116": {
+    "file": "pev08b",
+    "options": {}
+  },
+  "a117": {
+    "file": "ev04a",
+    "options": {}
+  },
+  "a118": {
+    "file": "ev04b",
+    "options": {}
+  },
+  "a119": {
+    "file": "ev04b2",
+    "options": {}
+  },
+  "a120": {
+    "file": "ev04c",
+    "options": {}
+  },
+  "a121": {
+    "file": "ev04d",
+    "options": {}
+  },
+  "a122": {
+    "file": "ev04e",
+    "options": {}
+  },
+  "a123": {
+    "file": "アルテシア.stand",
+    "options": {
+      "dress": "セフィロト服",
+      "face": "困り１",
+      "pose": "斜め"
+    }
+  },
+  "a124": {
+    "file": "アルテシア.stand",
+    "options": {
+      "dress": "セフィロト服",
+      "face": "笑顔",
+      "pose": "斜め"
+    }
+  },
+  "a125": {
+    "file": "アルテシア.stand",
+    "options": {
+      "dress": "セフィロト服",
+      "face": "☆むふー",
+      "pose": "斜め"
+    }
+  },
+  "a126": {
+    "file": "アルテシア.stand",
+    "options": {
+      "dress": "セフィロト服",
+      "face": "☆ウインク",
+      "pose": "正面"
+    }
+  },
+  "a127": {
+    "file": "アルテシア.stand",
+    "options": {
+      "dress": "セフィロト服",
+      "face": "☆三角",
+      "pose": "斜め"
+    }
+  },
+  "a128": {
+    "file": "アルテシア.stand",
+    "options": {
+      "dress": "セフィロト服",
+      "face": "ドヤ",
+      "pose": "正面"
+    }
+  },
+  "a129": {
+    "file": "bg005b3",
+    "options": {}
+  },
+  "a130": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "白衣",
+      "face": "表情_☆うぅ:ひげ_無",
+      "pose": "正面２"
+    }
+  },
+  "a131": {
+    "file": "bg100b",
+    "options": {}
+  },
+  "a132": {
+    "file": "bg007b1",
+    "options": {}
+  },
+  "a133": {
+    "file": "アルテシア.stand",
+    "options": {
+      "dress": "セフィロト服",
+      "face": "笑顔",
+      "pose": "正面"
+    }
+  },
+  "a134": {
+    "file": "アルテシア.stand",
+    "options": {
+      "dress": "セフィロト服",
+      "face": "いたずら",
+      "pose": "正面"
+    }
+  },
+  "a135": {
+    "file": "アルテシア.stand",
+    "options": {
+      "dress": "セフィロト服",
+      "face": "悲しい",
+      "pose": "斜め"
+    }
+  },
+  "a136": {
+    "file": "アルテシア.stand",
+    "options": {
+      "dress": "セフィロト服",
+      "face": "☆ラスト笑顔",
+      "pose": "正面"
+    }
+  },
+  "a137": {
+    "file": "アルテシア.stand",
+    "options": {
+      "dress": "セフィロト服",
+      "face": "ダメージ",
+      "pose": "正面"
+    }
+  },
+  "a138": {
+    "file": "pev93a",
+    "options": {}
+  },
+  "a139": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "白衣",
+      "face": "表情_虚ろ:ひげ_無:宇宙_無",
+      "pose": "正面１"
+    }
+  },
+  "a140": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "白衣",
+      "face": "表情_焦り:ひげ_無:宇宙_無",
+      "pose": "正面２"
+    }
+  },
+  "a141": {
+    "file": "アルテシア.stand",
+    "options": {
+      "dress": "セフィロト服",
+      "face": "ダメージ",
+      "pose": "斜め"
+    }
+  },
+  "a142": {
+    "file": "アルテシア.stand",
+    "options": {
+      "dress": "セフィロト服",
+      "face": "悲しい",
+      "pose": "正面"
+    }
+  },
+  "a143": {
+    "file": "アルテシア.stand",
+    "options": {
+      "dress": "セフィロト服",
+      "face": "泣き",
+      "pose": "正面"
+    }
+  },
+  "a144": {
+    "file": "ev05a",
+    "options": {}
+  },
+  "a145": {
+    "file": "ev05b",
+    "options": {}
+  },
+  "a146": {
+    "file": "ev05c",
+    "options": {}
+  },
+  "a147": {
+    "file": "ev05d",
+    "options": {}
+  },
+  "a148": {
+    "file": "クリスネイア.stand",
+    "options": {
+      "dress": "羽織",
+      "face": "表情_真剣:モノクル_有",
+      "pose": "正面"
+    }
+  },
+  "a149": {
+    "file": "クリスネイア.stand",
+    "options": {
+      "dress": "羽織",
+      "face": "表情_☆んー:モノクル_有",
+      "pose": "正面"
+    }
+  },
+  "a150": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "白衣",
+      "face": "表情_怒り:ひげ_有",
+      "pose": "斜め１"
+    }
+  },
+  "a151": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "白衣",
+      "face": "表情_真剣２:ひげ_有",
+      "pose": "斜め１"
+    }
+  },
+  "a152": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "白衣",
+      "face": "表情_怒り:ひげ_有",
+      "pose": "斜め２"
+    }
+  },
+  "a153": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "白衣",
+      "face": "表情_虚ろ:ひげ_有:宇宙_無",
+      "pose": "正面２"
+    }
+  },
+  "a154": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "白衣",
+      "face": "表情_驚き:ひげ_有:宇宙_無",
+      "pose": "正面２"
+    }
+  },
+  "a155": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "白衣",
+      "face": "表情_困り:ひげ_有:宇宙_無",
+      "pose": "正面２"
+    }
+  },
+  "a156": {
+    "file": "クリスネイア.stand",
+    "options": {
+      "dress": "羽織",
+      "face": "表情_悲しみ２:モノクル_有",
+      "pose": "正面"
+    }
+  },
+  "a157": {
+    "file": "クリスネイア.stand",
+    "options": {
+      "dress": "羽織",
+      "face": "表情_怒り１:モノクル_有",
+      "pose": "正面"
+    }
+  },
+  "a158": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "白衣",
+      "face": "表情_☆実験失敗:ひげ_有",
+      "pose": "斜め１"
+    }
+  },
+  "a159": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "白衣",
+      "face": "表情_☆にやり:ひげ_有",
+      "pose": "斜め２"
+    }
+  },
+  "a160": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "白衣",
+      "face": "表情_☆笑顔:ひげ_有:宇宙_無",
+      "pose": "正面２"
+    }
+  },
+  "a161": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "白衣",
+      "face": "表情_微笑２:ひげ_有",
+      "pose": "斜め１"
+    }
+  },
+  "a162": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "白衣",
+      "face": "表情_微笑３:ひげ_有",
+      "pose": "斜め１"
+    }
+  },
+  "a163": {
+    "file": "pev11a",
+    "options": {}
+  },
+  "a164": {
+    "file": "bg002c",
+    "options": {}
+  },
+  "a165": {
+    "file": "ヴァシレウス.stand",
+    "options": {
+      "dress": "制服",
+      "face": "表情_驚き１:モノクル_通常:杖_有",
+      "pose": "正面"
+    }
+  },
+  "a166": {
+    "file": "ヴァシレウス.stand",
+    "options": {
+      "dress": "制服",
+      "face": "表情_狂気１:モノクル_通常:杖_有",
+      "pose": "正面"
+    }
+  },
+  "a167": {
+    "file": "ヴァシレウス.stand",
+    "options": {
+      "dress": "制服",
+      "face": "表情_狂気２:モノクル_通常:杖_有",
+      "pose": "正面"
+    }
+  },
+  "a168": {
+    "file": "pev12a",
+    "options": {}
+  },
+  "a169": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "白衣",
+      "face": "表情_驚き:ひげ_有:宇宙_無",
+      "pose": "正面１"
+    }
+  },
+  "a170": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "白衣",
+      "face": "表情_真剣１:ひげ_有",
+      "pose": "斜め１"
+    }
+  },
+  "a171": {
+    "file": "pev05b",
+    "options": {}
+  },
+  "a172": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "白衣",
+      "face": "表情_真剣:ひげ_有:宇宙_無",
+      "pose": "正面１"
+    }
+  },
+  "a173": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "白衣",
+      "face": "表情_怒り１:ひげ_有:宇宙_無",
+      "pose": "正面１"
+    }
+  },
+  "a174": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "白衣",
+      "face": "表情_怒り１:ひげ_有:宇宙_無",
+      "pose": "正面２"
+    }
+  },
+  "a175": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "白衣",
+      "face": "表情_真剣:ひげ_有:宇宙_無",
+      "pose": "正面２"
+    }
+  },
+  "a176": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "白衣",
+      "face": "表情_怒り２:ひげ_有:宇宙_無",
+      "pose": "正面２"
+    }
+  },
+  "a177": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "白衣",
+      "face": "表情_真剣２:ひげ_有",
+      "pose": "斜め２"
+    }
+  },
+  "a178": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "白衣",
+      "face": "表情_真剣１:ひげ_有",
+      "pose": "斜め２"
+    }
+  },
+  "a179": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "白衣",
+      "face": "表情_悲しみ２:ひげ_有",
+      "pose": "斜め２"
+    }
+  },
+  "a180": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "白衣",
+      "face": "表情_ダメージ:ひげ_有:宇宙_無",
+      "pose": "正面２"
+    }
+  },
+  "a181": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "白衣",
+      "face": "表情_ダメージ:ひげ_有",
+      "pose": "斜め２"
+    }
+  },
+  "a182": {
+    "file": "bg008a",
+    "options": {}
+  },
+  "a183": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "私服",
+      "face": "表情_ダメージ:ひげ_有:宇宙_無",
+      "pose": "正面１"
+    }
+  },
+  "a184": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "私服",
+      "face": "表情_困り:ひげ_有",
+      "pose": "斜め１"
+    }
+  },
+  "a185": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "私服",
+      "face": "表情_困り:ひげ_有",
+      "pose": "正面１"
+    }
+  },
+  "a186": {
+    "file": "ヴァシレウス.stand",
+    "options": {
+      "dress": "制服",
+      "face": "表情_通常:モノクル_通常:杖_無",
+      "pose": "正面"
+    }
+  },
+  "a187": {
+    "file": "ヴァシレウス.stand",
+    "options": {
+      "dress": "制服",
+      "face": "表情_微笑３:モノクル_通常:杖_無",
+      "pose": "正面"
+    }
+  },
+  "a188": {
+    "file": "ヴァシレウス.stand",
+    "options": {
+      "dress": "制服",
+      "face": "表情_微笑２:モノクル_通常:杖_無",
+      "pose": "正面"
+    }
+  },
+  "a189": {
+    "file": "ヴァシレウス.stand",
+    "options": {
+      "dress": "制服",
+      "face": "表情_悲しみ:モノクル_通常:杖_無",
+      "pose": "正面"
+    }
+  },
+  "a190": {
+    "file": "pev99c",
+    "options": {}
+  },
+  "a191": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "私服",
+      "face": "表情_ダメージ:ひげ_有",
+      "pose": "斜め１"
+    }
+  },
+  "a192": {
+    "file": "ヴァシレウス.stand",
+    "options": {
+      "dress": "制服",
+      "face": "表情_呆れ:モノクル_通常:杖_無",
+      "pose": "正面"
+    }
+  },
+  "a193": {
+    "file": "ヴァシレウス.stand",
+    "options": {
+      "dress": "制服",
+      "face": "表情_怒り１:モノクル_通常:杖_無",
+      "pose": "正面"
+    }
+  },
+  "a194": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "私服",
+      "face": "表情_悲しみ２:ひげ_有",
+      "pose": "斜め１"
+    }
+  },
+  "a195": {
+    "file": "クリスネイア.stand",
+    "options": {
+      "dress": "私服",
+      "face": "表情_困り２:モノクル_無",
+      "pose": "正面"
+    }
+  },
+  "a196": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "私服",
+      "face": "表情_虚ろ:ひげ_有:宇宙_無",
+      "pose": "正面１"
+    }
+  },
+  "a197": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "私服",
+      "face": "表情_驚き:ひげ_有:宇宙_無",
+      "pose": "正面１"
+    }
+  },
+  "a198": {
+    "file": "クリスネイア.stand",
+    "options": {
+      "dress": "私服",
+      "face": "表情_悲しみ２:モノクル_無",
+      "pose": "正面"
+    }
+  },
+  "a199": {
+    "file": "クリスネイア.stand",
+    "options": {
+      "dress": "私服",
+      "face": "表情_照れ１:モノクル_無",
+      "pose": "正面"
+    }
+  },
+  "a200": {
+    "file": "クリスネイア.stand",
+    "options": {
+      "dress": "私服",
+      "face": "表情_困り１:モノクル_無",
+      "pose": "正面"
+    }
+  },
+  "a201": {
+    "file": "クリスネイア.stand",
+    "options": {
+      "dress": "私服",
+      "face": "表情_悲しみ１:モノクル_無",
+      "pose": "正面"
+    }
+  },
+  "a202": {
+    "file": "クリスネイア.stand",
+    "options": {
+      "dress": "私服",
+      "face": "表情_通常:モノクル_無",
+      "pose": "正面"
+    }
+  },
+  "a203": {
+    "file": "クリスネイア.stand",
+    "options": {
+      "dress": "私服",
+      "face": "表情_微笑１:モノクル_無",
+      "pose": "正面"
+    }
+  },
+  "a204": {
+    "file": "クリスネイア.stand",
+    "options": {
+      "dress": "私服",
+      "face": "表情_驚き１:モノクル_無",
+      "pose": "正面"
+    }
+  },
+  "a205": {
+    "file": "クリスネイア.stand",
+    "options": {
+      "dress": "私服",
+      "face": "表情_真剣:モノクル_無",
+      "pose": "正面"
+    }
+  },
+  "a206": {
+    "file": "クリスネイア.stand",
+    "options": {
+      "dress": "私服",
+      "face": "表情_微笑３:モノクル_無",
+      "pose": "正面"
+    }
+  },
+  "a207": {
+    "file": "クリスネイア.stand",
+    "options": {
+      "dress": "私服",
+      "face": "表情_微笑２:モノクル_無",
+      "pose": "正面"
+    }
+  },
+  "a208": {
+    "file": "クリスネイア.stand",
+    "options": {
+      "dress": "私服",
+      "face": "表情_怒り１:モノクル_無",
+      "pose": "正面"
+    }
+  },
+  "a209": {
+    "file": "bg007c1",
+    "options": {}
+  },
+  "a210": {
+    "file": "pev04b2",
+    "options": {}
+  },
+  "a211": {
+    "file": "クリスネイア.stand",
+    "options": {
+      "dress": "私服",
+      "face": "表情_驚き２:モノクル_無",
+      "pose": "正面"
+    }
+  },
+  "a212": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "私服",
+      "face": "表情_怒り１:ひげ_有:宇宙_無",
+      "pose": "正面２"
+    }
+  },
+  "a213": {
+    "file": "魔導兵.stand",
+    "options": {
+      "dress": "素手戦闘",
+      "face": "通常",
+      "pose": "正面"
+    }
+  },
+  "a214": {
+    "file": "魔導兵.stand",
+    "options": {
+      "dress": "剣戦闘",
+      "face": "通常",
+      "pose": "正面"
+    }
+  },
+  "a215": {
+    "file": "クリスネイア.stand",
+    "options": {
+      "dress": "私服",
+      "face": "表情_怒り２:モノクル_無",
+      "pose": "正面"
+    }
+  },
+  "a216": {
+    "file": "クリスネイア.stand",
+    "options": {
+      "dress": "私服",
+      "face": "表情_真剣:モノクル_無",
+      "pose": "正面印"
+    }
+  },
+  "a217": {
+    "file": "クリスネイア.stand",
+    "options": {
+      "dress": "私服",
+      "face": "表情_怒り１:モノクル_無",
+      "pose": "正面印"
+    }
+  },
+  "a218": {
+    "file": "クリスネイア.stand",
+    "options": {
+      "dress": "私服",
+      "face": "表情_微笑２:モノクル_無",
+      "pose": "正面印"
+    }
+  },
+  "a219": {
+    "file": "ev06a",
+    "options": {}
+  },
+  "a220": {
+    "file": "ev06b",
+    "options": {}
+  },
+  "a221": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "私服",
+      "face": "表情_怒り１:ひげ_有:宇宙_無",
+      "pose": "正面１"
+    }
+  },
+  "a222": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "私服",
+      "face": "表情_ダメージ:ひげ_有:宇宙_無",
+      "pose": "正面２"
+    }
+  },
+  "a223": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "私服",
+      "face": "表情_怒り２:ひげ_有:宇宙_無",
+      "pose": "正面１"
+    }
+  },
+  "a224": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "私服",
+      "face": "表情_焦り:ひげ_有:宇宙_無",
+      "pose": "正面１"
+    }
+  },
+  "a225": {
+    "file": "クリスネイア.stand",
+    "options": {
+      "dress": "私服",
+      "face": "表情_怒り２:モノクル_無",
+      "pose": "正面印"
+    }
+  },
+  "a226": {
+    "file": "クリスネイア.stand",
+    "options": {
+      "dress": "私服",
+      "face": "表情_驚き１:モノクル_無",
+      "pose": "正面印"
+    }
+  },
+  "a227": {
+    "file": "bg005d2",
+    "options": {}
+  },
+  "a228": {
+    "file": "クリスネイア.stand",
+    "options": {
+      "dress": "私服",
+      "face": "表情_通常:モノクル_無",
+      "pose": "正面印"
+    }
+  },
+  "a229": {
+    "file": "クリスネイア.stand",
+    "options": {
+      "dress": "私服",
+      "face": "表情_微笑１:モノクル_無",
+      "pose": "正面印"
+    }
+  },
+  "a230": {
+    "file": "クリスネイア.stand",
+    "options": {
+      "dress": "私服",
+      "face": "表情_困り１:モノクル_無",
+      "pose": "正面印"
+    }
+  },
+  "a231": {
+    "file": "クリスネイア.stand",
+    "options": {
+      "dress": "私服",
+      "face": "表情_☆はうあ:モノクル_無",
+      "pose": "正面印"
+    }
+  },
+  "a232": {
+    "file": "bg001d",
+    "options": {}
+  },
+  "a233": {
+    "file": "bg004d",
+    "options": {}
+  },
+  "a234": {
+    "file": "pev12c",
+    "options": {}
+  },
+  "a235": {
+    "file": "ヴァシレウス.stand",
+    "options": {
+      "dress": "制服",
+      "face": "表情_驚き２:モノクル_通常:杖_無",
+      "pose": "正面"
+    }
+  },
+  "a236": {
+    "file": "ヴァシレウス.stand",
+    "options": {
+      "dress": "制服",
+      "face": "表情_激怒２:モノクル_通常:杖_無",
+      "pose": "正面"
+    }
+  },
+  "a237": {
+    "file": "ヴァシレウス.stand",
+    "options": {
+      "dress": "制服",
+      "face": "表情_激怒１:モノクル_通常:杖_無",
+      "pose": "正面"
+    }
+  },
+  "a238": {
+    "file": "ヴァシレウス.stand",
+    "options": {
+      "dress": "制服",
+      "face": "表情_狂気２:モノクル_通常:杖_無",
+      "pose": "正面"
+    }
+  },
+  "a239": {
+    "file": "ヴァシレウス.stand",
+    "options": {
+      "dress": "制服",
+      "face": "表情_嘲笑い:モノクル_通常:杖_無",
+      "pose": "正面"
+    }
+  },
+  "a240": {
+    "file": "ヴァシレウス.stand",
+    "options": {
+      "dress": "制服",
+      "face": "表情_驚き１:モノクル_通常:杖_無",
+      "pose": "正面"
+    }
+  },
+  "a241": {
+    "file": "pev99a",
+    "options": {}
+  },
+  "a242": {
+    "file": "pev99b",
+    "options": {}
+  },
+  "a243": {
+    "file": "bg015c",
+    "options": {}
+  },
+  "a244": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "私服",
+      "face": "表情_怒り:ひげ_有",
+      "pose": "斜め１"
+    }
+  },
+  "a245": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "私服",
+      "face": "表情_ダメージ:ひげ_有",
+      "pose": "正面１"
+    }
+  },
+  "a246": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "私服",
+      "face": "表情_怒り２:ひげ_有:宇宙_無",
+      "pose": "正面２"
+    }
+  },
+  "a247": {
+    "file": "pev12b",
+    "options": {}
+  },
+  "a248": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "私服",
+      "face": "表情_☆うぅ:ひげ_有",
+      "pose": "斜め１"
+    }
+  },
+  "a249": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "制服",
+      "face": "驚き",
+      "pose": "斜め１"
+    }
+  },
+  "a250": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "制服",
+      "face": "驚き",
+      "pose": "正面"
+    }
+  },
+  "a251": {
+    "file": "pev13a",
+    "options": {}
+  },
+  "a252": {
+    "file": "bg010a2",
+    "options": {}
+  },
+  "a253": {
+    "file": "ev02d",
+    "options": {}
+  },
+  "a254": {
+    "file": "ev02e",
+    "options": {}
+  },
+  "a255": {
+    "file": "ev02f",
+    "options": {}
+  },
+  "a256": {
+    "file": "ev02g",
+    "options": {}
+  },
+  "a257": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "制服",
+      "face": "微笑２",
+      "pose": "斜め１"
+    }
+  },
+  "a258": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "制服",
+      "face": "真剣",
+      "pose": "正面"
+    }
+  },
+  "a259": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "制服",
+      "face": "微笑１",
+      "pose": "斜め１"
+    }
+  },
+  "a260": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "制服",
+      "face": "喜び",
+      "pose": "正面"
+    }
+  },
+  "a261": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "制服",
+      "face": "困り２",
+      "pose": "正面"
+    }
+  },
+  "a262": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "制服",
+      "face": "笑顔１",
+      "pose": "正面"
+    }
+  },
+  "a263": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "制服",
+      "face": "笑顔２",
+      "pose": "正面"
+    }
+  },
+  "a264": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "制服",
+      "face": "困り",
+      "pose": "斜め１"
+    }
+  },
+  "a265": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "制服",
+      "face": "笑顔",
+      "pose": "斜め１"
+    }
+  },
+  "a266": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "制服",
+      "face": "微笑２",
+      "pose": "正面"
+    }
+  },
+  "a267": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "制服",
+      "face": "喜び",
+      "pose": "斜め１"
+    }
+  },
+  "a268": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "制服",
+      "face": "にひひ",
+      "pose": "正面"
+    }
+  },
+  "a269": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "制服",
+      "face": "ジト目",
+      "pose": "正面"
+    }
+  },
+  "a270": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "制服",
+      "face": "困り１",
+      "pose": "正面"
+    }
+  },
+  "a271": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "制服",
+      "face": "照れ１",
+      "pose": "正面"
+    }
+  },
+  "a272": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "制服",
+      "face": "にひひ",
+      "pose": "斜め１"
+    }
+  },
+  "a273": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "私服",
+      "face": "表情_悲しみ１:ひげ_有",
+      "pose": "斜め１"
+    }
+  },
+  "a274": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "私服",
+      "face": "表情_真剣:ひげ_有:宇宙_無",
+      "pose": "正面１"
+    }
+  },
+  "a275": {
+    "file": "bg010c",
+    "options": {}
+  },
+  "a276": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "私服",
+      "face": "表情_真剣２:ひげ_有",
+      "pose": "斜め１"
+    }
+  },
+  "a277": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "私服",
+      "face": "微笑１",
+      "pose": "斜め１"
+    }
+  },
+  "a278": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "私服",
+      "face": "困り",
+      "pose": "斜め１"
+    }
+  },
+  "a279": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "私服",
+      "face": "笑顔",
+      "pose": "斜め１"
+    }
+  },
+  "a280": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "私服",
+      "face": "ドヤ",
+      "pose": "斜め１"
+    }
+  },
+  "a281": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "私服",
+      "face": "微笑２",
+      "pose": "正面"
+    }
+  },
+  "a282": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "私服",
+      "face": "喜び",
+      "pose": "正面"
+    }
+  },
+  "a283": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "私服",
+      "face": "にひひ",
+      "pose": "斜め１"
+    }
+  },
+  "a284": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "私服",
+      "face": "☆ぐむ",
+      "pose": "正面"
+    }
+  },
+  "a285": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "私服",
+      "face": "微笑２",
+      "pose": "斜め１"
+    }
+  },
+  "a286": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "私服",
+      "face": "真剣",
+      "pose": "正面"
+    }
+  },
+  "a287": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "私服",
+      "face": "笑顔２",
+      "pose": "正面"
+    }
+  },
+  "a288": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "私服",
+      "face": "笑顔１",
+      "pose": "正面"
+    }
+  },
+  "a289": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "私服",
+      "face": "☆きょとん",
+      "pose": "斜め１"
+    }
+  },
+  "a290": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "私服",
+      "face": "☆ウインク",
+      "pose": "正面"
+    }
+  },
+  "a291": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "私服",
+      "face": "困り２",
+      "pose": "正面"
+    }
+  },
+  "a292": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "私服",
+      "face": "喜び",
+      "pose": "斜め１"
+    }
+  },
+  "a293": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "私服",
+      "face": "にひひ",
+      "pose": "正面"
+    }
+  },
+  "a294": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "私服",
+      "face": "驚き",
+      "pose": "正面"
+    }
+  },
+  "a295": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "私服",
+      "face": "困り１",
+      "pose": "斜め１"
+    }
+  },
+  "a296": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "私服",
+      "face": "☆三角",
+      "pose": "斜め１"
+    }
+  },
+  "a297": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "私服",
+      "face": "困り１",
+      "pose": "正面"
+    }
+  },
+  "a298": {
+    "file": "pev13c",
+    "options": {}
+  },
+  "a299": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "私服",
+      "face": "☆力説",
+      "pose": "斜め１"
+    }
+  },
+  "a300": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "私服",
+      "face": "微笑１",
+      "pose": "正面"
+    }
+  },
+  "a301": {
+    "file": "sd01a",
+    "options": {}
+  },
+  "a302": {
+    "file": "sd01b",
+    "options": {}
+  },
+  "a303": {
+    "file": "sd01c",
+    "options": {}
+  },
+  "a304": {
+    "file": "bg010c1",
+    "options": {}
+  },
+  "a305": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "私服",
+      "face": "表情_驚き:ひげ_無:宇宙_無",
+      "pose": "正面１"
+    }
+  },
+  "a306": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "パジャマ",
+      "face": "笑顔",
+      "pose": "斜め２"
+    }
+  },
+  "a307": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "パジャマ",
+      "face": "驚き",
+      "pose": "斜め２"
+    }
+  },
+  "a308": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "パジャマ",
+      "face": "驚き",
+      "pose": "正面"
+    }
+  },
+  "a309": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "パジャマ",
+      "face": "微笑２",
+      "pose": "正面"
+    }
+  },
+  "a310": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "パジャマ",
+      "face": "微笑１",
+      "pose": "斜め２"
+    }
+  },
+  "a311": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "パジャマ",
+      "face": "困り",
+      "pose": "斜め２"
+    }
+  },
+  "a312": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "パジャマ",
+      "face": "笑顔２",
+      "pose": "正面"
+    }
+  },
+  "a313": {
+    "file": "bg010c2",
+    "options": {}
+  },
+  "a314": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "パジャマ",
+      "face": "喜び",
+      "pose": "正面"
+    }
+  },
+  "a315": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "パジャマ",
+      "face": "ジト目",
+      "pose": "正面"
+    }
+  },
+  "a316": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "パジャマ",
+      "face": "にひひ",
+      "pose": "正面"
+    }
+  },
+  "a317": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "パジャマ",
+      "face": "にひひ",
+      "pose": "斜め２"
+    }
+  },
+  "a318": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "パジャマ",
+      "face": "微笑１",
+      "pose": "正面"
+    }
+  },
+  "a319": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "パジャマ",
+      "face": "照れ",
+      "pose": "斜め２"
+    }
+  },
+  "a320": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "パジャマ",
+      "face": "照れ１",
+      "pose": "正面"
+    }
+  },
+  "a321": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "パジャマ",
+      "face": "微笑２",
+      "pose": "斜め２"
+    }
+  },
+  "a322": {
+    "file": "bg010d",
+    "options": {}
+  },
+  "a323": {
+    "file": "pev13d",
+    "options": {}
+  },
+  "a324": {
+    "file": "bg010a",
+    "options": {}
+  },
+  "a325": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "パジャマ",
+      "face": "困り１",
+      "pose": "正面"
+    }
+  },
+  "a326": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "パジャマ",
+      "face": "笑顔１",
+      "pose": "正面"
+    }
+  },
+  "a327": {
+    "file": "bg009a",
+    "options": {}
+  },
+  "a328": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "制服",
+      "face": "☆ウインク",
+      "pose": "正面"
+    }
+  },
+  "a329": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "制服",
+      "face": "笑顔",
+      "pose": "正面"
+    }
+  },
+  "a330": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "制服",
+      "face": "☆ウインク",
+      "pose": "斜め１"
+    }
+  },
+  "a331": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "制服",
+      "face": "☆三角",
+      "pose": "斜め１"
+    }
+  },
+  "a332": {
+    "file": "bg017a",
+    "options": {}
+  },
+  "a333": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "私服",
+      "face": "表情_呆れ:ひげ_無:宇宙_無",
+      "pose": "正面１"
+    }
+  },
+  "a334": {
+    "file": "bg018a",
+    "options": {}
+  },
+  "a335": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "制服",
+      "face": "☆ギャグ怒り",
+      "pose": "正面"
+    }
+  },
+  "a336": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "私服",
+      "face": "表情_悲しみ１:ひげ_無",
+      "pose": "斜め１"
+    }
+  },
+  "a337": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "制服",
+      "face": "いたずら",
+      "pose": "斜め１"
+    }
+  },
+  "a338": {
+    "file": "bg012b",
+    "options": {}
+  },
+  "a339": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "制服",
+      "face": "微笑３",
+      "pose": "斜め１"
+    }
+  },
+  "a340": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "制服",
+      "face": "微笑１",
+      "pose": "正面"
+    }
+  },
+  "a341": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "制服",
+      "face": "焦り",
+      "pose": "斜め１"
+    }
+  },
+  "a342": {
+    "file": "pev01e",
+    "options": {}
+  },
+  "a343": {
+    "file": "pev01f",
+    "options": {}
+  },
+  "a344": {
+    "file": "pev01f2",
+    "options": {}
+  },
+  "a345": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "私服",
+      "face": "表情_真剣:ひげ_無:宇宙_無",
+      "pose": "正面２"
+    }
+  },
+  "a346": {
+    "file": "ev07a",
+    "options": {}
+  },
+  "a347": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "私服",
+      "face": "表情_怒り:ひげ_無",
+      "pose": "斜め１"
+    }
+  },
+  "a348": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "私服",
+      "face": "表情_怒り２:ひげ_無:宇宙_無",
+      "pose": "正面２"
+    }
+  },
+  "a349": {
+    "file": "魔導兵.stand",
+    "options": {
+      "dress": "銃戦闘",
+      "face": "通常",
+      "pose": "斜め"
+    }
+  },
+  "a350": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "私服",
+      "face": "表情_ダメージ:ひげ_無:宇宙_無",
+      "pose": "正面２"
+    }
+  },
+  "a351": {
+    "file": "魔導兵.stand",
+    "options": {
+      "dress": "銃戦闘",
+      "face": "通常",
+      "pose": "正面"
+    }
+  },
+  "a352": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "私服",
+      "face": "表情_怒り１:ひげ_無:宇宙_無",
+      "pose": "正面印"
+    }
+  },
+  "a353": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "私服",
+      "face": "表情_怒り２:ひげ_無:宇宙_無",
+      "pose": "正面印"
+    }
+  },
+  "a354": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "制服",
+      "face": "ダメージ",
+      "pose": "正面"
+    }
+  },
+  "a355": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "私服",
+      "face": "表情_ダメージ:ひげ_無:宇宙_無",
+      "pose": "正面１"
+    }
+  },
+  "a356": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "私服",
+      "face": "表情_焦り:ひげ_無:宇宙_無",
+      "pose": "正面印"
+    }
+  },
+  "a357": {
+    "file": "魔導兵.stand",
+    "options": {
+      "dress": "剣戦闘",
+      "face": "通常",
+      "pose": "斜め"
+    }
+  },
+  "a358": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "制服",
+      "face": "怒り２",
+      "pose": "正面"
+    }
+  },
+  "a359": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "制服",
+      "face": "怒り",
+      "pose": "斜め１"
+    }
+  },
+  "a360": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "制服",
+      "face": "ダメージ",
+      "pose": "斜め１"
+    }
+  },
+  "a361": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "私服",
+      "face": "表情_焦り:ひげ_無:宇宙_無",
+      "pose": "正面１"
+    }
+  },
+  "a362": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "制服",
+      "face": "ドヤ",
+      "pose": "斜め１"
+    }
+  },
+  "a363": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "制服",
+      "face": "☆ぐむ",
+      "pose": "斜め１"
+    }
+  },
+  "a364": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "制服",
+      "face": "☆きょとん",
+      "pose": "斜め１"
+    }
+  },
+  "a365": {
+    "file": "pev91a",
+    "options": {}
+  },
+  "a366": {
+    "file": "ev08a",
+    "options": {}
+  },
+  "a367": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "私服",
+      "face": "表情_困り:ひげ_無:宇宙_無",
+      "pose": "正面１"
+    }
+  },
+  "a368": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "私服",
+      "face": "表情_悲しみ２:ひげ_無",
+      "pose": "斜め１"
+    }
+  },
+  "a369": {
+    "file": "ev08b",
+    "options": {}
+  },
+  "a370": {
+    "file": "ev08c",
+    "options": {}
+  },
+  "a371": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "制服",
+      "face": "怒り",
+      "pose": "斜め２"
+    }
+  },
+  "a372": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "制服",
+      "face": "微笑２",
+      "pose": "斜め２"
+    }
+  },
+  "a373": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "制服",
+      "face": "焦り",
+      "pose": "斜め２"
+    }
+  },
+  "a374": {
+    "file": "pev01g2",
+    "options": {}
+  },
+  "a375": {
+    "file": "pev01g3",
+    "options": {}
+  },
+  "a376": {
+    "file": "pev01g1",
+    "options": {}
+  },
+  "a377": {
+    "file": "pev01g",
+    "options": {}
+  },
+  "a378": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "制服",
+      "face": "にひひ",
+      "pose": "斜め２"
+    }
+  },
+  "a379": {
+    "file": "pev01h2",
+    "options": {}
+  },
+  "a380": {
+    "file": "pev01h3",
+    "options": {}
+  },
+  "a381": {
+    "file": "pev01h",
+    "options": {}
+  },
+  "a382": {
+    "file": "ev08d",
+    "options": {}
+  },
+  "a383": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "私服",
+      "face": "表情_虚ろ:ひげ_無:宇宙_無",
+      "pose": "正面１"
+    }
+  },
+  "a384": {
+    "file": "ev08e",
+    "options": {}
+  },
+  "a385": {
+    "file": "ev08f",
+    "options": {}
+  },
+  "a386": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "制服印",
+      "face": "微笑２",
+      "pose": "斜め２"
+    }
+  },
+  "a387": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "制服印",
+      "face": "にひひ",
+      "pose": "斜め２"
+    }
+  },
+  "a388": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "制服",
+      "face": "☆わああん",
+      "pose": "正面"
+    }
+  },
+  "a389": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "制服",
+      "face": "☆しょんもり",
+      "pose": "正面"
+    }
+  },
+  "a390": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "制服",
+      "face": "☆むー",
+      "pose": "正面"
+    }
+  },
+  "a391": {
+    "file": "魔導兵.stand",
+    "options": {
+      "dress": "素手戦闘",
+      "face": "通常",
+      "pose": "斜め"
+    }
+  },
+  "a392": {
+    "file": "pev17az",
+    "options": {}
+  },
+  "a393": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "私服",
+      "face": "表情_微笑２:ひげ_無",
+      "pose": "斜め１"
+    }
+  },
+  "a394": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "私服",
+      "face": "表情_微笑３:ひげ_無",
+      "pose": "斜め１"
+    }
+  },
+  "a395": {
+    "file": "ev09a",
+    "options": {}
+  },
+  "a396": {
+    "file": "ev09b",
+    "options": {}
+  },
+  "a397": {
+    "file": "ev09c",
+    "options": {}
+  },
+  "a398": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "私服",
+      "face": "☆どや",
+      "pose": "斜め１"
+    }
+  },
+  "a399": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "私服",
+      "face": "喜び",
+      "pose": "斜め２"
+    }
+  },
+  "a400": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "私服",
+      "face": "ジト目",
+      "pose": "正面"
+    }
+  },
+  "a401": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "私服",
+      "face": "☆どや",
+      "pose": "正面"
+    }
+  },
+  "a402": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "私服",
+      "face": "☆むふー",
+      "pose": "斜め１"
+    }
+  },
+  "a403": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "私服",
+      "face": "☆力説",
+      "pose": "正面"
+    }
+  },
+  "a404": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "私服",
+      "face": "☆しょんもり",
+      "pose": "正面"
+    }
+  },
+  "a405": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "私服",
+      "face": "☆三角",
+      "pose": "正面"
+    }
+  },
+  "a406": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "私服",
+      "face": "☆わああん",
+      "pose": "正面"
+    }
+  },
+  "a407": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "私服",
+      "face": "ジト目",
+      "pose": "斜め１"
+    }
+  },
+  "a408": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "私服",
+      "face": "微笑１",
+      "pose": "斜め２"
+    }
+  },
+  "a409": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "私服",
+      "face": "笑顔",
+      "pose": "斜め２"
+    }
+  },
+  "a410": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "私服",
+      "face": "ドヤ",
+      "pose": "斜め２"
+    }
+  },
+  "a411": {
+    "file": "sd02a",
+    "options": {}
+  },
+  "a412": {
+    "file": "sd02b",
+    "options": {}
+  },
+  "a413": {
+    "file": "sd02c",
+    "options": {}
+  },
+  "a414": {
+    "file": "sd02d",
+    "options": {}
+  },
+  "a415": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "私服",
+      "face": "☆ぐむ",
+      "pose": "斜め１"
+    }
+  },
+  "a416": {
+    "file": "bg032a",
+    "options": {}
+  },
+  "a417": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "私服",
+      "face": "☆ぱああ",
+      "pose": "正面"
+    }
+  },
+  "a418": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "私服",
+      "face": "困り",
+      "pose": "正面"
+    }
+  },
+  "a419": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "私服",
+      "face": "☆力説",
+      "pose": "斜め２"
+    }
+  },
+  "a420": {
+    "file": "bg026b",
+    "options": {}
+  },
+  "a421": {
+    "file": "都.stand",
+    "options": {
+      "dress": "ウェイトレス＋眼鏡",
+      "face": "通常",
+      "pose": "正面"
+    }
+  },
+  "a422": {
+    "file": "都.stand",
+    "options": {
+      "dress": "ウェイトレス＋眼鏡",
+      "face": "にっこり",
+      "pose": "左向き"
+    }
+  },
+  "a423": {
+    "file": "large_bg026b",
+    "options": {}
+  },
+  "a424": {
+    "file": "都.stand",
+    "options": {
+      "dress": "ウェイトレス＋眼鏡",
+      "face": "うっとり",
+      "pose": "正面"
+    }
+  },
+  "a425": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "私服",
+      "face": "☆むー",
+      "pose": "正面"
+    }
+  },
+  "a426": {
+    "file": "都.stand",
+    "options": {
+      "dress": "ウェイトレス＋眼鏡",
+      "face": "通常",
+      "pose": "左向き"
+    }
+  },
+  "a427": {
+    "file": "都.stand",
+    "options": {
+      "dress": "ウェイトレス＋眼鏡",
+      "face": "苦笑",
+      "pose": "正面"
+    }
+  },
+  "a428": {
+    "file": "都.stand",
+    "options": {
+      "dress": "ウェイトレス＋眼鏡",
+      "face": "笑み",
+      "pose": "右向き"
+    }
+  },
+  "a429": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "私服",
+      "face": "驚き",
+      "pose": "斜め１"
+    }
+  },
+  "a430": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "私服",
+      "face": "いたずら",
+      "pose": "斜め１"
+    }
+  },
+  "a431": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "私服",
+      "face": "照れ１",
+      "pose": "正面"
+    }
+  },
+  "a432": {
+    "file": "bg025c",
+    "options": {}
+  },
+  "a433": {
+    "file": "都.stand",
+    "options": {
+      "dress": "ウェイトレス＋眼鏡",
+      "face": "笑み",
+      "pose": "左向き"
+    }
+  },
+  "a434": {
+    "file": "bg017c",
+    "options": {}
+  },
+  "a435": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "私服",
+      "face": "驚き",
+      "pose": "斜め２"
+    }
+  },
+  "a436": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "私服",
+      "face": "☆三角",
+      "pose": "斜め２"
+    }
+  },
+  "a437": {
+    "file": "bg028a",
+    "options": {}
+  },
+  "a438": {
+    "file": "ev10a",
+    "options": {}
+  },
+  "a439": {
+    "file": "ev10c",
+    "options": {}
+  },
+  "a440": {
+    "file": "ev10b",
+    "options": {}
+  },
+  "a441": {
+    "file": "ev10d",
+    "options": {}
+  },
+  "a442": {
+    "file": "ev10e",
+    "options": {}
+  },
+  "a443": {
+    "file": "ev10f",
+    "options": {}
+  },
+  "a444": {
+    "file": "希亜.stand",
+    "options": {
+      "dress": "私服ケープ",
+      "face": "通常",
+      "pose": "正面"
+    }
+  },
+  "a445": {
+    "file": "希亜.stand",
+    "options": {
+      "dress": "私服ケープ",
+      "face": "困惑",
+      "pose": "腕上げ"
+    }
+  },
+  "a446": {
+    "file": "希亜.stand",
+    "options": {
+      "dress": "私服ケープ",
+      "face": "ため息",
+      "pose": "正面"
+    }
+  },
+  "a447": {
+    "file": "希亜.stand",
+    "options": {
+      "dress": "私服ケープ",
+      "face": "見つめ",
+      "pose": "正面"
+    }
+  },
+  "a448": {
+    "file": "希亜.stand",
+    "options": {
+      "dress": "私服ケープ",
+      "face": "悲しみ",
+      "pose": "腕上げ"
+    }
+  },
+  "a449": {
+    "file": "希亜.stand",
+    "options": {
+      "dress": "私服ケープ",
+      "face": "笑み",
+      "pose": "正面"
+    }
+  },
+  "a450": {
+    "file": "希亜.stand",
+    "options": {
+      "dress": "私服ケープ",
+      "face": "真剣",
+      "pose": "腕上げ"
+    }
+  },
+  "a451": {
+    "file": "希亜.stand",
+    "options": {
+      "dress": "私服ケープ",
+      "face": "得意げ",
+      "pose": "右向き"
+    }
+  },
+  "a452": {
+    "file": "希亜.stand",
+    "options": {
+      "dress": "私服ケープ",
+      "face": "怒り",
+      "pose": "正面"
+    }
+  },
+  "a453": {
+    "file": "希亜.stand",
+    "options": {
+      "dress": "私服ケープ",
+      "face": "笑み",
+      "pose": "右向き"
+    }
+  },
+  "a454": {
+    "file": "希亜.stand",
+    "options": {
+      "dress": "私服ケープ",
+      "face": "どや",
+      "pose": "腕上げ"
+    }
+  },
+  "a455": {
+    "file": "希亜.stand",
+    "options": {
+      "dress": "私服ケープ",
+      "face": "照れ",
+      "pose": "正面"
+    }
+  },
+  "a456": {
+    "file": "希亜.stand",
+    "options": {
+      "dress": "私服ケープ",
+      "face": "睨み",
+      "pose": "正面"
+    }
+  },
+  "a457": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "私服",
+      "face": "微笑３",
+      "pose": "斜め１"
+    }
+  },
+  "a458": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "私服",
+      "face": "いたずら",
+      "pose": "正面"
+    }
+  },
+  "a459": {
+    "file": "pev18a",
+    "options": {}
+  },
+  "a460": {
+    "file": "pev19a",
+    "options": {}
+  },
+  "a461": {
+    "file": "ev11a",
+    "options": {}
+  },
+  "a462": {
+    "file": "ev11b",
+    "options": {}
+  },
+  "a463": {
+    "file": "ev11c",
+    "options": {}
+  },
+  "a464": {
+    "file": "ev11d",
+    "options": {}
+  },
+  "a465": {
+    "file": "ev11e",
+    "options": {}
+  },
+  "a466": {
+    "file": "ev11f",
+    "options": {}
+  },
+  "a467": {
+    "file": "ev11g",
+    "options": {}
+  },
+  "a468": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "私服",
+      "face": "☆むふー",
+      "pose": "正面"
+    }
+  },
+  "a469": {
+    "file": "bg015a",
+    "options": {}
+  },
+  "a470": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "私服",
+      "face": "表情_☆宇宙:ひげ_無:宇宙_有",
+      "pose": "正面１"
+    }
+  },
+  "a471": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "私服",
+      "face": "表情_呆れ:ひげ_無:宇宙_無",
+      "pose": "正面２"
+    }
+  },
+  "a472": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "私服",
+      "face": "照れ",
+      "pose": "斜め１"
+    }
+  },
+  "a473": {
+    "file": "天.stand",
+    "options": {
+      "dress": "私服",
+      "face": "怒り",
+      "pose": "左向き"
+    }
+  },
+  "a474": {
+    "file": "天.stand",
+    "options": {
+      "dress": "私服",
+      "face": "ジト目",
+      "pose": "右向き"
+    }
+  },
+  "a475": {
+    "file": "沙月.stand",
+    "options": {
+      "dress": "私服",
+      "face": "悲しみ",
+      "pose": "正面"
+    }
+  },
+  "a476": {
+    "file": "沙月.stand",
+    "options": {
+      "dress": "私服",
+      "face": "通常",
+      "pose": "正面"
+    }
+  },
+  "a477": {
+    "file": "沙月.stand",
+    "options": {
+      "dress": "私服",
+      "face": "とほほ",
+      "pose": "正面"
+    }
+  },
+  "a478": {
+    "file": "天.stand",
+    "options": {
+      "dress": "私服",
+      "face": "どや",
+      "pose": "左向き"
+    }
+  },
+  "a479": {
+    "file": "天.stand",
+    "options": {
+      "dress": "私服",
+      "face": "にっこり",
+      "pose": "右向き"
+    }
+  },
+  "a480": {
+    "file": "沙月.stand",
+    "options": {
+      "dress": "私服",
+      "face": "にっこり",
+      "pose": "正面"
+    }
+  },
+  "a481": {
+    "file": "天.stand",
+    "options": {
+      "dress": "私服",
+      "face": "通常",
+      "pose": "左向き"
+    }
+  },
+  "a482": {
+    "file": "天.stand",
+    "options": {
+      "dress": "私服",
+      "face": "通常",
+      "pose": "正面"
+    }
+  },
+  "a483": {
+    "file": "天.stand",
+    "options": {
+      "dress": "私服",
+      "face": "にっこり",
+      "pose": "正面"
+    }
+  },
+  "a484": {
+    "file": "天.stand",
+    "options": {
+      "dress": "私服",
+      "face": "真面目",
+      "pose": "正面"
+    }
+  },
+  "a485": {
+    "file": "天.stand",
+    "options": {
+      "dress": "私服",
+      "face": "呆れ",
+      "pose": "左向き"
+    }
+  },
+  "a486": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "パジャマ",
+      "face": "☆むー",
+      "pose": "正面"
+    }
+  },
+  "a487": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "パジャマ",
+      "face": "☆ぐむ",
+      "pose": "斜め２"
+    }
+  },
+  "a488": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "パジャマ",
+      "face": "悲しい",
+      "pose": "斜め２"
+    }
+  },
+  "a489": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "パジャマ",
+      "face": "困り２",
+      "pose": "正面"
+    }
+  },
+  "a490": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "私服",
+      "face": "表情_疑問:ひげ_無",
+      "pose": "斜め２"
+    }
+  },
+  "a491": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "パジャマ",
+      "face": "☆眠り",
+      "pose": "斜め２"
+    }
+  },
+  "a492": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "パジャマ",
+      "face": "喜び",
+      "pose": "斜め２"
+    }
+  },
+  "a493": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "パジャマ",
+      "face": "☆力説",
+      "pose": "斜め２"
+    }
+  },
+  "a494": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "パジャマ",
+      "face": "☆ぱああ",
+      "pose": "正面"
+    }
+  },
+  "a495": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "パジャマ",
+      "face": "いたずら",
+      "pose": "斜め２"
+    }
+  },
+  "a496": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "パジャマ",
+      "face": "☆どや",
+      "pose": "正面"
+    }
+  },
+  "a497": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "パジャマ",
+      "face": "☆むふー",
+      "pose": "斜め２"
+    }
+  },
+  "a498": {
+    "file": "ev12a",
+    "options": {}
+  },
+  "a499": {
+    "file": "ev12b",
+    "options": {}
+  },
+  "a500": {
+    "file": "ev12c",
+    "options": {}
+  },
+  "a501": {
+    "file": "ev12d",
+    "options": {}
+  },
+  "a502": {
+    "file": "ev12e",
+    "options": {}
+  },
+  "a503": {
+    "file": "sd03a",
+    "options": {}
+  },
+  "a504": {
+    "file": "sd03b",
+    "options": {}
+  },
+  "a505": {
+    "file": "sd03c",
+    "options": {}
+  },
+  "a506": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "私服",
+      "face": "表情_呆れ:ひげ_無",
+      "pose": "斜め１"
+    }
+  },
+  "a507": {
+    "file": "春風.stand",
+    "options": {
+      "dress": "私服",
+      "face": "通常",
+      "pose": "後ろ"
+    }
+  },
+  "a508": {
+    "file": "春風.stand",
+    "options": {
+      "dress": "私服",
+      "face": "驚き",
+      "pose": "右向き"
+    }
+  },
+  "a509": {
+    "file": "春風.stand",
+    "options": {
+      "dress": "私服",
+      "face": "Ｑ心配",
+      "pose": "右向き"
+    }
+  },
+  "a510": {
+    "file": "春風.stand",
+    "options": {
+      "dress": "私服",
+      "face": "悲しみ",
+      "pose": "右向き"
+    }
+  },
+  "a511": {
+    "file": "春風.stand",
+    "options": {
+      "dress": "私服",
+      "face": "困惑",
+      "pose": "右向き"
+    }
+  },
+  "a512": {
+    "file": "春風.stand",
+    "options": {
+      "dress": "私服",
+      "face": "怯え",
+      "pose": "正面"
+    }
+  },
+  "a513": {
+    "file": "春風.stand",
+    "options": {
+      "dress": "私服",
+      "face": "通常",
+      "pose": "正面"
+    }
+  },
+  "a514": {
+    "file": "春風.stand",
+    "options": {
+      "dress": "私服",
+      "face": "Ｑ呆れ",
+      "pose": "左向き"
+    }
+  },
+  "a515": {
+    "file": "春風.stand",
+    "options": {
+      "dress": "私服",
+      "face": "照れ",
+      "pose": "正面腕下"
+    }
+  },
+  "a516": {
+    "file": "春風.stand",
+    "options": {
+      "dress": "私服",
+      "face": "通常",
+      "pose": "右向き"
+    }
+  },
+  "a517": {
+    "file": "春風.stand",
+    "options": {
+      "dress": "私服",
+      "face": "にっこり",
+      "pose": "左向き"
+    }
+  },
+  "a518": {
+    "file": "春風.stand",
+    "options": {
+      "dress": "私服",
+      "face": "不安",
+      "pose": "正面"
+    }
+  },
+  "a519": {
+    "file": "春風.stand",
+    "options": {
+      "dress": "私服",
+      "face": "キス",
+      "pose": "正面"
+    }
+  },
+  "a520": {
+    "file": "春風.stand",
+    "options": {
+      "dress": "私服",
+      "face": "キス",
+      "pose": "右向き"
+    }
+  },
+  "a521": {
+    "file": "春風.stand",
+    "options": {
+      "dress": "私服",
+      "face": "Ｑニヤリ",
+      "pose": "正面腕下"
+    }
+  },
+  "a522": {
+    "file": "春風.stand",
+    "options": {
+      "dress": "私服",
+      "face": "Ｑにっこり",
+      "pose": "正面腕下"
+    }
+  },
+  "a523": {
+    "file": "春風.stand",
+    "options": {
+      "dress": "私服",
+      "face": "Ｑふふん",
+      "pose": "右向き"
+    }
+  },
+  "a524": {
+    "file": "春風.stand",
+    "options": {
+      "dress": "私服",
+      "face": "Ｑ妖艶",
+      "pose": "左向き"
+    }
+  },
+  "a525": {
+    "file": "春風.stand",
+    "options": {
+      "dress": "私服",
+      "face": "Ｑにっこり",
+      "pose": "左向き"
+    }
+  },
+  "a526": {
+    "file": "春風.stand",
+    "options": {
+      "dress": "私服",
+      "face": "Ｑ微笑",
+      "pose": "正面腕下"
+    }
+  },
+  "a527": {
+    "file": "春風.stand",
+    "options": {
+      "dress": "私服",
+      "face": "Ｑ真剣",
+      "pose": "右向き"
+    }
+  },
+  "a528": {
+    "file": "春風.stand",
+    "options": {
+      "dress": "私服",
+      "face": "Ｑ微笑",
+      "pose": "右向き"
+    }
+  },
+  "a529": {
+    "file": "春風.stand",
+    "options": {
+      "dress": "私服",
+      "face": "Ｑ通常",
+      "pose": "右向き"
+    }
+  },
+  "a530": {
+    "file": "春風.stand",
+    "options": {
+      "dress": "私服",
+      "face": "Ｑ笑み",
+      "pose": "正面腕下"
+    }
+  },
+  "a531": {
+    "file": "春風.stand",
+    "options": {
+      "dress": "私服",
+      "face": "Ｑ笑み",
+      "pose": "正面"
+    }
+  },
+  "a532": {
+    "file": "春風.stand",
+    "options": {
+      "dress": "私服",
+      "face": "きょとん",
+      "pose": "正面"
+    }
+  },
+  "a533": {
+    "file": "春風.stand",
+    "options": {
+      "dress": "私服",
+      "face": "通常",
+      "pose": "正面腕下"
+    }
+  },
+  "a534": {
+    "file": "春風.stand",
+    "options": {
+      "dress": "私服",
+      "face": "照れ",
+      "pose": "正面"
+    }
+  },
+  "a535": {
+    "file": "春風.stand",
+    "options": {
+      "dress": "私服",
+      "face": "照れ",
+      "pose": "右向き"
+    }
+  },
+  "a536": {
+    "file": "春風.stand",
+    "options": {
+      "dress": "私服",
+      "face": "デュフフ",
+      "pose": "右向き"
+    }
+  },
+  "a537": {
+    "file": "春風.stand",
+    "options": {
+      "dress": "私服",
+      "face": "納得",
+      "pose": "正面"
+    }
+  },
+  "a538": {
+    "file": "春風.stand",
+    "options": {
+      "dress": "私服",
+      "face": "＞＜",
+      "pose": "左向き"
+    }
+  },
+  "a539": {
+    "file": "春風.stand",
+    "options": {
+      "dress": "私服",
+      "face": "デュフフ",
+      "pose": "左向き"
+    }
+  },
+  "a540": {
+    "file": "春風.stand",
+    "options": {
+      "dress": "私服",
+      "face": "慌て",
+      "pose": "左向き"
+    }
+  },
+  "a541": {
+    "file": "春風.stand",
+    "options": {
+      "dress": "私服",
+      "face": "拗ね",
+      "pose": "正面腕下"
+    }
+  },
+  "a542": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "パジャマ",
+      "face": "ダメージ",
+      "pose": "正面"
+    }
+  },
+  "a543": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "パジャマ",
+      "face": "☆わああん",
+      "pose": "正面"
+    }
+  },
+  "a544": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "パジャマ",
+      "face": "☆しょんもり",
+      "pose": "正面"
+    }
+  },
+  "a545": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "パジャマ",
+      "face": "☆三角",
+      "pose": "斜め２"
+    }
+  },
+  "a546": {
+    "file": "bg009b",
+    "options": {}
+  },
+  "a547": {
+    "file": "bg010b",
+    "options": {}
+  },
+  "a548": {
+    "file": "pev13b",
+    "options": {}
+  },
+  "a549": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "私服",
+      "face": "困り",
+      "pose": "斜め２"
+    }
+  },
+  "a550": {
+    "file": "ev13a",
+    "options": {}
+  },
+  "a551": {
+    "file": "ev13b",
+    "options": {}
+  },
+  "a552": {
+    "file": "ev13c",
+    "options": {}
+  },
+  "a553": {
+    "file": "ev13d",
+    "options": {}
+  },
+  "a554": {
+    "file": "ev13e",
+    "options": {}
+  },
+  "a555": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "私服",
+      "face": "にひひ",
+      "pose": "斜め２"
+    }
+  },
+  "a556": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "私服",
+      "face": "☆むふー",
+      "pose": "斜め２"
+    }
+  },
+  "a557": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "私服",
+      "face": "表情_☆笑顔:ひげ_無:宇宙_無",
+      "pose": "正面１"
+    }
+  },
+  "a558": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "私服",
+      "face": "微笑２",
+      "pose": "斜め２"
+    }
+  },
+  "a559": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "私服",
+      "face": "ドヤ",
+      "pose": "正面"
+    }
+  },
+  "a560": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "私服",
+      "face": "困り３",
+      "pose": "正面"
+    }
+  },
+  "a561": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "私服",
+      "face": "困り２",
+      "pose": "斜め１"
+    }
+  },
+  "a562": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "私服",
+      "face": "困り３",
+      "pose": "斜め１"
+    }
+  },
+  "a563": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "私服",
+      "face": "怒り",
+      "pose": "斜め２"
+    }
+  },
+  "a564": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "私服",
+      "face": "悲しい",
+      "pose": "斜め１"
+    }
+  },
+  "a565": {
+    "file": "翔.stand",
+    "options": {
+      "dress": "制服",
+      "face": "通常",
+      "pose": "正面"
+    }
+  },
+  "a566": {
+    "file": "翔.stand",
+    "options": {
+      "dress": "制服",
+      "face": "戸惑い",
+      "pose": "正面"
+    }
+  },
+  "a567": {
+    "file": "翔.stand",
+    "options": {
+      "dress": "制服",
+      "face": "笑み",
+      "pose": "正面"
+    }
+  },
+  "a568": {
+    "file": "翔.stand",
+    "options": {
+      "dress": "制服",
+      "face": "きょとん",
+      "pose": "正面"
+    }
+  },
+  "a569": {
+    "file": "翔.stand",
+    "options": {
+      "dress": "制服",
+      "face": "真面目",
+      "pose": "正面"
+    }
+  },
+  "a570": {
+    "file": "sd04a",
+    "options": {}
+  },
+  "a571": {
+    "file": "sd04b",
+    "options": {}
+  },
+  "a572": {
+    "file": "sd04c",
+    "options": {}
+  },
+  "a573": {
+    "file": "sd04d",
+    "options": {}
+  },
+  "a574": {
+    "file": "bg014a",
+    "options": {}
+  },
+  "a575": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "私服",
+      "face": "泣き",
+      "pose": "正面"
+    }
+  },
+  "a576": {
+    "file": "bg033a",
+    "options": {}
+  },
+  "a577": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "私服",
+      "face": "表情_☆穏やか:ひげ_無:宇宙_無",
+      "pose": "正面１"
+    }
+  },
+  "a578": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "私服",
+      "face": "いたずら",
+      "pose": "斜め２"
+    }
+  },
+  "a579": {
+    "file": "bg013a",
+    "options": {}
+  },
+  "a580": {
+    "file": "ev14a",
+    "options": {}
+  },
+  "a581": {
+    "file": "ev14b",
+    "options": {}
+  },
+  "a582": {
+    "file": "ev14b2",
+    "options": {}
+  },
+  "a583": {
+    "file": "ev14c",
+    "options": {}
+  },
+  "a584": {
+    "file": "ev14f",
+    "options": {}
+  },
+  "a585": {
+    "file": "ev14d",
+    "options": {}
+  },
+  "a586": {
+    "file": "ev14e",
+    "options": {}
+  },
+  "a587": {
+    "file": "bg013c",
+    "options": {}
+  },
+  "a588": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "私服",
+      "face": "☆ぐむ",
+      "pose": "斜め２"
+    }
+  },
+  "a589": {
+    "file": "bg011c",
+    "options": {}
+  },
+  "a590": {
+    "file": "ev15a",
+    "options": {}
+  },
+  "a591": {
+    "file": "ev15b",
+    "options": {}
+  },
+  "a592": {
+    "file": "ev15c",
+    "options": {}
+  },
+  "a593": {
+    "file": "ev15d",
+    "options": {}
+  },
+  "a594": {
+    "file": "ev15e",
+    "options": {}
+  },
+  "a595": {
+    "file": "ev15f",
+    "options": {}
+  },
+  "a596": {
+    "file": "pev02b",
+    "options": {}
+  },
+  "a597": {
+    "file": "pev02a",
+    "options": {}
+  },
+  "a598": {
+    "file": "魔導兵.stand",
+    "options": {
+      "dress": "銃通常",
+      "face": "通常",
+      "pose": "正面"
+    }
+  },
+  "a599": {
+    "file": "蓮夜.stand",
+    "options": {
+      "dress": "制服",
+      "face": "満足",
+      "pose": "正面"
+    }
+  },
+  "a600": {
+    "file": "蓮夜.stand",
+    "options": {
+      "dress": "制服",
+      "face": "通常",
+      "pose": "正面"
+    }
+  },
+  "a601": {
+    "file": "蓮夜.stand",
+    "options": {
+      "dress": "制服",
+      "face": "笑み",
+      "pose": "正面"
+    }
+  },
+  "a602": {
+    "file": "蓮夜.stand",
+    "options": {
+      "dress": "制服",
+      "face": "驚き",
+      "pose": "正面"
+    }
+  },
+  "a603": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "私服",
+      "face": "☆きょとん",
+      "pose": "斜め２"
+    }
+  },
+  "a604": {
+    "file": "蓮夜.stand",
+    "options": {
+      "dress": "制服",
+      "face": "真面目",
+      "pose": "正面"
+    }
+  },
+  "a605": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "私服",
+      "face": "表情_困り:ひげ_無",
+      "pose": "斜め１"
+    }
+  },
+  "a606": {
+    "file": "ev07b",
+    "options": {}
+  },
+  "a607": {
+    "file": "暴走ユーザー.stand",
+    "options": {
+      "dress": "私服印",
+      "face": "笑い",
+      "pose": "正面"
+    }
+  },
+  "a608": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "私服",
+      "face": "悲しい",
+      "pose": "斜め２"
+    }
+  },
+  "a609": {
+    "file": "暴走ユーザー.stand",
+    "options": {
+      "dress": "私服印",
+      "face": "通常",
+      "pose": "斜め"
+    }
+  },
+  "a610": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "私服",
+      "face": "表情_真剣:ひげ_無",
+      "pose": "正面２"
+    }
+  },
+  "a611": {
+    "file": "暴走ユーザー.stand",
+    "options": {
+      "dress": "私服印",
+      "face": "怒り１",
+      "pose": "正面"
+    }
+  },
+  "a612": {
+    "file": "暴走ユーザー.stand",
+    "options": {
+      "dress": "私服印",
+      "face": "驚き",
+      "pose": "正面"
+    }
+  },
+  "a613": {
+    "file": "暴走ユーザー.stand",
+    "options": {
+      "dress": "私服印",
+      "face": "怒り２",
+      "pose": "正面"
+    }
+  },
+  "a614": {
+    "file": "暴走ユーザー.stand",
+    "options": {
+      "dress": "私服暴走",
+      "face": "怒り１",
+      "pose": "正面"
+    }
+  },
+  "a615": {
+    "file": "暴走ユーザー.stand",
+    "options": {
+      "dress": "私服暴走",
+      "face": "通常",
+      "pose": "斜め"
+    }
+  },
+  "a616": {
+    "file": "暴走ユーザー.stand",
+    "options": {
+      "dress": "私服暴走",
+      "face": "怒り２",
+      "pose": "正面"
+    }
+  },
+  "a617": {
+    "file": "暴走ユーザー.stand",
+    "options": {
+      "dress": "私服暴走",
+      "face": "笑い",
+      "pose": "正面"
+    }
+  },
+  "a618": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "私服",
+      "face": "ダメージ",
+      "pose": "正面"
+    }
+  },
+  "a619": {
+    "file": "暴走ユーザー.stand",
+    "options": {
+      "dress": "私服暴走",
+      "face": "驚き",
+      "pose": "正面"
+    }
+  },
+  "a620": {
+    "file": "暴走ユーザー.stand",
+    "options": {
+      "dress": "私服",
+      "face": "驚き",
+      "pose": "正面"
+    }
+  },
+  "a621": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "私服",
+      "face": "焦り",
+      "pose": "斜め２"
+    }
+  },
+  "a622": {
+    "file": "pev23a",
+    "options": {}
+  },
+  "a623": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "私服",
+      "face": "焦り",
+      "pose": "正面"
+    }
+  },
+  "a624": {
+    "file": "pev23b",
+    "options": {}
+  },
+  "a625": {
+    "file": "pev23b2",
+    "options": {}
+  },
+  "a626": {
+    "file": "pev23b3",
+    "options": {}
+  },
+  "a627": {
+    "file": "pev23b1",
+    "options": {}
+  },
+  "a628": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "私服",
+      "face": "☆叫ぶ",
+      "pose": "正面"
+    }
+  },
+  "a629": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "私服",
+      "face": "表情_真剣２:ひげ_無",
+      "pose": "斜め印"
+    }
+  },
+  "a630": {
+    "file": "ev07c",
+    "options": {}
+  },
+  "a631": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "私服",
+      "face": "表情_真剣:ひげ_無:宇宙_無",
+      "pose": "正面印"
+    }
+  },
+  "a632": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "私服",
+      "face": "表情_真剣１:ひげ_無",
+      "pose": "斜め印"
+    }
+  },
+  "a633": {
+    "file": "pev23c",
+    "options": {}
+  },
+  "a634": {
+    "file": "ev07d",
+    "options": {}
+  },
+  "a635": {
+    "file": "pev23c2",
+    "options": {}
+  },
+  "a636": {
+    "file": "pev23c3",
+    "options": {}
+  },
+  "a637": {
+    "file": "pev23c1",
+    "options": {}
+  },
+  "a638": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "私服",
+      "face": "表情_怒り:ひげ_無",
+      "pose": "斜め印"
+    }
+  },
+  "a639": {
+    "file": "pev12e",
+    "options": {}
+  },
+  "a640": {
+    "file": "魔導兵.stand",
+    "options": {
+      "dress": "素手壊れ",
+      "face": "通常",
+      "pose": "斜め"
+    }
+  },
+  "a641": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "私服",
+      "face": "怒り１",
+      "pose": "正面"
+    }
+  },
+  "a642": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "私服",
+      "face": "ダメージ",
+      "pose": "斜め２"
+    }
+  },
+  "a643": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "私服",
+      "face": "ダメージ",
+      "pose": "斜め１"
+    }
+  },
+  "a644": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "私服",
+      "face": "表情_ダメージ:ひげ_無",
+      "pose": "斜め１"
+    }
+  },
+  "a645": {
+    "file": "width,1920,height,1080,color,0x000000",
+    "options": {}
+  },
+  "a646": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "私服",
+      "face": "怒り２",
+      "pose": "正面"
+    }
+  },
+  "a647": {
+    "file": "ev16a",
+    "options": {}
+  },
+  "a648": {
+    "file": "ev16b",
+    "options": {}
+  },
+  "a649": {
+    "file": "ev16c",
+    "options": {}
+  },
+  "a650": {
+    "file": "ev16d",
+    "options": {}
+  },
+  "a651": {
+    "file": "ev16e",
+    "options": {}
+  },
+  "a652": {
+    "file": "ev16f",
+    "options": {}
+  },
+  "a653": {
+    "file": "pev24a",
+    "options": {}
+  },
+  "a654": {
+    "file": "bg009d",
+    "options": {}
+  },
+  "a655": {
+    "file": "ev16g",
+    "options": {}
+  },
+  "a656": {
+    "file": "ev16h",
+    "options": {}
+  },
+  "a657": {
+    "file": "ev16i",
+    "options": {}
+  },
+  "a658": {
+    "file": "ev16j",
+    "options": {}
+  },
+  "a659": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "私服",
+      "face": "表情_疑問２:ひげ_無:宇宙_無",
+      "pose": "正面１"
+    }
+  },
+  "a660": {
+    "file": "pev25a",
+    "options": {}
+  },
+  "a661": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "私服印",
+      "face": "ダメージ",
+      "pose": "斜め１"
+    }
+  },
+  "a662": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "私服印",
+      "face": "困り１",
+      "pose": "正面"
+    }
+  },
+  "a663": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "私服",
+      "face": "☆眠り",
+      "pose": "斜め２"
+    }
+  },
+  "a664": {
+    "file": "pev26a",
+    "options": {}
+  },
+  "a665": {
+    "file": "bg007b",
+    "options": {}
+  },
+  "a666": {
+    "file": "pev17a",
+    "options": {}
+  },
+  "a667": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "私服",
+      "face": "照れ１",
+      "pose": "斜め１"
+    }
+  },
+  "a668": {
+    "file": "bg028b",
+    "options": {}
+  },
+  "a669": {
+    "file": "ev17a",
+    "options": {}
+  },
+  "a670": {
+    "file": "ev17b",
+    "options": {}
+  },
+  "a671": {
+    "file": "ev17c",
+    "options": {}
+  },
+  "a672": {
+    "file": "ev17d",
+    "options": {}
+  },
+  "a673": {
+    "file": "ev17e",
+    "options": {}
+  },
+  "a674": {
+    "file": "ev17f",
+    "options": {}
+  },
+  "a675": {
+    "file": "ev17g",
+    "options": {}
+  },
+  "a676": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "私服",
+      "face": "怒り",
+      "pose": "斜め１"
+    }
+  },
+  "a677": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "私服",
+      "face": "焦り",
+      "pose": "斜め１"
+    }
+  },
+  "a678": {
+    "file": "bg010c3",
+    "options": {}
+  },
+  "a679": {
+    "file": "pev27a",
+    "options": {}
+  },
+  "a680": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "パジャマ",
+      "face": "☆ぐむ",
+      "pose": "斜め１"
+    }
+  },
+  "a681": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "パジャマ",
+      "face": "☆眠り",
+      "pose": "斜め１"
+    }
+  },
+  "a682": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "制服",
+      "face": "☆ぱああ",
+      "pose": "正面"
+    }
+  },
+  "a683": {
+    "file": "bg005d3",
+    "options": {}
+  },
+  "a684": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "制服",
+      "face": "悲しい",
+      "pose": "斜め１"
+    }
+  },
+  "a685": {
+    "file": "pev01b",
+    "options": {}
+  },
+  "a686": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "私服",
+      "face": "表情_怒り１:ひげ_無:宇宙_無",
+      "pose": "正面２"
+    }
+  },
+  "a687": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "制服",
+      "face": "ドヤ",
+      "pose": "斜め２"
+    }
+  },
+  "a688": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "私服",
+      "face": "表情_怒り１:ひげ_無:宇宙_無",
+      "pose": "斜め１"
+    }
+  },
+  "a689": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "制服",
+      "face": "笑顔",
+      "pose": "斜め２"
+    }
+  },
+  "a690": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "私服",
+      "face": "表情_☆にやり:ひげ_無",
+      "pose": "斜め印"
+    }
+  },
+  "a691": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "制服",
+      "face": "困り",
+      "pose": "斜め２"
+    }
+  },
+  "a692": {
+    "file": "pev01d",
+    "options": {}
+  },
+  "a693": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "私服",
+      "face": "表情_真剣:ひげ_無",
+      "pose": "斜め１"
+    }
+  },
+  "a694": {
+    "file": "魔導兵.stand",
+    "options": {
+      "dress": "剣暴走",
+      "face": "通常",
+      "pose": "正面"
+    }
+  },
+  "a695": {
+    "file": "魔導兵.stand",
+    "options": {
+      "dress": "銃暴走",
+      "face": "通常",
+      "pose": "斜め"
+    }
+  },
+  "a696": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "制服",
+      "face": "☆むふー",
+      "pose": "斜め１"
+    }
+  },
+  "a697": {
+    "file": "クリスネイア.stand",
+    "options": {
+      "dress": "私服",
+      "face": "表情_ダメージ１:モノクル_無",
+      "pose": "正面"
+    }
+  },
+  "a698": {
+    "file": "クリスネイア.stand",
+    "options": {
+      "dress": "私服",
+      "face": "表情_眠り:モノクル_無",
+      "pose": "正面"
+    }
+  },
+  "a699": {
+    "file": "クリスネイア.stand",
+    "options": {
+      "dress": "私服隷属１",
+      "face": "表情_微笑２:モノクル_無",
+      "pose": "正面"
+    }
+  },
+  "a700": {
+    "file": "クリスネイア.stand",
+    "options": {
+      "dress": "私服隷属１",
+      "face": "表情_微笑１:モノクル_無",
+      "pose": "正面"
+    }
+  },
+  "a701": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "制服",
+      "face": "驚き",
+      "pose": "斜め２"
+    }
+  },
+  "a702": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "制服",
+      "face": "☆きょとん",
+      "pose": "斜め２"
+    }
+  },
+  "a703": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "制服",
+      "face": "☆三角",
+      "pose": "斜め２"
+    }
+  },
+  "a704": {
+    "file": "クリスネイア.stand",
+    "options": {
+      "dress": "私服隷属１",
+      "face": "表情_悲しみ１:モノクル_無",
+      "pose": "正面"
+    }
+  },
+  "a705": {
+    "file": "クリスネイア.stand",
+    "options": {
+      "dress": "私服隷属１",
+      "face": "表情_無表情:モノクル_無",
+      "pose": "正面"
+    }
+  },
+  "a706": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "制服",
+      "face": "喜び",
+      "pose": "斜め２"
+    }
+  },
+  "a707": {
+    "file": "クリスネイア.stand",
+    "options": {
+      "dress": "私服隷属２",
+      "face": "表情_無表情:モノクル_無",
+      "pose": "正面"
+    }
+  },
+  "a708": {
+    "file": "ev06c",
+    "options": {}
+  },
+  "a709": {
+    "file": "クリスネイア.stand",
+    "options": {
+      "dress": "私服隷属１",
+      "face": "表情_ダメージ１:モノクル_無",
+      "pose": "正面"
+    }
+  },
+  "a710": {
+    "file": "クリスネイア.stand",
+    "options": {
+      "dress": "私服隷属１",
+      "face": "表情_怒り２:モノクル_無",
+      "pose": "正面"
+    }
+  },
+  "a711": {
+    "file": "クリスネイア.stand",
+    "options": {
+      "dress": "私服隷属１",
+      "face": "表情_怒り１:モノクル_無",
+      "pose": "正面"
+    }
+  },
+  "a712": {
+    "file": "クリスネイア.stand",
+    "options": {
+      "dress": "私服隷属２",
+      "face": "表情_怒り１:モノクル_無",
+      "pose": "正面"
+    }
+  },
+  "a713": {
+    "file": "ev08g",
+    "options": {}
+  },
+  "a714": {
+    "file": "ev08h",
+    "options": {}
+  },
+  "a715": {
+    "file": "クリスネイア.stand",
+    "options": {
+      "dress": "私服隷属２",
+      "face": "表情_困り２:モノクル_無",
+      "pose": "正面"
+    }
+  },
+  "a716": {
+    "file": "クリスネイア.stand",
+    "options": {
+      "dress": "私服隷属２",
+      "face": "表情_怒り２:モノクル_無",
+      "pose": "正面"
+    }
+  },
+  "a717": {
+    "file": "ev06d",
+    "options": {}
+  },
+  "a718": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "制服",
+      "face": "☆叫ぶ",
+      "pose": "正面"
+    }
+  },
+  "a719": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "制服",
+      "face": "ダメージ",
+      "pose": "斜め２"
+    }
+  },
+  "a720": {
+    "file": "ev08h2",
+    "options": {}
+  },
+  "a721": {
+    "file": "クリスネイア.stand",
+    "options": {
+      "dress": "私服隷属２",
+      "face": "表情_真剣:モノクル_無",
+      "pose": "正面"
+    }
+  },
+  "a722": {
+    "file": "クリスネイア.stand",
+    "options": {
+      "dress": "私服隷属２",
+      "face": "表情_ダメージ２:モノクル_無",
+      "pose": "正面"
+    }
+  },
+  "a723": {
+    "file": "クリスネイア.stand",
+    "options": {
+      "dress": "私服隷属２",
+      "face": "表情_ダメージ１:モノクル_無",
+      "pose": "正面"
+    }
+  },
+  "a724": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "制服",
+      "face": "微笑１",
+      "pose": "斜め２"
+    }
+  },
+  "a725": {
+    "file": "クリスネイア.stand",
+    "options": {
+      "dress": "私服隷属２",
+      "face": "表情_微笑２:モノクル_無",
+      "pose": "正面"
+    }
+  },
+  "a726": {
+    "file": "ev18a",
+    "options": {}
+  },
+  "a727": {
+    "file": "cutin_right_bar_c",
+    "options": {}
+  },
+  "a728": {
+    "file": "ev07e",
+    "options": {}
+  },
+  "a729": {
+    "file": "ev18b",
+    "options": {}
+  },
+  "a730": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "私服",
+      "face": "表情_ダメージ:ひげ_無:宇宙_無",
+      "pose": "正面印"
+    }
+  },
+  "a731": {
+    "file": "ev07f",
+    "options": {}
+  },
+  "a732": {
+    "file": "ev18c",
+    "options": {}
+  },
+  "a733": {
+    "file": "ev07g",
+    "options": {}
+  },
+  "a734": {
+    "file": "ev18d",
+    "options": {}
+  },
+  "a735": {
+    "file": "ヴァシレウス.stand",
+    "options": {
+      "dress": "制服",
+      "face": "表情_ダメージ１:モノクル_通常:杖_無",
+      "pose": "正面"
+    }
+  },
+  "a736": {
+    "file": "ev06e",
+    "options": {}
+  },
+  "a737": {
+    "file": "クリスネイア.stand",
+    "options": {
+      "dress": "私服隷属２",
+      "face": "表情_微笑１:モノクル_無",
+      "pose": "正面"
+    }
+  },
+  "a738": {
+    "file": "クリスネイア.stand",
+    "options": {
+      "dress": "私服隷属２",
+      "face": "表情_困り１:モノクル_無",
+      "pose": "正面"
+    }
+  },
+  "a739": {
+    "file": "クリスネイア.stand",
+    "options": {
+      "dress": "私服隷属２",
+      "face": "表情_怯え:モノクル_無",
+      "pose": "正面"
+    }
+  },
+  "a740": {
+    "file": "クリスネイア.stand",
+    "options": {
+      "dress": "私服隷属２",
+      "face": "表情_叫び:モノクル_無",
+      "pose": "正面"
+    }
+  },
+  "a741": {
+    "file": "クリスネイア.stand",
+    "options": {
+      "dress": "私服隷属２",
+      "face": "表情_悲しみ２:モノクル_無",
+      "pose": "正面"
+    }
+  },
+  "a742": {
+    "file": "クリスネイア.stand",
+    "options": {
+      "dress": "私服暴走",
+      "face": "表情_激怒２:モノクル_無",
+      "pose": "正面"
+    }
+  },
+  "a743": {
+    "file": "クリスネイア.stand",
+    "options": {
+      "dress": "私服暴走",
+      "face": "表情_激怒１:モノクル_無",
+      "pose": "正面"
+    }
+  },
+  "a744": {
+    "file": "ev08h3",
+    "options": {}
+  },
+  "a745": {
+    "file": "ev07h",
+    "options": {}
+  },
+  "a746": {
+    "file": "ev06f",
+    "options": {}
+  },
+  "a747": {
+    "file": "クリスネイア.stand",
+    "options": {
+      "dress": "私服暴走",
+      "face": "表情_叫び:モノクル_無",
+      "pose": "正面"
+    }
+  },
+  "a748": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "制服",
+      "face": "怒り１",
+      "pose": "正面"
+    }
+  },
+  "a749": {
+    "file": "クリスネイア.stand",
+    "options": {
+      "dress": "私服暴走",
+      "face": "表情_怯え:モノクル_無",
+      "pose": "正面"
+    }
+  },
+  "a750": {
+    "file": "クリスネイア.stand",
+    "options": {
+      "dress": "私服暴走",
+      "face": "表情_困り１:モノクル_無",
+      "pose": "正面"
+    }
+  },
+  "a751": {
+    "file": "ev06g",
+    "options": {}
+  },
+  "a752": {
+    "file": "ev06h",
+    "options": {}
+  },
+  "a753": {
+    "file": "ev08i",
+    "options": {}
+  },
+  "a754": {
+    "file": "pev17cz",
+    "options": {}
+  },
+  "a755": {
+    "file": "ev08j",
+    "options": {}
+  },
+  "a756": {
+    "file": "pev17c",
+    "options": {}
+  },
+  "a757": {
+    "file": "ev08k",
+    "options": {}
+  },
+  "a758": {
+    "file": "ev08o",
+    "options": {}
+  },
+  "a759": {
+    "file": "ev08l",
+    "options": {}
+  },
+  "a760": {
+    "file": "ev08m",
+    "options": {}
+  },
+  "a761": {
+    "file": "pev33a",
+    "options": {}
+  },
+  "a762": {
+    "file": "ev08n",
+    "options": {}
+  },
+  "a763": {
+    "file": "pev33c",
+    "options": {}
+  },
+  "a764": {
+    "file": "pev33d",
+    "options": {}
+  },
+  "a765": {
+    "file": "ev07i",
+    "options": {}
+  },
+  "a766": {
+    "file": "ヴァシレウス.stand",
+    "options": {
+      "dress": "制服",
+      "face": "表情_ダメージ２:モノクル_通常:杖_無",
+      "pose": "正面"
+    }
+  },
+  "a767": {
+    "file": "ev07j",
+    "options": {}
+  },
+  "a768": {
+    "file": "ev07k",
+    "options": {}
+  },
+  "a769": {
+    "file": "ev18e",
+    "options": {}
+  },
+  "a770": {
+    "file": "ev18f",
+    "options": {}
+  },
+  "a771": {
+    "file": "ヴァシレウス.stand",
+    "options": {
+      "dress": "制服暴走",
+      "face": "表情_ダメージ１:モノクル_通常:杖_無",
+      "pose": "正面"
+    }
+  },
+  "a772": {
+    "file": "ヴァシレウス.stand",
+    "options": {
+      "dress": "制服暴走",
+      "face": "表情_激怒２:モノクル_通常:杖_無",
+      "pose": "正面"
+    }
+  },
+  "a773": {
+    "file": "ヴァシレウス.stand",
+    "options": {
+      "dress": "制服暴走",
+      "face": "表情_ダメージ２:モノクル_通常:杖_無",
+      "pose": "正面"
+    }
+  },
+  "a774": {
+    "file": "ヴァシレウス.stand",
+    "options": {
+      "dress": "制服暴走",
+      "face": "表情_激怒１:モノクル_通常:杖_無",
+      "pose": "正面"
+    }
+  },
+  "a775": {
+    "file": "ヴァシレウス.stand",
+    "options": {
+      "dress": "制服暴走",
+      "face": "表情_狂気１:モノクル_通常:杖_無",
+      "pose": "正面"
+    }
+  },
+  "a776": {
+    "file": "ev18g",
+    "options": {}
+  },
+  "a777": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "制服印",
+      "face": "怒り２",
+      "pose": "正面"
+    }
+  },
+  "a778": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "制服印",
+      "face": "怒り１",
+      "pose": "正面"
+    }
+  },
+  "a779": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "私服",
+      "face": "表情_微笑１:ひげ_無",
+      "pose": "斜め１"
+    }
+  },
+  "a780": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "制服印",
+      "face": "喜び",
+      "pose": "正面"
+    }
+  },
+  "a781": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "制服印",
+      "face": "喜び",
+      "pose": "斜め１"
+    }
+  },
+  "a782": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "制服印",
+      "face": "にひひ",
+      "pose": "斜め１"
+    }
+  },
+  "a783": {
+    "file": "pev04c",
+    "options": {}
+  },
+  "a784": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "私服",
+      "face": "表情_微笑３:ひげ_無",
+      "pose": "斜め印"
+    }
+  },
+  "a785": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "私服",
+      "face": "表情_微笑:ひげ_無:宇宙_無",
+      "pose": "正面印"
+    }
+  },
+  "a786": {
+    "file": "ev07l",
+    "options": {}
+  },
+  "a787": {
+    "file": "ev07m",
+    "options": {}
+  },
+  "a788": {
+    "file": "ev07n",
+    "options": {}
+  },
+  "a789": {
+    "file": "ヴァシレウス.stand",
+    "options": {
+      "dress": "制服暴走",
+      "face": "表情_驚き２:モノクル_通常:杖_無",
+      "pose": "正面"
+    }
+  },
+  "a790": {
+    "file": "ヴァシレウス.stand",
+    "options": {
+      "dress": "制服暴走",
+      "face": "表情_怒り３:モノクル_通常:杖_無",
+      "pose": "正面"
+    }
+  },
+  "a791": {
+    "file": "ev07o",
+    "options": {}
+  },
+  "a792": {
+    "file": "ev19a",
+    "options": {}
+  },
+  "a793": {
+    "file": "ev01d",
+    "options": {}
+  },
+  "a794": {
+    "file": "bg012c",
+    "options": {}
+  },
+  "a795": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "私服",
+      "face": "表情_微笑:ひげ_無",
+      "pose": "正面１"
+    }
+  },
+  "a796": {
+    "file": "ev20a",
+    "options": {}
+  },
+  "a797": {
+    "file": "pev92b",
+    "options": {}
+  },
+  "a798": {
+    "file": "ev20b",
+    "options": {}
+  },
+  "a799": {
+    "file": "ev20c",
+    "options": {}
+  },
+  "a800": {
+    "file": "ev20d",
+    "options": {}
+  },
+  "a801": {
+    "file": "ev20e",
+    "options": {}
+  },
+  "a802": {
+    "file": "ev20f",
+    "options": {}
+  },
+  "a803": {
+    "file": "ev20g",
+    "options": {}
+  },
+  "a804": {
+    "file": "pev17d",
+    "options": {}
+  },
+  "a805": {
+    "file": "ev20h",
+    "options": {}
+  },
+  "a806": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "制服",
+      "face": "☆ラスト笑顔",
+      "pose": "正面"
+    }
+  },
+  "a807": {
+    "file": "pev31a",
+    "options": {}
+  },
+  "a808": {
+    "file": "ソフィーティア真体.stand",
+    "options": {
+      "dress": "真体",
+      "face": "悲しみ",
+      "pose": "正面"
+    }
+  },
+  "a809": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "白衣",
+      "face": "表情_微笑２:ひげ_無",
+      "pose": "斜め１"
+    }
+  },
+  "a810": {
+    "file": "テオドール.stand",
+    "options": {
+      "dress": "白衣",
+      "face": "表情_呆れ:ひげ_無:宇宙_無",
+      "pose": "正面１"
+    }
+  },
+  "a811": {
+    "file": "pev32a",
+    "options": {}
+  },
+  "a812": {
+    "file": "結那.stand",
+    "options": {
+      "dress": "私服",
+      "face": "☆ラスト笑顔",
+      "pose": "正面"
+    }
+  }
+}

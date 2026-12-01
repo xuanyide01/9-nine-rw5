@@ -1,0 +1,16 @@
+{
+  "expressions": 447,
+  "atlases": 51,
+  "paletteColors": 256,
+  "atlasSize": [
+    256,
+    256
+  ],
+  "gutterPx": 2,
+  "beforePatchBytes": 1736987,
+  "afterAtlasBytes": 693921,
+  "removedRawPatches": 447,
+  "remainingMainImageFiles": 340,
+  "remainingMainImageBytes": 5725891,
+  "totalImagesAndFacesBytes": 6419812
+}

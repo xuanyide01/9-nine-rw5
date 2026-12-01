@@ -1,0 +1,26 @@
+{
+  "titleBg1": {
+    "width": 432,
+    "height": 514,
+    "q": 92,
+    "subsampling": 0,
+    "bytes": 105586
+  },
+  "portraits": {
+    "bodyColors": 80,
+    "atlasColors": 96,
+    "bodyBytes": 824439,
+    "atlasBytes": 568874
+  },
+  "staticJpegs": {
+    "count": 271,
+    "maxW": 256,
+    "maxH": 144,
+    "q": 50,
+    "subsampling": 2,
+    "bytes": 1424488
+  },
+  "nonImgZipEstBytes": 1121473,
+  "totalImgFaceBytes": 2817801,
+  "budget": 2843527
+}

@@ -1,0 +1,152 @@
+{
+  "key": "arteisia",
+  "slug": "nine-arteisia-rw5-lite",
+  "pkg": "com.antigravity.nine_arteisia_lite.rw5",
+  "prefix": "nine_arteisia_lite_rw5_",
+  "logTag": "NINE_ARTEISIA_LITE_RW5",
+  "vvdName": "NineArteisiaLiteRW5",
+  "serialPort": 5584,
+  "grpcPort": 8584,
+  "debugPort": 10084,
+  "controlPort": 43217,
+  "name": "9-nine- ARTEISIA 轻量版",
+  "enTitle": "as:9-nine- ARTEISIA",
+  "heroine": "阿尔特西亚 & 如月结那",
+  "gameRoot": "I:\\galgame\\游戏本体\\9-nine- ARTEISIA",
+  "patchRoot": "I:\\galgame\\补丁\\9-nine- ARTEISIA",
+  "startScript": "extra_01.txt",
+  "loopScript": "",
+  "trueScript": "extra_28.txt",
+  "loopVar": "",
+  "cfVar": "clear",
+  "titleBgFiles": [
+    "title_bg.png"
+  ],
+  "bgCropsX": [
+    520
+  ],
+  "iconCrop": [
+    670,
+    170,
+    440
+  ],
+  "loopEndName": "",
+  "loopEndDesc": "",
+  "trueEndName": "as:9-nine- ARTEISIA · 终幕",
+  "trueEndDesc": "完成《as:9-nine- ARTEISIA》全部正篇剧情，通关后可在 Gallery 重温全 24 组 CG 与 OP 动画",
+  "trueEndDetail": "已完成《as:9-nine- ARTEISIA》正篇剧情，全章节与鉴赏已解锁",
+  "chapters": [
+    [
+      "extra_01.txt",
+      "第01章 · 序幕"
+    ],
+    [
+      "extra_02.txt",
+      "第02章 · 魔术与拉里乌斯"
+    ],
+    [
+      "extra_03.txt",
+      "第03章 · 十三年前的相遇"
+    ],
+    [
+      "extra_04.txt",
+      "第04章 · 露夏的愿望"
+    ],
+    [
+      "extra_05.txt",
+      "第05章 · 圣遗物研究设施"
+    ],
+    [
+      "extra_06.txt",
+      "第06章 · 阿尔特西亚的日常"
+    ],
+    [
+      "extra_07.txt",
+      "第07章 · 兄妹的羁绊"
+    ],
+    [
+      "extra_08.txt",
+      "第08章 · 暴走的用户"
+    ],
+    [
+      "extra_09.txt",
+      "第09章 · 越狱与追击"
+    ],
+    [
+      "extra_10.txt",
+      "第10章 · 圣遗物的秘密"
+    ],
+    [
+      "extra_11.txt",
+      "第11章 · 异变初现"
+    ],
+    [
+      "extra_12.txt",
+      "第12章 · 觉醒与主题曲"
+    ],
+    [
+      "extra_13.txt",
+      "第13章 · 魔术的真相"
+    ],
+    [
+      "extra_14.txt",
+      "第14章 · 翌日清晨"
+    ],
+    [
+      "extra_15.txt",
+      "第15章 · 暗流涌动"
+    ],
+    [
+      "extra_16.txt",
+      "第16章 · 再度会合"
+    ],
+    [
+      "extra_17.txt",
+      "第17章 · 黎明之时"
+    ],
+    [
+      "extra_18.txt",
+      "第18章 · 城市日常"
+    ],
+    [
+      "extra_19.txt",
+      "第19章 · 远行之日"
+    ],
+    [
+      "extra_20.txt",
+      "第20章 · 瓦西琉斯的行动"
+    ],
+    [
+      "extra_21.txt",
+      "第21章 · 炼成与危机"
+    ],
+    [
+      "extra_22.txt",
+      "第22章 · 沉寂"
+    ],
+    [
+      "extra_23.txt",
+      "第23章 · 如月结那"
+    ],
+    [
+      "extra_24.txt",
+      "第24章 · 新的决断"
+    ],
+    [
+      "extra_25.txt",
+      "第25章 · 记忆所指之处"
+    ],
+    [
+      "extra_26.txt",
+      "第26章 · 最终决战前夜"
+    ],
+    [
+      "extra_27.txt",
+      "第27章 · 安装记忆"
+    ],
+    [
+      "extra_28.txt",
+      "第28章 · 终章与归宿"
+    ]
+  ]
+}

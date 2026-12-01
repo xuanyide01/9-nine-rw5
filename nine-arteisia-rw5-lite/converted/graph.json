@@ -1,0 +1,1095 @@
+{
+  "version": 1,
+  "start": "n0",
+  "endings": [
+    {
+      "id": "true",
+      "name": "as:9-nine- ARTEISIA · 终幕",
+      "description": "完成《as:9-nine- ARTEISIA》全部正篇剧情，通关后可在 Gallery 重温全 24 组 CG 与 OP 动画"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "extra_01",
+      "script": "extra_01.txt",
+      "title": "第01章 · 序幕",
+      "node": "n0",
+      "preview": "『————我啊，曾想要成为你』"
+    },
+    {
+      "id": "extra_02",
+      "script": "extra_02.txt",
+      "title": "第02章 · 魔术与拉里乌斯",
+      "node": "n1",
+      "preview": "只有魔术师才能使用的特殊力量——《魔术》。"
+    },
+    {
+      "id": "extra_03",
+      "script": "extra_03.txt",
+      "title": "第03章 · 十三年前的相遇",
+      "node": "n2",
+      "preview": "———那是距今十三年前的事。"
+    },
+    {
+      "id": "extra_04",
+      "script": "extra_04.txt",
+      "title": "第04章 · 露夏的愿望",
+      "node": "n3",
+      "preview": "——从露夏向我伸出那只手的那天起。"
+    },
+    {
+      "id": "extra_05",
+      "script": "extra_05.txt",
+      "title": "第05章 · 圣遗物研究设施",
+      "node": "n4",
+      "preview": "———自我被拉里乌斯家收养以来。"
+    },
+    {
+      "id": "extra_06",
+      "script": "extra_06.txt",
+      "title": "第06章 · 阿尔特西亚的日常",
+      "node": "n5",
+      "preview": "「……………？」"
+    },
+    {
+      "id": "extra_07",
+      "script": "extra_07.txt",
+      "title": "第07章 · 兄妹的羁绊",
+      "node": "n6",
+      "preview": "「哥哥——我进来了哦？」"
+    },
+    {
+      "id": "extra_08",
+      "script": "extra_08.txt",
+      "title": "第08章 · 暴走的用户",
+      "node": "n7",
+      "preview": "「……唔……咳………」"
+    },
+    {
+      "id": "extra_09",
+      "script": "extra_09.txt",
+      "title": "第09章 · 越狱与追击",
+      "node": "n8",
+      "preview": "「抱歉，久等啦」"
+    },
+    {
+      "id": "extra_10",
+      "script": "extra_10.txt",
+      "title": "第10章 · 圣遗物的秘密",
+      "node": "n11",
+      "preview": "「……………」"
+    },
+    {
+      "id": "extra_11",
+      "script": "extra_11.txt",
+      "title": "第11章 · 异变初现",
+      "node": "n12",
+      "preview": "「嗯，这样应该就行了吧」"
+    },
+    {
+      "id": "extra_12",
+      "script": "extra_12.txt",
+      "title": "第12章 · 觉醒与主题曲",
+      "node": "n14",
+      "preview": "「你们的目的是我吧？」"
+    },
+    {
+      "id": "extra_13",
+      "script": "extra_13.txt",
+      "title": "第13章 · 魔术的真相",
+      "node": "n17",
+      "preview": "「那么，魔术是什么？和魔法有什么区别？」"
+    },
+    {
+      "id": "extra_14",
+      "script": "extra_14.txt",
+      "title": "第14章 · 翌日清晨",
+      "node": "n18",
+      "preview": "——然后，到了第二天。"
+    },
+    {
+      "id": "extra_15",
+      "script": "extra_15.txt",
+      "title": "第15章 · 暗流涌动",
+      "node": "n19",
+      "preview": "「…………唔」"
+    },
+    {
+      "id": "extra_16",
+      "script": "extra_16.txt",
+      "title": "第16章 · 再度会合",
+      "node": "n20",
+      "preview": "「抱歉抱歉，久等啦——」"
+    },
+    {
+      "id": "extra_17",
+      "script": "extra_17.txt",
+      "title": "第17章 · 黎明之时",
+      "node": "n21",
+      "preview": "——接着，到了第二天黎明。"
+    },
+    {
+      "id": "extra_18",
+      "script": "extra_18.txt",
+      "title": "第18章 · 城市日常",
+      "node": "n22",
+      "preview": "「呃——那家店是在哪来着——」"
+    },
+    {
+      "id": "extra_19",
+      "script": "extra_19.txt",
+      "title": "第19章 · 远行之日",
+      "node": "n23",
+      "preview": "接着是第二天，也就是约好要出远门的这天早晨。"
+    },
+    {
+      "id": "extra_20",
+      "script": "extra_20.txt",
+      "title": "第20章 · 瓦西琉斯的行动",
+      "node": "n24",
+      "preview": "「……果然动手了吗，瓦西琉斯」"
+    },
+    {
+      "id": "extra_21",
+      "script": "extra_21.txt",
+      "title": "第21章 · 炼成与危机",
+      "node": "n27",
+      "preview": "「………《炼成》吗」"
+    },
+    {
+      "id": "extra_22",
+      "script": "extra_22.txt",
+      "title": "第22章 · 沉寂",
+      "node": "n31",
+      "preview": "「…………」"
+    },
+    {
+      "id": "extra_23",
+      "script": "extra_23.txt",
+      "title": "第23章 · 如月结那",
+      "node": "n32",
+      "preview": "「……那…………结………」"
+    },
+    {
+      "id": "extra_24",
+      "script": "extra_24.txt",
+      "title": "第24章 · 新的决断",
+      "node": "n33",
+      "preview": "「………接下来，该做点什么好呢」"
+    },
+    {
+      "id": "extra_25",
+      "script": "extra_25.txt",
+      "title": "第25章 · 记忆所指之处",
+      "node": "n34",
+      "preview": "「嗯……嗯嗯嗯～……呼啊～～啊……」"
+    },
+    {
+      "id": "extra_26",
+      "script": "extra_26.txt",
+      "title": "第26章 · 最终决战前夜",
+      "node": "n37",
+      "preview": "「先手我就拿下了！！」"
+    },
+    {
+      "id": "extra_27",
+      "script": "extra_27.txt",
+      "title": "第27章 · 安装记忆",
+      "node": "n42",
+      "preview": "「喝啊啊啊——！！」"
+    },
+    {
+      "id": "extra_28",
+      "script": "extra_28.txt",
+      "title": "第28章 · 终章与归宿",
+      "node": "n49",
+      "preview": "「关于这次的事件，所有的调查都已经结束了」"
+    }
+  ],
+  "nodes": {
+    "n0": {
+      "title": "第01章 · 序幕 · start",
+      "chapter": "第01章 · 序幕",
+      "script": "extra_01.txt",
+      "label": "*start",
+      "count": 24,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n1",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n1": {
+      "title": "第02章 · 魔术与拉里乌斯 · start",
+      "chapter": "第02章 · 魔术与拉里乌斯",
+      "script": "extra_02.txt",
+      "label": "*start",
+      "count": 432,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n2",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n2": {
+      "title": "第03章 · 十三年前的相遇 · start",
+      "chapter": "第03章 · 十三年前的相遇",
+      "script": "extra_03.txt",
+      "label": "*start",
+      "count": 147,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n3",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n3": {
+      "title": "第04章 · 露夏的愿望 · start",
+      "chapter": "第04章 · 露夏的愿望",
+      "script": "extra_04.txt",
+      "label": "*start",
+      "count": 185,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n4",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n4": {
+      "title": "第05章 · 圣遗物研究设施 · start",
+      "chapter": "第05章 · 圣遗物研究设施",
+      "script": "extra_05.txt",
+      "label": "*start",
+      "count": 400,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n5",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n5": {
+      "title": "第06章 · 阿尔特西亚的日常 · start",
+      "chapter": "第06章 · 阿尔特西亚的日常",
+      "script": "extra_06.txt",
+      "label": "*start",
+      "count": 399,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n6",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n6": {
+      "title": "第07章 · 兄妹的羁绊 · start",
+      "chapter": "第07章 · 兄妹的羁绊",
+      "script": "extra_07.txt",
+      "label": "*start",
+      "count": 344,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n7",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n7": {
+      "title": "第08章 · 暴走的用户 · start",
+      "chapter": "第08章 · 暴走的用户",
+      "script": "extra_08.txt",
+      "label": "*start",
+      "count": 338,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n8",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n8": {
+      "title": "第09章 · 越狱与追击 · start",
+      "chapter": "第09章 · 越狱与追击",
+      "script": "extra_09.txt",
+      "label": "*start",
+      "count": 40,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n9",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n9": {
+      "title": "第09章 · 越狱与追击 · start",
+      "chapter": "第09章 · 越狱与追击",
+      "script": "extra_09_1.txt",
+      "label": "*start",
+      "count": 113,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n10",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n10": {
+      "title": "第09章 · 越狱与追击 · start",
+      "chapter": "第09章 · 越狱与追击",
+      "script": "extra_09_2.txt",
+      "label": "*start",
+      "count": 233,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n11",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n11": {
+      "title": "第10章 · 圣遗物的秘密 · start",
+      "chapter": "第10章 · 圣遗物的秘密",
+      "script": "extra_10.txt",
+      "label": "*start",
+      "count": 724,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n12",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n12": {
+      "title": "第11章 · 异变初现 · start",
+      "chapter": "第11章 · 异变初现",
+      "script": "extra_11.txt",
+      "label": "*start",
+      "count": 203,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n13",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n13": {
+      "title": "第11章 · 异变初现 · start",
+      "chapter": "第11章 · 异变初现",
+      "script": "extra_11_1.txt",
+      "label": "*start",
+      "count": 41,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n14",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n14": {
+      "title": "第12章 · 觉醒与主题曲 · start",
+      "chapter": "第12章 · 觉醒与主题曲",
+      "script": "extra_12.txt",
+      "label": "*start",
+      "count": 217,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n15",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n15": {
+      "title": "第12章 · 觉醒与主题曲 · start",
+      "chapter": "第12章 · 觉醒与主题曲",
+      "script": "extra_12_1.txt",
+      "label": "*start",
+      "count": 377,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n16",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n16": {
+      "title": "第12章 · 觉醒与主题曲 · start",
+      "chapter": "第12章 · 觉醒与主题曲",
+      "script": "extra_12_2.txt",
+      "label": "*start",
+      "count": 175,
+      "ops": [
+        174
+      ],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n17",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n17": {
+      "title": "第13章 · 魔术的真相 · start",
+      "chapter": "第13章 · 魔术的真相",
+      "script": "extra_13.txt",
+      "label": "*start",
+      "count": 584,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n18",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n18": {
+      "title": "第14章 · 翌日清晨 · start",
+      "chapter": "第14章 · 翌日清晨",
+      "script": "extra_14.txt",
+      "label": "*start",
+      "count": 553,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n19",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n19": {
+      "title": "第15章 · 暗流涌动 · start",
+      "chapter": "第15章 · 暗流涌动",
+      "script": "extra_15.txt",
+      "label": "*start",
+      "count": 166,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n20",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n20": {
+      "title": "第16章 · 再度会合 · start",
+      "chapter": "第16章 · 再度会合",
+      "script": "extra_16.txt",
+      "label": "*start",
+      "count": 532,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n21",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n21": {
+      "title": "第17章 · 黎明之时 · start",
+      "chapter": "第17章 · 黎明之时",
+      "script": "extra_17.txt",
+      "label": "*start",
+      "count": 472,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n22",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n22": {
+      "title": "第18章 · 城市日常 · start",
+      "chapter": "第18章 · 城市日常",
+      "script": "extra_18.txt",
+      "label": "*start",
+      "count": 389,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n23",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n23": {
+      "title": "第19章 · 远行之日 · start",
+      "chapter": "第19章 · 远行之日",
+      "script": "extra_19.txt",
+      "label": "*start",
+      "count": 445,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n24",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n24": {
+      "title": "第20章 · 瓦西琉斯的行动 · start",
+      "chapter": "第20章 · 瓦西琉斯的行动",
+      "script": "extra_20.txt",
+      "label": "*start",
+      "count": 155,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n25",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n25": {
+      "title": "第20章 · 瓦西琉斯的行动 · start",
+      "chapter": "第20章 · 瓦西琉斯的行动",
+      "script": "extra_20_1.txt",
+      "label": "*start",
+      "count": 140,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n26",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n26": {
+      "title": "第20章 · 瓦西琉斯的行动 · start",
+      "chapter": "第20章 · 瓦西琉斯的行动",
+      "script": "extra_20_2.txt",
+      "label": "*start",
+      "count": 107,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n27",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n27": {
+      "title": "第21章 · 炼成与危机 · start",
+      "chapter": "第21章 · 炼成与危机",
+      "script": "extra_21.txt",
+      "label": "*start",
+      "count": 111,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n28",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n28": {
+      "title": "第21章 · 炼成与危机 · start",
+      "chapter": "第21章 · 炼成与危机",
+      "script": "extra_21_1.txt",
+      "label": "*start",
+      "count": 174,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n29",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n29": {
+      "title": "第21章 · 炼成与危机 · start",
+      "chapter": "第21章 · 炼成与危机",
+      "script": "extra_21_2.txt",
+      "label": "*start",
+      "count": 221,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n30",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n30": {
+      "title": "第21章 · 炼成与危机 · start",
+      "chapter": "第21章 · 炼成与危机",
+      "script": "extra_21_3.txt",
+      "label": "*start",
+      "count": 145,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n31",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n31": {
+      "title": "第22章 · 沉寂 · start",
+      "chapter": "第22章 · 沉寂",
+      "script": "extra_22.txt",
+      "label": "*start",
+      "count": 114,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n32",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n32": {
+      "title": "第23章 · 如月结那 · start",
+      "chapter": "第23章 · 如月结那",
+      "script": "extra_23.txt",
+      "label": "*start",
+      "count": 758,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n33",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n33": {
+      "title": "第24章 · 新的决断 · start",
+      "chapter": "第24章 · 新的决断",
+      "script": "extra_24.txt",
+      "label": "*start",
+      "count": 58,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n34",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n34": {
+      "title": "第25章 · 记忆所指之处 · start",
+      "chapter": "第25章 · 记忆所指之处",
+      "script": "extra_25.txt",
+      "label": "*start",
+      "count": 118,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n35",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n35": {
+      "title": "第25章 · 记忆所指之处 · start",
+      "chapter": "第25章 · 记忆所指之处",
+      "script": "extra_25_1.txt",
+      "label": "*start",
+      "count": 141,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n36",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n36": {
+      "title": "第25章 · 记忆所指之处 · start",
+      "chapter": "第25章 · 记忆所指之处",
+      "script": "extra_25_2.txt",
+      "label": "*start",
+      "count": 169,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n37",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n37": {
+      "title": "第26章 · 最终决战前夜 · start",
+      "chapter": "第26章 · 最终决战前夜",
+      "script": "extra_26.txt",
+      "label": "*start",
+      "count": 87,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n38",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n38": {
+      "title": "第26章 · 最终决战前夜 · start",
+      "chapter": "第26章 · 最终决战前夜",
+      "script": "extra_26_1.txt",
+      "label": "*start",
+      "count": 137,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n39",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n39": {
+      "title": "第26章 · 最终决战前夜 · start",
+      "chapter": "第26章 · 最终决战前夜",
+      "script": "extra_26_1_1.txt",
+      "label": "*start",
+      "count": 114,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n40",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n40": {
+      "title": "第26章 · 最终决战前夜 · start",
+      "chapter": "第26章 · 最终决战前夜",
+      "script": "extra_26_2.txt",
+      "label": "*start",
+      "count": 101,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n41",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n41": {
+      "title": "第26章 · 最终决战前夜 · start",
+      "chapter": "第26章 · 最终决战前夜",
+      "script": "extra_26_2_1.txt",
+      "label": "*start",
+      "count": 123,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n42",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n42": {
+      "title": "第27章 · 安装记忆 · start",
+      "chapter": "第27章 · 安装记忆",
+      "script": "extra_27.txt",
+      "label": "*start",
+      "count": 84,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n43",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n43": {
+      "title": "第27章 · 安装记忆 · start",
+      "chapter": "第27章 · 安装记忆",
+      "script": "extra_27_0.txt",
+      "label": "*start",
+      "count": 143,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n44",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n44": {
+      "title": "第27章 · 安装记忆 · start",
+      "chapter": "第27章 · 安装记忆",
+      "script": "extra_27_1.txt",
+      "label": "*start",
+      "count": 111,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n45",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n45": {
+      "title": "第27章 · 安装记忆 · start",
+      "chapter": "第27章 · 安装记忆",
+      "script": "extra_27_1_1.txt",
+      "label": "*start",
+      "count": 108,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n46",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n46": {
+      "title": "第27章 · 安装记忆 · start",
+      "chapter": "第27章 · 安装记忆",
+      "script": "extra_27_2.txt",
+      "label": "*start",
+      "count": 162,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n47",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n47": {
+      "title": "第27章 · 安装记忆 · dummyselect1",
+      "chapter": "第27章 · 安装记忆",
+      "script": "extra_27_2.txt",
+      "label": "*dummyselect1",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n48",
+          "when": null
+        }
+      ],
+      "choices": [
+        {
+          "text": "安装记忆",
+          "to": "n48",
+          "effects": [
+            [
+              "flavor_n47",
+              "=",
+              0
+            ]
+          ]
+        }
+      ],
+      "complete": []
+    },
+    "n48": {
+      "title": "第27章 · 安装记忆 · dummy1",
+      "chapter": "第27章 · 安装记忆",
+      "script": "extra_27_2.txt",
+      "label": "*dummy1",
+      "count": 183,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n49",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n49": {
+      "title": "第28章 · 终章与归宿 · start",
+      "chapter": "第28章 · 终章与归宿",
+      "script": "extra_28.txt",
+      "label": "*start",
+      "count": 105,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "n50",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": []
+    },
+    "n50": {
+      "title": "第28章 · 终章与归宿 · dummy1",
+      "chapter": "第28章 · 终章与归宿",
+      "script": "extra_28.txt",
+      "label": "*dummy1",
+      "count": 0,
+      "ops": [],
+      "effects": [],
+      "nexts": [
+        {
+          "to": "@end",
+          "when": null
+        }
+      ],
+      "choices": [],
+      "complete": [
+        "true"
+      ]
+    }
+  },
+  "migrations": {}
+}

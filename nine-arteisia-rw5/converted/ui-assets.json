@@ -1,0 +1,125 @@
+{
+  "assets": [
+    {
+      "id": "title-bg1",
+      "source": "data.xp3:image/title_bg.png",
+      "path": "/common/ui/title-bg1.jpg",
+      "width": 432,
+      "height": 514,
+      "mode": "RGB",
+      "bytes": 71043,
+      "note": "as:9-nine- ARTEISIA 标题主视觉 (FHD)"
+    },
+    {
+      "id": "title-logo",
+      "source": "data.xp3:video/op.wmv@96.5s",
+      "path": "/common/ui/title-logo.png",
+      "width": 134,
+      "height": 148,
+      "mode": "P",
+      "bytes": 6447,
+      "note": "as:9-nine- ARTEISIA 标题 Logo"
+    },
+    {
+      "id": "btn-new",
+      "source": "data.xp3:uipsd/title.pimg#2476 (New Game)",
+      "path": "/common/ui/btn-new.png",
+      "width": 188,
+      "height": 36,
+      "mode": "P",
+      "bytes": 1848,
+      "note": "原作标题按钮 New Game"
+    },
+    {
+      "id": "btn-load",
+      "source": "data.xp3:uipsd/title.pimg#2590 (Load Game)",
+      "path": "/common/ui/btn-load.png",
+      "width": 188,
+      "height": 36,
+      "mode": "P",
+      "bytes": 1918,
+      "note": "原作标题按钮 Load Game"
+    },
+    {
+      "id": "btn-config",
+      "source": "data.xp3:uipsd/title.pimg#2592 (Config)",
+      "path": "/common/ui/btn-config.png",
+      "width": 188,
+      "height": 36,
+      "mode": "P",
+      "bytes": 1693,
+      "note": "原作标题按钮 Config"
+    },
+    {
+      "id": "btn-gallery",
+      "source": "data.xp3:uipsd/title.pimg#2593 (Gallery)",
+      "path": "/common/ui/btn-gallery.png",
+      "width": 188,
+      "height": 36,
+      "mode": "P",
+      "bytes": 1673,
+      "note": "原作标题按钮 Gallery"
+    },
+    {
+      "id": "btn-end",
+      "source": "data.xp3:uipsd/title.pimg#2595 (End Game)",
+      "path": "/common/ui/btn-end.png",
+      "width": 188,
+      "height": 36,
+      "mode": "P",
+      "bytes": 1922,
+      "note": "原作标题按钮 End Game"
+    },
+    {
+      "id": "select-normal",
+      "source": "data.xp3:main/select_normal.png",
+      "path": "/common/ui/select-normal.png",
+      "width": 392,
+      "height": 50,
+      "mode": "P",
+      "bytes": 1872,
+      "note": "原作选项条底图"
+    },
+    {
+      "id": "select-over",
+      "source": "data.xp3:main/select_over.png",
+      "path": "/common/ui/select-over.png",
+      "width": 392,
+      "height": 50,
+      "mode": "P",
+      "bytes": 2172,
+      "note": "原作选项条底图"
+    },
+    {
+      "id": "nameplate",
+      "source": "data.xp3:uipsd/message.pimg#6609",
+      "path": "/common/ui/nameplate.png",
+      "width": 148,
+      "height": 28,
+      "mode": "P",
+      "bytes": 1787,
+      "note": "原作对话角色铭牌"
+    },
+    {
+      "id": "clickglyph",
+      "source": "data.xp3:main/clickglyph.png (frame 0)",
+      "path": "/common/ui/clickglyph.png",
+      "width": 20,
+      "height": 20,
+      "mode": "RGBA",
+      "bytes": 630,
+      "note": "原作翻页提示光标"
+    },
+    {
+      "id": "app-logo",
+      "source": "data.xp3:image/title_bg.png (阿尔特西亚 & 如月结那 circle)",
+      "path": "/common/logo.png",
+      "width": 192,
+      "height": 192,
+      "mode": "RGBA",
+      "bytes": 57217,
+      "note": "192x192 RGBA 圆形应用图标"
+    }
+  ],
+  "totalBytes": 150222
+}

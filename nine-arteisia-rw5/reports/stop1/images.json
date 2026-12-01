@@ -1,0 +1,16 @@
+{
+  "requested": 813,
+  "mapped": 813,
+  "uniqueFilesBeforeAtlas": 787,
+  "imageBytesBeforeAtlas": 7462878,
+  "unresolved": 0,
+  "galleryGroups": 24,
+  "galleryVariants": 148,
+  "skippedNonBaseGalleryItems": [],
+  "maxPatchSize": [
+    153,
+    126
+  ],
+  "jpegQuality": 65,
+  "portraitColors": 256
+}

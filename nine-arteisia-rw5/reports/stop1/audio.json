@@ -1,0 +1,28 @@
+[
+  {
+    "id": "title-bgm",
+    "title": "Title BGM (bgm24)",
+    "archiveSource": "data.xp3 (bgm/bgm24.ogg)",
+    "path": "/common/title-bgm.opus",
+    "bitrate": "36k",
+    "durationMs": 99540,
+    "sourceBytes": 5993163,
+    "bytes": 466382,
+    "meanDb": -11.0,
+    "maxDb": 0.0,
+    "lufs": -8.56
+  },
+  {
+    "id": "opening-bgm",
+    "title": "OP Movie Track (video/op.wmv)",
+    "archiveSource": "data.xp3 (video/op.wmv)",
+    "path": "/common/opening-bgm.opus",
+    "bitrate": "36k",
+    "durationMs": 99590,
+    "sourceBytes": 189352236,
+    "bytes": 482826,
+    "meanDb": -13.4,
+    "maxDb": 0.0,
+    "lufs": -10.51
+  }
+]
